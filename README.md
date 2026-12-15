@@ -30,6 +30,14 @@
 | IPv4 CIDR | `IP-CIDR,<cidr>,PROXY,no-resolve` |
 | IPv6 CIDR | `IP6-CIDR,<cidr>,PROXY,no-resolve` |
 
+## Quantumult X 配置与自定义规则
+
+`main` 分支同时维护成品配置与自定义规则（不受 `qx` 分支每日强制同步影响）：
+
+- **成品配置**：`QuantumultX.conf`（`https://raw.githubusercontent.com/sokach7c/qx-rules-dat/main/QuantumultX.conf`）
+- **自定义规则目录**：`rules/`（原生 Quantumult X 语法，`opt-parser=false`）
+  - `rules/category-cryptocurrency.list`：加密货币补充规则
+
 ## Quantumult X 引用示例
 
 将仓库推送到 GitHub 并运行一次 `Sync Quantumult X Rules` 工作流后，产物位于 `qx` 分支：
