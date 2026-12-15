@@ -1,0 +1,101 @@
+name: Sync Quantumult X Rules
+
+on:
+  schedule:
+    # Run daily at 04:15 UTC (12:15 UTC+8)
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Force rebuild even if upstream commit SHA has not changed"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-qx-rules
+  cancel-in-progress: false
+
+env:
+  UPSTREAM_REPO: MetaCubeX/meta-rules-dat
+  UPSTREAM_BRANCH: meta
+  TARGET_BRANCH: qx
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout scripts repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run converter unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Check upstream commit SHA
+        id: check
+        env:
+          FORCE_SYNC: ${{ github.event.inputs.force == 'true' }}
+        run: |
+          UPSTREAM_SHA=$(git ls-remote "https://github.com/${UPSTREAM_REPO}.git" "refs/heads/${UPSTREAM_BRANCH}" | awk '{print $1}')
+          if [ -z "${UPSTREAM_SHA}" ]; then
+            echo "::error::Failed to resolve upstream commit SHA for ${UPSTREAM_REPO}@${UPSTREAM_BRANCH}"
+            exit 1
+          fi
+          echo "upstream_sha=${UPSTREAM_SHA}" >> "${GITHUB_OUTPUT}"
+
+          LAST_SHA=""
+          if git fetch --depth 1 origin "${TARGET_BRANCH}" 2>/dev/null; then
+            if git show "FETCH_HEAD:manifest.json" > /tmp/prev-manifest.json 2>/dev/null; then
+              LAST_SHA=$(python3 -c 'import json; print(json.load(open("/tmp/prev-manifest.json")).get("upstream_sha", ""))' 2>/dev/null || true)
+            fi
+          fi
+          echo "last_sha=${LAST_SHA}" >> "${GITHUB_OUTPUT}"
+
+          if [ "${FORCE_SYNC}" != "true" ] && [ -n "${LAST_SHA}" ] && [ "${UPSTREAM_SHA}" = "${LAST_SHA}" ]; then
+            echo "changed=false" >> "${GITHUB_OUTPUT}"
+            echo "Upstream unchanged (${UPSTREAM_SHA}); skipping sync."
+          else
+            echo "changed=true" >> "${GITHUB_OUTPUT}"
+            echo "Sync required: ${LAST_SHA:-<none>} -> ${UPSTREAM_SHA}"
+          fi
+
+      - name: Clone upstream rules (sparse geo/ only)
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git clone --depth 1 --branch "${UPSTREAM_BRANCH}" --filter=blob:none --sparse \
+            "https://github.com/${UPSTREAM_REPO}.git" /tmp/upstream
+          git -C /tmp/upstream sparse-checkout set geo/geosite geo/geoip
+
+      - name: Convert rulesets to Quantumult X format
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          python3 scripts/convert.py \
+            --source /tmp/upstream \
+            --output /tmp/dist \
+            --policy PROXY \
+            --upstream-repo "${UPSTREAM_REPO}" \
+            --upstream-branch "${UPSTREAM_BRANCH}" \
+            --upstream-sha "${{ steps.check.outputs.upstream_sha }}" \
+            --target-branch "${TARGET_BRANCH}"
+
+      - name: Publish to orphan branch (${{ env.TARGET_BRANCH }})
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          cd /tmp/dist
+          git init -b "${TARGET_BRANCH}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          SHORT_SHA="${{ steps.check.outputs.upstream_sha }}"
+          SHORT_SHA="${SHORT_SHA:0:12}"
+          git commit -m "chore(rules): sync ${UPSTREAM_REPO}@${SHORT_SHA}"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin "HEAD:refs/heads/${TARGET_BRANCH}"
