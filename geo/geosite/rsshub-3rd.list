@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rsshub-3rd.list
+# Rules: 19 (input=19, pruned=0)
+HOST,holoxx.f5.si,PROXY
+HOST,hub.slarker.me,PROXY
+HOST,rss.4040940.xyz,PROXY
+HOST,rss.datuan.dev,PROXY
+HOST,rss.littlebaby.life,PROXY
+HOST,rss.owo.nz,PROXY
+HOST,rss.wudifeixue.com,PROXY
+HOST,rsshub.asailor.org,PROXY
+HOST,rsshub.email-once.com,PROXY
+HOST,rsshub.henry.wang,PROXY
+HOST,rsshub.isrss.com,PROXY
+HOST,rsshub.ktachibana.party,PROXY
+HOST,rsshub.pseudoyu.com,PROXY
+HOST,rsshub.rss.tips,PROXY
+HOST,rsshub.rssforever.com,PROXY
+HOST,rsshub.umzzz.com,PROXY
+HOST,rsshub.woodland.cafe,PROXY
+HOST,rsshub2.asailor.org,PROXY
+HOST,yangzhi.app,PROXY

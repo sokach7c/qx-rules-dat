@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/google-trust-services@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST,c.pki.goog,PROXY
+HOST,crl.pki.goog,PROXY
+HOST,crls.pki.goog,PROXY
+HOST,i.pki.goog,PROXY
+HOST,o.pki.goog,PROXY
+HOST,ocsp.pki.goog,PROXY
+HOST,pki-goog.l.google.com,PROXY

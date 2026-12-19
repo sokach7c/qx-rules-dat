@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/eleme.list
+# Rules: 9 (input=12, pruned=3)
+HOST-SUFFIX,doservice.com,PROXY
+HOST-SUFFIX,ele.me,PROXY
+HOST-SUFFIX,ele.to,PROXY
+HOST-SUFFIX,eleme.cn,PROXY
+HOST-SUFFIX,eleme.io,PROXY
+HOST-SUFFIX,elemecdn.cn,PROXY
+HOST-SUFFIX,elemecdn.com,PROXY
+HOST-SUFFIX,elenet.me,PROXY
+HOST-SUFFIX,fengniaojipei.net,PROXY

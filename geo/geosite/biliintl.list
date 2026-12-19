@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/biliintl.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,api.global.bilibili.com,PROXY
+HOST-SUFFIX,apm-misaka.biliapi.net,PROXY
+HOST-SUFFIX,app.global.bilibili.com,PROXY
+HOST-SUFFIX,bilibili.tv,PROXY
+HOST-SUFFIX,biliintl.com,PROXY
+HOST-SUFFIX,bstarstatic.com,PROXY
+HOST-SUFFIX,p-bstarstatic.akamaized.net,PROXY
+HOST-SUFFIX,upos-bstar-mirrorakam.akamaized.net,PROXY
+HOST-SUFFIX,upos-bstar1-mirrorakam.akamaized.net,PROXY
+HOST-SUFFIX,upos-sz-mirroralibstar1.bilivideo.com,PROXY
+HOST-SUFFIX,upos-sz-mirrorcosbstar1.bilivideo.com,PROXY

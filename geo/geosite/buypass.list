@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/buypass.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,buypass-ssl.com,PROXY
+HOST-SUFFIX,buypass.com,PROXY
+HOST-SUFFIX,buypass.no,PROXY
+HOST-SUFFIX,buypass.se,PROXY
+HOST-SUFFIX,minid.no,PROXY

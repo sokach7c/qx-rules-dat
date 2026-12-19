@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yokaverse.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,dobest.com,PROXY
+HOST-SUFFIX,langrenclub.com,PROXY
+HOST-SUFFIX,sanguosha.cn,PROXY
+HOST-SUFFIX,sanguosha.com,PROXY
+HOST-SUFFIX,xhlsgs.com,PROXY
+HOST-SUFFIX,xinwuji.com,PROXY
+HOST-SUFFIX,yokagames.com,PROXY
+HOST-SUFFIX,yokaverse.com,PROXY
+HOST-SUFFIX,zhuoyou.com,PROXY

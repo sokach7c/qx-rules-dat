@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/envato.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,envato-static.com,PROXY
+HOST-SUFFIX,envato.com,PROXY
+HOST-SUFFIX,envatousercontent.com,PROXY
+HOST-SUFFIX,themeforest.net,PROXY

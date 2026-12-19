@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/telekom.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,telekom.com,PROXY
+HOST-SUFFIX,telekom.de,PROXY
+HOST-SUFFIX,telesec.de,PROXY

@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-bank-ir.list
+# Rules: 32 (input=32, pruned=0)
+HOST-SUFFIX,agri-bank.com,PROXY
+HOST-SUFFIX,ansarbank.com,PROXY
+HOST-SUFFIX,bank-maskan.ir,PROXY
+HOST-SUFFIX,bankmellat.ir,PROXY
+HOST-SUFFIX,banksepah.ir,PROXY
+HOST-SUFFIX,bim.ir,PROXY
+HOST-SUFFIX,blubank.com,PROXY
+HOST-SUFFIX,bmi.ir,PROXY
+HOST-SUFFIX,bpi.ir,PROXY
+HOST-SUFFIX,bsi.ir,PROXY
+HOST-SUFFIX,cbi.ir,PROXY
+HOST-SUFFIX,day24.ir,PROXY
+HOST-SUFFIX,edbi.ir,PROXY
+HOST-SUFFIX,enbank.ir,PROXY
+HOST-SUFFIX,ghbi.ir,PROXY
+HOST-SUFFIX,hibank24.com,PROXY
+HOST-SUFFIX,izbank.ir,PROXY
+HOST-SUFFIX,karafarinbank.ir,PROXY
+HOST-SUFFIX,mebank.ir,PROXY
+HOST-SUFFIX,mresalat.ir,PROXY
+HOST-SUFFIX,parsian-bank.com,PROXY
+HOST-SUFFIX,postbank.ir,PROXY
+HOST-SUFFIX,qmb.ir,PROXY
+HOST-SUFFIX,rb24.ir,PROXY
+HOST-SUFFIX,refah-bank.ir,PROXY
+HOST-SUFFIX,rqbank.ir,PROXY
+HOST-SUFFIX,sb24.com,PROXY
+HOST-SUFFIX,sbank.ir,PROXY
+HOST-SUFFIX,shahr-bank.ir,PROXY
+HOST-SUFFIX,shaparak.ir,PROXY
+HOST-SUFFIX,sinabank.ir,PROXY
+HOST-SUFFIX,tejaratbank.ir,PROXY

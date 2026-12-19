@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mihoyo.list
+# Rules: 23 (input=25, pruned=2)
+HOST-SUFFIX,benghuai.com,PROXY
+HOST-SUFFIX,bh3.com,PROXY
+HOST-SUFFIX,bhsr.com,PROXY
+HOST-SUFFIX,genshinimpact.com,PROXY
+HOST-SUFFIX,honkaiimpact3.com,PROXY
+HOST-SUFFIX,honkaistarrail.com,PROXY
+HOST-SUFFIX,hoyo.link,PROXY
+HOST-SUFFIX,hoyolab.com,PROXY
+HOST-SUFFIX,hoyoverse.com,PROXY
+HOST-SUFFIX,juequling.com,PROXY
+HOST-SUFFIX,mhystatic.com,PROXY
+HOST-SUFFIX,mhyurl.cn,PROXY
+HOST-SUFFIX,mihayo.com,PROXY
+HOST-SUFFIX,mihayou.com,PROXY
+HOST-SUFFIX,mihoyo.com,PROXY
+HOST-SUFFIX,mihoyocg.com,PROXY
+HOST-SUFFIX,mihoyogift.com,PROXY
+HOST-SUFFIX,mihoyomall.com,PROXY
+HOST-SUFFIX,miyoushe.com,PROXY
+HOST-SUFFIX,n0vadesktop.com,PROXY
+HOST-SUFFIX,themisweeps.com,PROXY
+HOST-SUFFIX,yuanshen.com,PROXY
+HOST-SUFFIX,zenlesszonezero.com,PROXY

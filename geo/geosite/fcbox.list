@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fcbox.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,fcbox.com,PROXY
+HOST-SUFFIX,fcboxmall.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/amd.list
+# Rules: 5 (input=6, pruned=1)
+HOST-SUFFIX,amd.com,PROXY
+HOST-SUFFIX,amd.com.cn,PROXY
+HOST-SUFFIX,amdfanstore.com,PROXY
+HOST-SUFFIX,amdgaming.com,PROXY
+HOST-SUFFIX,radeon.com,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/myfonts.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,myfonts.com,PROXY
+HOST-SUFFIX,myfonts.net,PROXY

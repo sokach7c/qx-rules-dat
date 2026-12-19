@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/meadjohnson.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,enfinitas.com.cn,PROXY
+HOST-SUFFIX,meadjohnson.com,PROXY
+HOST-SUFFIX,meadjohnson.com.cn,PROXY
+HOST-SUFFIX,meadjohnson.com.hk,PROXY
+HOST-SUFFIX,meadjohnson.com.tw,PROXY
+HOST-SUFFIX,meadjohnson.net,PROXY

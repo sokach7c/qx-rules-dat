@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mozilla@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST,incoming-telemetry.thunderbird.net,PROXY
+HOST,incoming.telemetry.mozilla.org,PROXY

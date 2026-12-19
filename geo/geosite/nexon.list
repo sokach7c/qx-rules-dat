@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nexon.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,nexon.co.jp,PROXY
+HOST-SUFFIX,nexon.com,PROXY
+HOST-SUFFIX,nexon.io,PROXY
+HOST-SUFFIX,nexon.net,PROXY
+HOST-SUFFIX,nexoncdn.co.kr,PROXY
+HOST-SUFFIX,nexongames.co.kr,PROXY

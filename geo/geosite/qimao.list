@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qimao.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,jiuyue919.com,PROXY
+HOST-SUFFIX,qimao.com,PROXY
+HOST-SUFFIX,qm989.com,PROXY
+HOST-SUFFIX,qmniu.com,PROXY
+HOST-SUFFIX,quehu.com,PROXY
+HOST-SUFFIX,wtzw.com,PROXY

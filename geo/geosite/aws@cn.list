@@ -1,0 +1,28 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aws@cn.list
+# Rules: 26 (input=26, pruned=0)
+HOST-SUFFIX,a2z.org.cn,PROXY
+HOST-SUFFIX,amazonaws.cn,PROXY
+HOST-SUFFIX,amazonaws.com.cn,PROXY
+HOST-SUFFIX,amazonwebservices.cn,PROXY
+HOST-SUFFIX,amazonwebservices.com.cn,PROXY
+HOST-SUFFIX,amazonworkdocs.cn,PROXY
+HOST-SUFFIX,amazonworkdocs.com.cn,PROXY
+HOST-SUFFIX,amzndns-cn.biz,PROXY
+HOST-SUFFIX,amzndns-cn.cn,PROXY
+HOST-SUFFIX,amzndns-cn.com,PROXY
+HOST-SUFFIX,amzndns-cn.net,PROXY
+HOST-SUFFIX,asfiovnxocqpcry.com.cn,PROXY
+HOST-SUFFIX,aws-border.cn,PROXY
+HOST-SUFFIX,aws-icp-domain-manager.cn,PROXY
+HOST-SUFFIX,awsapps.cn,PROXY
+HOST-SUFFIX,awsapps.com.cn,PROXY
+HOST-SUFFIX,awsstatic.cn,PROXY
+HOST-SUFFIX,cloudfront-cn.net,PROXY
+HOST-SUFFIX,cloudfront-test.cn,PROXY
+HOST-SUFFIX,cloudfront.cn,PROXY
+HOST-SUFFIX,nwcdcloud.cn,PROXY
+HOST-SUFFIX,nwcdcloud.com.cn,PROXY
+HOST-SUFFIX,nwcddns.cn,PROXY
+HOST-SUFFIX,nwcdinfosec.cn,PROXY
+HOST-SUFFIX,route53.cn,PROXY
+HOST-SUFFIX,sagemaker.com.cn,PROXY

@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fastly.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,fastly-edge.com,PROXY
+HOST-SUFFIX,fastly-insights.com,PROXY
+HOST-SUFFIX,fastly-terrarium.com,PROXY
+HOST-SUFFIX,fastly.com,PROXY
+HOST-SUFFIX,fastly.io,PROXY
+HOST-SUFFIX,fastly.net,PROXY
+HOST-SUFFIX,fastlydns.net,PROXY
+HOST-SUFFIX,fastlylabs.com,PROXY
+HOST-SUFFIX,fastlylb.net,PROXY

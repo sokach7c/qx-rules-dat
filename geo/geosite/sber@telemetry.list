@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sber@telemetry.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,clickstream.sberbank.ru,PROXY
+HOST,error-tracking.megamarket.tech,PROXY
+HOST,metrics.21-school.ru,PROXY
+HOST,sentry.sberauto.com,PROXY
+HOST,tracing-http.megamarket.tech,PROXY

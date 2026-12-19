@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kindle.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,kindle,PROXY
+HOST-SUFFIX,kindle.cn,PROXY
+HOST-SUFFIX,kindle.co.jp,PROXY
+HOST-SUFFIX,kindle.co.uk,PROXY
+HOST-SUFFIX,kindle.com,PROXY
+HOST-SUFFIX,kindle.de,PROXY
+HOST-SUFFIX,kindle.es,PROXY
+HOST-SUFFIX,kindle.fr,PROXY
+HOST-SUFFIX,kindle.in,PROXY
+HOST-SUFFIX,kindle.it,PROXY
+HOST-SUFFIX,kindle.jp,PROXY
+HOST-SUFFIX,kindleoasis.cn,PROXY
+HOST-SUFFIX,kindleoasis.com,PROXY
+HOST-SUFFIX,kindleoasis.com.cn,PROXY
+HOST-SUFFIX,kindleoasis.info,PROXY
+HOST-SUFFIX,kindleoasis.jp,PROXY
+HOST-SUFFIX,kindleoasis.org,PROXY
+HOST-SUFFIX,kindleoasis.us,PROXY
+HOST-SUFFIX,kindleoasisnews.com,PROXY
+HOST-SUFFIX,kindleproject.com,PROXY

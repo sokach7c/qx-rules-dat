@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rutracker.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,maintracker.org,PROXY
+HOST-SUFFIX,rutracker.cc,PROXY
+HOST-SUFFIX,rutracker.cr,PROXY
+HOST-SUFFIX,rutracker.me,PROXY
+HOST-SUFFIX,rutracker.net,PROXY
+HOST-SUFFIX,rutracker.nl,PROXY
+HOST-SUFFIX,rutracker.org,PROXY
+HOST-SUFFIX,rutracker.wiki,PROXY
+HOST-SUFFIX,rutrk.org,PROXY

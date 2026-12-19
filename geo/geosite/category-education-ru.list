@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-education-ru.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,altaiobr04.ru,PROXY
+HOST-SUFFIX,chelyabinsk-sgo-edu-74.ru,PROXY
+HOST-SUFFIX,gramotei.online,PROXY
+HOST-SUFFIX,hse.ru,PROXY
+HOST-SUFFIX,kakpishem.ru,PROXY
+HOST-SUFFIX,kartaslov.ru,PROXY
+HOST-SUFFIX,mel.fm,PROXY
+HOST-SUFFIX,melfm.ru,PROXY
+HOST-SUFFIX,obr03.ru,PROXY
+HOST-SUFFIX,pishi-pravilno.ru,PROXY
+HOST-SUFFIX,pravilno-pishem.ru,PROXY
+HOST-SUFFIX,setevoygorodkrasnodar.ru,PROXY
+HOST-SUFFIX,sgo-egov66.ru,PROXY
+HOST-SUFFIX,sgo.tvobr.ru,PROXY
+HOST-SUFFIX,sgo12.ru,PROXY
+HOST-SUFFIX,sgo171.ru,PROXY
+HOST-SUFFIX,sgo41.ru,PROXY
+HOST-SUFFIX,sgoedu74.ru,PROXY
+HOST-SUFFIX,tak-pravilno.com,PROXY
+HOST-SUFFIX,tomyo.app,PROXY
+HOST-SUFFIX,ulyanovsk-sgo-cit73.ru,PROXY

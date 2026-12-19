@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dlercloud.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,dlercloud.com,PROXY
+HOST-SUFFIX,dlercloud.me,PROXY
+HOST-SUFFIX,dlercloud.org,PROXY
+HOST-SUFFIX,dleris.best,PROXY

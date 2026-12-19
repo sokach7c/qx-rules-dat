@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mvideo.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,acmvid.com,PROXY
+HOST-SUFFIX,mvideo.ru,PROXY
+HOST,mvideo.edna.io,PROXY

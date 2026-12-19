@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nintendo@cn.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,legendofzelda.cn,PROXY
+HOST-SUFFIX,legendofzelda.com.cn,PROXY
+HOST-SUFFIX,mariokart.cn,PROXY
+HOST-SUFFIX,mariokart.com.cn,PROXY
+HOST-SUFFIX,miitomo.com.cn,PROXY
+HOST-SUFFIX,nintendolabo.cn,PROXY
+HOST-SUFFIX,nintendoswitch.cn,PROXY
+HOST-SUFFIX,nintendoswitch.com.cn,PROXY
+HOST-SUFFIX,supermariobros.com.cn,PROXY
+HOST-SUFFIX,supersmashbros.cn,PROXY
+HOST-SUFFIX,supersmashbros.com.cn,PROXY
+HOST-SUFFIX,xn--mts47c3w9b1qr.cn,PROXY

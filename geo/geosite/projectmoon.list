@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/projectmoon.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,limbuscompany.global,PROXY
+HOST-SUFFIX,limbuscompanyapi.com,PROXY
+HOST-SUFFIX,limbuscompanycdn.org,PROXY
+HOST-SUFFIX,projectmoon.studio,PROXY

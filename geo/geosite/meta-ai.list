@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/meta-ai.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,ai.meta.com,PROXY
+HOST-SUFFIX,aidemos.meta.com,PROXY
+HOST-SUFFIX,llama.com,PROXY
+HOST-SUFFIX,meta.ai,PROXY
+HOST-SUFFIX,metaaiusercontent.com,PROXY
+HOST-SUFFIX,metaaivm.com,PROXY
+HOST-SUFFIX,muse.ai,PROXY
+HOST-SUFFIX,vibes.ai,PROXY

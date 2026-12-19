@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mihoyo-cn.list
+# Rules: 15 (input=16, pruned=1)
+HOST-SUFFIX,benghuai.com,PROXY
+HOST-SUFFIX,bh3.com,PROXY
+HOST-SUFFIX,bhsr.com,PROXY
+HOST-SUFFIX,juequling.com,PROXY
+HOST-SUFFIX,mhystatic.com,PROXY
+HOST-SUFFIX,mhyurl.cn,PROXY
+HOST-SUFFIX,mihayo.com,PROXY
+HOST-SUFFIX,mihayou.com,PROXY
+HOST-SUFFIX,mihoyo.com,PROXY
+HOST-SUFFIX,mihoyocg.com,PROXY
+HOST-SUFFIX,mihoyogift.com,PROXY
+HOST-SUFFIX,mihoyomall.com,PROXY
+HOST-SUFFIX,miyoushe.com,PROXY
+HOST-SUFFIX,themisweeps.com,PROXY
+HOST-SUFFIX,yuanshen.com,PROXY

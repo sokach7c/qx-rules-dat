@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment@telemetry.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,insights-collector.gog.com,PROXY
+HOST-SUFFIX,log-upload-os.hoyoverse.com,PROXY
+HOST,disney.my.sentry.io,PROXY
+HOST,sentry.ppy.sh,PROXY

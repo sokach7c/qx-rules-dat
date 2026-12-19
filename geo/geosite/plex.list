@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/plex.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,plex.com,PROXY
+HOST-SUFFIX,plex.services,PROXY
+HOST-SUFFIX,plex.tv,PROXY
+HOST-SUFFIX,plexapp.com,PROXY

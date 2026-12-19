@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yuewen.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,aireads.cn,PROXY
+HOST-SUFFIX,chatdrama.cn,PROXY
+HOST-SUFFIX,chatdrama.net,PROXY
+HOST-SUFFIX,chatqidian.cn,PROXY
+HOST-SUFFIX,chatqidian.net,PROXY
+HOST-SUFFIX,chattext.cn,PROXY
+HOST-SUFFIX,chatwrite.net,PROXY
+HOST-SUFFIX,chatxiaoxiang.com,PROXY
+HOST-SUFFIX,chatyuewen.cn,PROXY
+HOST-SUFFIX,dishu3.com,PROXY
+HOST-SUFFIX,hongxiu.com,PROXY
+HOST-SUFFIX,qdmm.com,PROXY
+HOST-SUFFIX,qidian.com,PROXY
+HOST-SUFFIX,readnovel.com,PROXY
+HOST-SUFFIX,rongshuxia.com,PROXY
+HOST-SUFFIX,tingbook.com,PROXY
+HOST-SUFFIX,webnovel.com,PROXY
+HOST-SUFFIX,xs.cn,PROXY
+HOST-SUFFIX,xs8.cn,PROXY
+HOST-SUFFIX,xxsy.net,PROXY
+HOST-SUFFIX,xxsypro.com,PROXY
+HOST-SUFFIX,yuewen.com,PROXY

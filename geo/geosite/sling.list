@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sling.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,dishworld.com,PROXY
+HOST-SUFFIX,movenetworks.com,PROXY
+HOST-SUFFIX,movetv.com,PROXY
+HOST-SUFFIX,sling.com,PROXY
+HOST-SUFFIX,slinginternational.com,PROXY

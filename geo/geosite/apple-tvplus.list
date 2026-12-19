@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-tvplus.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,tv.apple.com,PROXY
+HOST,apple-tv-plus-press.apple.com,PROXY
+HOST,hls-amt.itunes.apple.com,PROXY
+HOST,hls.itunes.apple.com,PROXY
+HOST,np-edge.itunes.apple.com,PROXY
+HOST,play-edge.itunes.apple.com,PROXY
+HOST,tv.applemusic.com,PROXY
+HOST,uts-api.itunes.apple.com,PROXY

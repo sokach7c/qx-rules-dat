@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/muji.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,muji.com,PROXY
+HOST-SUFFIX,muji.com.cn,PROXY
+HOST-SUFFIX,muji.com.hk,PROXY
+HOST-SUFFIX,muji.eu,PROXY
+HOST-SUFFIX,muji.net,PROXY
+HOST-SUFFIX,muji.tw,PROXY
+HOST-SUFFIX,muji.us,PROXY
+HOST-SUFFIX,mujikorea.net,PROXY

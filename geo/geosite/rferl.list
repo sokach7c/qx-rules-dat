@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rferl.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,azadiradio.com,PROXY
+HOST-SUFFIX,azadliq.org,PROXY
+HOST-SUFFIX,azathabar.com,PROXY
+HOST-SUFFIX,azatliq.org,PROXY
+HOST-SUFFIX,azattyk.org,PROXY
+HOST-SUFFIX,azattyq.org,PROXY
+HOST-SUFFIX,azatutyun.am,PROXY
+HOST-SUFFIX,currenttime.tv,PROXY
+HOST-SUFFIX,ekhokavkaza.com,PROXY
+HOST-SUFFIX,europalibera.org,PROXY
+HOST-SUFFIX,evropaelire.org,PROXY
+HOST-SUFFIX,factograph.info,PROXY
+HOST-SUFFIX,idelreal.org,PROXY
+HOST-SUFFIX,kavkazr.com,PROXY
+HOST-SUFFIX,krymr.com,PROXY
+HOST-SUFFIX,mashaalradio.com,PROXY
+HOST-SUFFIX,ozodi.org,PROXY
+HOST-SUFFIX,ozodlik.org,PROXY
+HOST-SUFFIX,radiofarda.com,PROXY
+HOST-SUFFIX,radiomarsho.com,PROXY
+HOST-SUFFIX,radiosvoboda.org,PROXY
+HOST-SUFFIX,radiotavisupleba.ge,PROXY
+HOST-SUFFIX,rferl.org,PROXY
+HOST-SUFFIX,severreal.org,PROXY
+HOST-SUFFIX,sibreal.org,PROXY
+HOST-SUFFIX,slobodnaevropa.mk,PROXY
+HOST-SUFFIX,svaboda.org,PROXY
+HOST-SUFFIX,svoboda.org,PROXY
+HOST-SUFFIX,svobodnaevropa.bg,PROXY
+HOST-SUFFIX,szabadeuropa.hu,PROXY

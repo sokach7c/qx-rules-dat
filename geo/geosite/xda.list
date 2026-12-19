@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xda.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,xda-cdn.com,PROXY
+HOST-SUFFIX,xda-developers.com,PROXY
+HOST-SUFFIX,xdaforums.com,PROXY
+HOST-SUFFIX,xdaimages.com,PROXY

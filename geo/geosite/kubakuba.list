@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kubakuba.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,kubakuba.global,PROXY
+HOST-SUFFIX,kubakuba1996.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/clips4sale.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,c4slive.com,PROXY
+HOST-SUFFIX,clips4sale.com,PROXY
+HOST-SUFFIX,videos4sale.com,PROXY

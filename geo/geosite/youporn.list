@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youporn.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,extremetube.com,PROXY
+HOST-SUFFIX,keezmovies.com,PROXY
+HOST-SUFFIX,yopornshop.com,PROXY
+HOST-SUFFIX,youporn.com,PROXY
+HOST-SUFFIX,youporngay.com,PROXY
+HOST-SUFFIX,youpornpremium.com,PROXY
+HOST-SUFFIX,youpornru.com,PROXY
+HOST-SUFFIX,ypncdn.com,PROXY

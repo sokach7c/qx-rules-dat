@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/radiko.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,radiko-cf.com,PROXY
+HOST-SUFFIX,radiko.jp,PROXY
+HOST-SUFFIX,smartstream.ne.jp,PROXY

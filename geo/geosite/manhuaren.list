@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/manhuaren.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,1kkk.com,PROXY
+HOST-SUFFIX,cdndm5.com,PROXY
+HOST-SUFFIX,dm5.cn,PROXY
+HOST-SUFFIX,dm5.com,PROXY
+HOST-SUFFIX,dm9.com,PROXY
+HOST-SUFFIX,gmanhua.com,PROXY
+HOST-SUFFIX,hkmanga.com,PROXY
+HOST-SUFFIX,manben.com,PROXY
+HOST-SUFFIX,manbenapi.com,PROXY
+HOST-SUFFIX,manhuaren.com,PROXY

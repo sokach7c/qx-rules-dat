@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-!cn@telemetry.list
+# Rules: 9 (input=9, pruned=0)
+HOST,browser-intake-datadoghq.com,PROXY
+HOST,copilot-telemetry-service.githubusercontent.com,PROXY
+HOST,copilot-telemetry.githubusercontent.com,PROXY
+HOST,http-intake.logs.us5.datadoghq.com,PROXY
+HOST,o1158394.ingest.us.sentry.io,PROXY
+HOST,o207216.ingest.sentry.io,PROXY
+HOST,o207216.ingest.us.sentry.io,PROXY
+HOST,o33249.ingest.sentry.io,PROXY
+HOST,o33249.ingest.us.sentry.io,PROXY

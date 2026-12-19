@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/intercom.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,intercom.com,PROXY
+HOST-SUFFIX,intercom.io,PROXY
+HOST-SUFFIX,intercomassets.com,PROXY
+HOST-SUFFIX,intercomcdn.com,PROXY

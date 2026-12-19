@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lastpass.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,lastpass.com,PROXY
+HOST-SUFFIX,lastpass.eu,PROXY
+HOST-SUFFIX,lputil.com,PROXY

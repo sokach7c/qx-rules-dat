@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/illusion-nonofficial.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,acgcf.com,PROXY
+HOST-SUFFIX,acgdg.com,PROXY
+HOST-SUFFIX,acgdv.com,PROXY
+HOST-SUFFIX,acgfabu.com,PROXY
+HOST-SUFFIX,acgfbw.com,PROXY
+HOST-SUFFIX,acgvipss.com,PROXY
+HOST-SUFFIX,acgwr.com,PROXY
+HOST-SUFFIX,aishegw.com,PROXY
+HOST-SUFFIX,fabuyemian.com,PROXY
+HOST-SUFFIX,illusion111.com,PROXY
+HOST-SUFFIX,illusionas.com,PROXY
+HOST-SUFFIX,illusionchn.com,PROXY
+HOST-SUFFIX,illusiongw.com,PROXY
+HOST-SUFFIX,illusionh.com,PROXY
+HOST-SUFFIX,illusionl.com,PROXY
+HOST-SUFFIX,illusionn2.com,PROXY
+HOST-SUFFIX,illusionn3.com,PROXY
+HOST-SUFFIX,illusionn4.com,PROXY
+HOST-SUFFIX,illusionn5.com,PROXY
+HOST-SUFFIX,illusionxz.com,PROXY
+HOST-SUFFIX,illusiony.com,PROXY
+HOST-SUFFIX,illusionze.com,PROXY
+HOST-SUFFIX,illusnoi.com,PROXY
+HOST-SUFFIX,isgame365.cc,PROXY
+HOST-SUFFIX,isheppc.com,PROXY
+HOST-SUFFIX,lliusno.com,PROXY
+HOST-SUFFIX,noisullifb.com,PROXY
+HOST-SUFFIX,wnoaissulli1.com,PROXY
+HOST-SUFFIX,zzycdz.com,PROXY

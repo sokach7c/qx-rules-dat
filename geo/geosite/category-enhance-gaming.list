@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-enhance-gaming.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,battleye.com,PROXY
+HOST-SUFFIX,bluestacks.com,PROXY
+HOST-SUFFIX,fflogs.com,PROXY
+HOST-SUFFIX,heavenlywind.cc,PROXY
+HOST-SUFFIX,ldmnq.com,PROXY
+HOST-SUFFIX,lsplayer.com,PROXY
+HOST-SUFFIX,maa.plus,PROXY
+HOST-SUFFIX,playcover.io,PROXY
+HOST-SUFFIX,playcover.workers.dev,PROXY
+HOST-SUFFIX,poi.moe,PROXY
+HOST-SUFFIX,prts.plus,PROXY
+HOST-SUFFIX,rpglogs.cn,PROXY
+HOST-SUFFIX,rpglogs.com,PROXY
+HOST-SUFFIX,steampp.net,PROXY
+HOST-SUFFIX,thetrackernetwork.com,PROXY
+HOST-SUFFIX,tracker.gg,PROXY
+HOST-SUFFIX,tracker.network,PROXY
+HOST-SUFFIX,yeshen.com,PROXY

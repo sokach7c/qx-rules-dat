@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-bank-mm.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,abank.com.mm,PROXY
+HOST-SUFFIX,ablmm.com,PROXY
+HOST-SUFFIX,agdbank.com,PROXY
+HOST-SUFFIX,ayabank.com,PROXY
+HOST-SUFFIX,cbbank.com.mm,PROXY
+HOST-SUFFIX,cbm.com.mm,PROXY
+HOST-SUFFIX,chid.com.mm,PROXY
+HOST-SUFFIX,firstprivatebank.com.mm,PROXY
+HOST-SUFFIX,gbank.com.mm,PROXY
+HOST-SUFFIX,kbzbank.com,PROXY
+HOST-SUFFIX,kbzpay.com,PROXY
+HOST-SUFFIX,mabbank.com,PROXY
+HOST-SUFFIX,mcb.com.mm,PROXY
+HOST-SUFFIX,mdbankpublic.com,PROXY
+HOST-SUFFIX,meb.gov.mm,PROXY
+HOST-SUFFIX,micb.gov.mm,PROXY
+HOST-SUFFIX,mmbbank.com.mm,PROXY
+HOST-SUFFIX,mmftb.gov.mm,PROXY
+HOST-SUFFIX,mminsurance.gov.mm,PROXY
+HOST-SUFFIX,mmtourismbank.com,PROXY
+HOST-SUFFIX,mobmyanmar.com,PROXY
+HOST-SUFFIX,mwdbank.com,PROXY
+HOST-SUFFIX,nptsibinbank.com,PROXY
+HOST-SUFFIX,shwebank.com,PROXY
+HOST-SUFFIX,smedevelopmentbank.com.mm,PROXY
+HOST-SUFFIX,tuncommercialbank.com,PROXY
+HOST-SUFFIX,uab.com.mm,PROXY
+HOST-SUFFIX,waveomoney.com.mm,PROXY
+HOST-SUFFIX,yomabank.com,PROXY
+HOST-SUFFIX,ysx-mm.com,PROXY

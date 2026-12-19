@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pikpak.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,mypikpak.com,PROXY
+HOST-SUFFIX,mypikpak.net,PROXY
+HOST-SUFFIX,pickpackapp.com,PROXY
+HOST-SUFFIX,pikpak.io,PROXY
+HOST-SUFFIX,pikpak.me,PROXY
+HOST-SUFFIX,pikpakdrive.com,PROXY
+HOST,o4504926511693824.ingest.sentry.io,PROXY

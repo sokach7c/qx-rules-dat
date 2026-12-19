@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hketgroup.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,apexprint.com.hk,PROXY
+HOST-SUFFIX,eprc.com.hk,PROXY
+HOST-SUFFIX,etbc.com.hk,PROXY
+HOST-SUFFIX,etnet.com.cn,PROXY
+HOST-SUFFIX,etnet.com.hk,PROXY
+HOST-SUFFIX,etnetchina.com.cn,PROXY
+HOST-SUFFIX,etpress.com.hk,PROXY
+HOST-SUFFIX,ettrade.com.hk,PROXY
+HOST-SUFFIX,etwealth.com,PROXY
+HOST-SUFFIX,hket.com,PROXY
+HOST-SUFFIX,hketgroup.com,PROXY
+HOST-SUFFIX,ulifestyle.com.hk,PROXY
+HOST-SUFFIX,umagazine.com.hk,PROXY

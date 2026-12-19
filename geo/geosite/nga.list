@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nga.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,178.com,PROXY
+HOST-SUFFIX,nga.cn,PROXY
+HOST-SUFFIX,ngabbs.com,PROXY
+HOST-SUFFIX,ngacn.cc,PROXY

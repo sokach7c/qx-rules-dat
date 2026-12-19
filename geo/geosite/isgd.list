@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/isgd.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,is.gd,PROXY
+HOST-SUFFIX,v.gd,PROXY

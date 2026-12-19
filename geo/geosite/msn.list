@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/msn.list
+# Rules: 19 (input=21, pruned=2)
+HOST-SUFFIX,microsoftnews.cc,PROXY
+HOST-SUFFIX,microsoftnews.cn,PROXY
+HOST-SUFFIX,microsoftnews.com,PROXY
+HOST-SUFFIX,microsoftnews.net,PROXY
+HOST-SUFFIX,microsoftnews.org,PROXY
+HOST-SUFFIX,microsoftnewsforkids.com,PROXY
+HOST-SUFFIX,microsoftnewsforkids.net,PROXY
+HOST-SUFFIX,microsoftnewsforkids.org,PROXY
+HOST-SUFFIX,microsoftnewskids.com,PROXY
+HOST-SUFFIX,microsoftnewskids.net,PROXY
+HOST-SUFFIX,microsoftnewskids.org,PROXY
+HOST-SUFFIX,microsoftstart.com,PROXY
+HOST-SUFFIX,msn.cn,PROXY
+HOST-SUFFIX,msn.com,PROXY
+HOST-SUFFIX,msnewskids.com,PROXY
+HOST-SUFFIX,msnewskids.net,PROXY
+HOST-SUFFIX,msnewskids.org,PROXY
+HOST-SUFFIX,msnkids.com,PROXY
+HOST-SUFFIX,start.com,PROXY

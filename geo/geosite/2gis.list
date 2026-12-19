@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/2gis.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,2gis.ae,PROXY
+HOST-SUFFIX,2gis.am,PROXY
+HOST-SUFFIX,2gis.az,PROXY
+HOST-SUFFIX,2gis.by,PROXY
+HOST-SUFFIX,2gis.com,PROXY
+HOST-SUFFIX,2gis.com.cy,PROXY
+HOST-SUFFIX,2gis.cz,PROXY
+HOST-SUFFIX,2gis.ge,PROXY
+HOST-SUFFIX,2gis.kg,PROXY
+HOST-SUFFIX,2gis.kz,PROXY
+HOST-SUFFIX,2gis.ru,PROXY
+HOST-SUFFIX,2gis.tech,PROXY
+HOST-SUFFIX,2gis.tj,PROXY
+HOST-SUFFIX,2gis.uz,PROXY

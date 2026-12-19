@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/marvel.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,marvel.com,PROXY
+HOST-SUFFIX,marvel10thanniversary.com,PROXY
+HOST-SUFFIX,marveldimensionofheroes.com,PROXY
+HOST-SUFFIX,marvelparty.net,PROXY
+HOST-SUFFIX,marvelpinball.com,PROXY
+HOST-SUFFIX,marvelsdoubleagent.com,PROXY
+HOST-SUFFIX,marvelspotlightplays.com,PROXY
+HOST-SUFFIX,marvelsuperheroseptember.com,PROXY
+HOST-SUFFIX,marvelsuperwar.com,PROXY
+HOST-SUFFIX,themarvelexperiencetour.com,PROXY

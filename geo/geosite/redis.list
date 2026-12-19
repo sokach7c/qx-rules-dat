@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/redis.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,redis.io,PROXY
+HOST-SUFFIX,redislabs.com,PROXY

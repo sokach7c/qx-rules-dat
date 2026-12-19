@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dji.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,dji.com,PROXY
+HOST-SUFFIX,dji.ink,PROXY
+HOST-SUFFIX,dji.net,PROXY
+HOST-SUFFIX,djicdn.com,PROXY
+HOST-SUFFIX,djigate.com,PROXY
+HOST-SUFFIX,djiits.com,PROXY
+HOST-SUFFIX,djiops.com,PROXY
+HOST-SUFFIX,djiservice.org,PROXY
+HOST-SUFFIX,robomaster.com,PROXY
+HOST-SUFFIX,skypixel.com,PROXY

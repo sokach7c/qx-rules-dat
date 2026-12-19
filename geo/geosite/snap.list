@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/snap.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,sc-cdn.net,PROXY
+HOST-SUFFIX,sc-gw.com,PROXY
+HOST-SUFFIX,sc-static.net,PROXY
+HOST-SUFFIX,snap-dev.net,PROXY
+HOST-SUFFIX,snap.com,PROXY
+HOST-SUFFIX,snapads.com,PROXY
+HOST-SUFFIX,snapchat.com,PROXY
+HOST-SUFFIX,snapkit.co,PROXY
+HOST,impala-media-production.s3.amazonaws.com,PROXY

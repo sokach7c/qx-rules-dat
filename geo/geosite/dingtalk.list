@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dingtalk.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,ddurl.to,PROXY
+HOST-SUFFIX,dingding.xin,PROXY
+HOST-SUFFIX,dingstore.cn,PROXY
+HOST-SUFFIX,dingtalk.cn,PROXY
+HOST-SUFFIX,dingtalk.com,PROXY
+HOST-SUFFIX,dingtalk.net,PROXY
+HOST-SUFFIX,dingtalkapps.com,PROXY
+HOST-SUFFIX,dingtalkcloud.com,PROXY
+HOST-SUFFIX,laiwang.com,PROXY
+HOST-SUFFIX,lwurl.to,PROXY
+HOST-SUFFIX,ztna-dingtalk.com,PROXY

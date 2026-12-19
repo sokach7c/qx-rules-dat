@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinatelecom.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,189.cn,PROXY
+HOST-SUFFIX,189cube.com,PROXY
+HOST-SUFFIX,189smarthome.com,PROXY
+HOST-SUFFIX,21cn.com,PROXY
+HOST-SUFFIX,bestpay.cn,PROXY
+HOST-SUFFIX,bestpay.com.cn,PROXY
+HOST-SUFFIX,chinatelecom-h.com,PROXY
+HOST-SUFFIX,chinatelecom.com.cn,PROXY
+HOST-SUFFIX,chinatelecomglobal.com,PROXY
+HOST-SUFFIX,chinatelecomhk.com,PROXY
+HOST-SUFFIX,chntel.com,PROXY
+HOST-SUFFIX,ctexcel.ca,PROXY
+HOST-SUFFIX,ctexcel.com,PROXY
+HOST-SUFFIX,ctexcel.com.hk,PROXY
+HOST-SUFFIX,ctexcel.fr,PROXY
+HOST-SUFFIX,ctexcel.us,PROXY
+HOST-SUFFIX,dlife.cn,PROXY
+HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,PROXY
+HOST-SUFFIX,play.cn,PROXY
+HOST-SUFFIX,teleai.com.cn,PROXY
+HOST-SUFFIX,tv189.com,PROXY
+HOST-SUFFIX,vnet.cn,PROXY

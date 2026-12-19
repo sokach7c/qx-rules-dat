@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/trello.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,trello.com,PROXY
+HOST-SUFFIX,trellocdn.com,PROXY

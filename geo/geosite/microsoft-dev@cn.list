@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/microsoft-dev@cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,microsoftreactor.cn,PROXY
+HOST-SUFFIX,microsoftreactor.com.cn,PROXY
+HOST-SUFFIX,reactorms.com.cn,PROXY
+HOST,download.visualstudio.microsoft.com,PROXY
+HOST,vscode.download.prss.microsoft.com,PROXY

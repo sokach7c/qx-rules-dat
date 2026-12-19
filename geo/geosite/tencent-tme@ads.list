@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent-tme@ads.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,ad.tencentmusic.com,PROXY
+HOST-SUFFIX,adbehavior.ximalaya.com,PROXY
+HOST-SUFFIX,ads.service.kugou.com,PROXY
+HOST-SUFFIX,adse.wsa.ximalaya.com,PROXY
+HOST-SUFFIX,adse.ximalaya.com,PROXY
+HOST-SUFFIX,adserviceretry.kglink.cn,PROXY
+HOST-SUFFIX,adserviceretry.kugou.com,PROXY
+HOST-SUFFIX,adstats.tencentmusic.com,PROXY
+HOST-SUFFIX,monitor.music.qq.com,PROXY
+HOST-SUFFIX,report.tencentmusic.com,PROXY
+HOST-SUFFIX,stat.y.qq.com,PROXY
+HOST-SUFFIX,tmead.y.qq.com,PROXY
+HOST-SUFFIX,tmeadcomm.y.qq.com,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qianxin.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,95015.com,PROXY
+HOST-SUFFIX,ceati.org.cn,PROXY
+HOST-SUFFIX,datacon.org.cn,PROXY
+HOST-SUFFIX,qianxin.com,PROXY
+HOST-SUFFIX,qianxincdn.com,PROXY
+HOST-SUFFIX,seclab.online,PROXY
+HOST-SUFFIX,tianshucup.com,PROXY

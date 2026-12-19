@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ishumei.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,fengkongbao.com,PROXY
+HOST-SUFFIX,fengkongcloud.cn,PROXY
+HOST-SUFFIX,fengkongcloud.com,PROXY
+HOST-SUFFIX,ishumei.com,PROXY
+HOST-SUFFIX,portal101.cn,PROXY
+HOST-SUFFIX,portal102.cn,PROXY
+HOST-SUFFIX,portal201.cn,PROXY
+HOST-SUFFIX,portal301.cn,PROXY
+HOST-SUFFIX,tebiefuza.cloud,PROXY
+HOST-SUFFIX,tebiefuza.cn,PROXY

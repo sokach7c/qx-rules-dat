@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bandwagonhost.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,bandwagonhost.com,PROXY
+HOST-SUFFIX,bwh1.net,PROXY
+HOST-SUFFIX,bwh8.net,PROXY
+HOST-SUFFIX,bwh81.net,PROXY
+HOST-SUFFIX,bwh88.net,PROXY
+HOST-SUFFIX,bwh89.net,PROXY
+HOST-SUFFIX,bwhstatus.com,PROXY

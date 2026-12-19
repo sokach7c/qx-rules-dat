@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/clarivate.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,clarivate.com,PROXY
+HOST-SUFFIX,isiknowledge.com,PROXY
+HOST-SUFFIX,newisiknowledge.com,PROXY
+HOST-SUFFIX,webofknowledge.com,PROXY
+HOST-SUFFIX,webofscience.com,PROXY

@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/meituan.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,100.me,PROXY
+HOST-SUFFIX,51ping.com,PROXY
+HOST-SUFFIX,baobaoaichi.cn,PROXY
+HOST-SUFFIX,ddcorp.net,PROXY
+HOST-SUFFIX,ddfresh.net,PROXY
+HOST-SUFFIX,ddimg.mobi,PROXY
+HOST-SUFFIX,ddmaicai.net,PROXY
+HOST-SUFFIX,ddmc.mobi,PROXY
+HOST-SUFFIX,dduser.mobi,PROXY
+HOST-SUFFIX,ddxq.mobi,PROXY
+HOST-SUFFIX,dianping.com,PROXY
+HOST-SUFFIX,dpfile.com,PROXY
+HOST-SUFFIX,imaicai.mobi,PROXY
+HOST-SUFFIX,maoyan.com,PROXY
+HOST-SUFFIX,meituan.com,PROXY
+HOST-SUFFIX,meituan.net,PROXY
+HOST-SUFFIX,mtyun.com,PROXY
+HOST-SUFFIX,neixin.cn,PROXY
+HOST-SUFFIX,sankuai.com,PROXY

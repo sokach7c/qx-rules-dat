@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/paofuyun.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,paofu.cloud,PROXY
+HOST-SUFFIX,paofuyun.me,PROXY

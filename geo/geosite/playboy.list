@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/playboy.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,playboy.com,PROXY
+HOST-SUFFIX,playboy.com.uk,PROXY
+HOST-SUFFIX,playboyplus.com,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/didi@!cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,didi-food.com,PROXY
+HOST-SUFFIX,didiaustralia.blog,PROXY
+HOST-SUFFIX,didiglobal.com,PROXY
+HOST-SUFFIX,didimobility.co.jp,PROXY

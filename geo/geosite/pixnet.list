@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pixnet.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,pimg.tw,PROXY
+HOST-SUFFIX,pixanalytics.com,PROXY
+HOST-SUFFIX,pixfs.net,PROXY
+HOST-SUFFIX,pixinsight.com.tw,PROXY
+HOST-SUFFIX,pixnet.cc,PROXY
+HOST-SUFFIX,pixnet.net,PROXY
+HOST-SUFFIX,pixnet.pro,PROXY
+HOST-SUFFIX,pixnet.tw,PROXY
+HOST-SUFFIX,pixplug.in,PROXY

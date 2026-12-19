@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vixengroup.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,blacked.com,PROXY
+HOST-SUFFIX,blackedraw.com,PROXY
+HOST-SUFFIX,deeper.com,PROXY
+HOST-SUFFIX,milfy.com,PROXY
+HOST-SUFFIX,slayed.com,PROXY
+HOST-SUFFIX,tushy.com,PROXY
+HOST-SUFFIX,tushyraw.com,PROXY
+HOST-SUFFIX,vixen.com,PROXY
+HOST-SUFFIX,vixengroup.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nicegram.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,adsgram.ai,PROXY
+HOST-SUFFIX,nicegram.app,PROXY
+HOST-SUFFIX,nicegram.cloud,PROXY

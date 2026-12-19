@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/geetest.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,geetest.com,PROXY
+HOST,geetest.datasink.sensorsdata.cn,PROXY

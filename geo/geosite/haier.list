@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/haier.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,casarte.com,PROXY
+HOST-SUFFIX,ehaier.com,PROXY
+HOST-SUFFIX,haier.com,PROXY
+HOST-SUFFIX,haier.net,PROXY
+HOST-SUFFIX,haiercash.com,PROXY
+HOST-SUFFIX,haiersmarthomes.com,PROXY
+HOST-SUFFIX,leader.com.cn,PROXY

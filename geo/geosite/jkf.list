@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jkf.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,jkf.net,PROXY
+HOST-SUFFIX,jkface.net,PROXY
+HOST-SUFFIX,jkforum.net,PROXY
+HOST-SUFFIX,jr24h.com,PROXY
+HOST-SUFFIX,jvid.com,PROXY

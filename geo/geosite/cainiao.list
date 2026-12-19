@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cainiao.list
+# Rules: 9 (input=10, pruned=1)
+HOST-SUFFIX,56xiniao.com,PROXY
+HOST-SUFFIX,cainiao-inc.com,PROXY
+HOST-SUFFIX,cainiao.com,PROXY
+HOST-SUFFIX,cainiao.com.cn,PROXY
+HOST-SUFFIX,cainiaoyizhan.com,PROXY
+HOST-SUFFIX,danniao.com,PROXY
+HOST-SUFFIX,dianwoda.cn,PROXY
+HOST-SUFFIX,dianwoda.com,PROXY
+HOST-SUFFIX,guoguo-app.com,PROXY

@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-acg.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,bestdori.com,PROXY
+HOST-SUFFIX,bowlroll.net,PROXY
+HOST-SUFFIX,colorfulstage.com,PROXY
+HOST-SUFFIX,crypton.co.jp,PROXY
+HOST-SUFFIX,lapriere.jp,PROXY
+HOST-SUFFIX,magicalmirai.com,PROXY
+HOST-SUFFIX,mikuexpo.com,PROXY
+HOST-SUFFIX,piapro.net,PROXY
+HOST-SUFFIX,snowmiku.com,PROXY

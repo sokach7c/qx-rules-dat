@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jable.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,cdnlab.live,PROXY
+HOST-SUFFIX,jable.tv,PROXY
+HOST-SUFFIX,mushroomtrack.com,PROXY

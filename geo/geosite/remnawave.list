@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/remnawave.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,docs.rw,PROXY
+HOST-SUFFIX,log.rw,PROXY
+HOST-SUFFIX,remna.dev,PROXY
+HOST-SUFFIX,remna.st,PROXY
+HOST-SUFFIX,try.rw,PROXY

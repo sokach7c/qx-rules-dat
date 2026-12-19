@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pchome.list
+# Rules: 12 (input=13, pruned=1)
+HOST-SUFFIX,ecimg.tw,PROXY
+HOST-SUFFIX,pchome.com.tw,PROXY
+HOST-SUFFIX,pchomeec.tw,PROXY
+HOST-SUFFIX,pchomeonline.com.tw,PROXY
+HOST-SUFFIX,pchomepay.com.tw,PROXY
+HOST-SUFFIX,pcloud.tw,PROXY
+HOST-SUFFIX,pcstore.com.tw,PROXY
+HOST-SUFFIX,piapp.com.tw,PROXY
+HOST-SUFFIX,rakuya.com.tw,PROXY
+HOST-SUFFIX,tagapie.com.tw,PROXY
+HOST-SUFFIX,toget.com.tw,PROXY
+HOST,ecapi-pchome.cdn.hinet.net,PROXY

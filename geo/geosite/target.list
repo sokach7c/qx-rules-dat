@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/target.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,target,PROXY
+HOST-SUFFIX,target.com,PROXY
+HOST-SUFFIX,targetimg1.com,PROXY

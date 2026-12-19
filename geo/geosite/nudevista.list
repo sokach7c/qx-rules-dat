@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nudevista.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,nudevista.com,PROXY
+HOST-SUFFIX,nudevista.es,PROXY
+HOST-SUFFIX,nudevista.net,PROXY
+HOST-SUFFIX,nudevista.vip,PROXY

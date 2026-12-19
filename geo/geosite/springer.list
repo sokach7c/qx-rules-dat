@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/springer.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,apress.com,PROXY
+HOST-SUFFIX,springer.com,PROXY
+HOST-SUFFIX,springerlink.com,PROXY
+HOST-SUFFIX,springernature.com,PROXY
+HOST-SUFFIX,wkap.nl,PROXY

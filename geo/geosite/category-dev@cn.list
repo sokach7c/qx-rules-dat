@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev@cn.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,cdn.jetbrains.com,PROXY
+HOST-SUFFIX,jetbrains.com.cn,PROXY
+HOST-SUFFIX,microsoftreactor.cn,PROXY
+HOST-SUFFIX,microsoftreactor.com.cn,PROXY
+HOST-SUFFIX,reactorms.com.cn,PROXY
+HOST-SUFFIX,researchkit.cn,PROXY
+HOST-SUFFIX,researchkit.com.cn,PROXY
+HOST-SUFFIX,swiftui.cn,PROXY
+HOST-SUFFIX,swiftui.com.cn,PROXY
+HOST,cdn-cn.apple-mapkit.com,PROXY
+HOST,cdn-cn1.apple-mapkit.com,PROXY
+HOST,cdn-cn2.apple-mapkit.com,PROXY
+HOST,cdn-cn3.apple-mapkit.com,PROXY
+HOST,cdn-cn4.apple-mapkit.com,PROXY
+HOST,cdn.ampproject.org,PROXY
+HOST,cdn.apple-mapkit.com,PROXY
+HOST,cdn1.apple-mapkit.com,PROXY
+HOST,cdn2.apple-mapkit.com,PROXY
+HOST,cdn3.apple-mapkit.com,PROXY
+HOST,cdn4.apple-mapkit.com,PROXY
+HOST,crashlyticsreports-pa.googleapis.com,PROXY
+HOST,download.visualstudio.microsoft.com,PROXY
+HOST,firebase-settings.crashlytics.com,PROXY
+HOST,update.crashlytics.com,PROXY
+HOST,vscode.download.prss.microsoft.com,PROXY

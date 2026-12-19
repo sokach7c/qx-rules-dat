@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mozilla@ads.list
+# Rules: 2 (input=2, pruned=0)
+HOST,ads-img.mozilla.org,PROXY
+HOST,ads.mozilla.org,PROXY

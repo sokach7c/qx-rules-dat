@@ -1,0 +1,29 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vokino.list
+# Rules: 27 (input=27, pruned=0)
+HOST-SUFFIX,85b6b2.ws,PROXY
+HOST-SUFFIX,ashdi.vip,PROXY
+HOST-SUFFIX,bottod.pro,PROXY
+HOST-SUFFIX,cdn2cdn.com,PROXY
+HOST-SUFFIX,cdn2site.com,PROXY
+HOST-SUFFIX,cdnsqu.com,PROXY
+HOST-SUFFIX,cdntogo.net,PROXY
+HOST-SUFFIX,digital-cdn.net,PROXY
+HOST-SUFFIX,fotpro135alto.com,PROXY
+HOST-SUFFIX,interkh.com,PROXY
+HOST-SUFFIX,loadbox.ws,PROXY
+HOST-SUFFIX,rstprgapipt.com,PROXY
+HOST-SUFFIX,rtbcdn.cloud,PROXY
+HOST-SUFFIX,showvid.ws,PROXY
+HOST-SUFFIX,srvkp.com,PROXY
+HOST-SUFFIX,stream-balancer-allo-1.live,PROXY
+HOST-SUFFIX,stream-balancer-allo-1.site,PROXY
+HOST-SUFFIX,ukrtelcdn.net,PROXY
+HOST-SUFFIX,userplay.live,PROXY
+HOST-SUFFIX,videobase.biz,PROXY
+HOST-SUFFIX,vkvideo.cloud,PROXY
+HOST-SUFFIX,voidboost.one,PROXY
+HOST-SUFFIX,vokino.co,PROXY
+HOST-SUFFIX,vokino.org,PROXY
+HOST-SUFFIX,vokino.pro,PROXY
+HOST-SUFFIX,vokino.tv,PROXY
+HOST-SUFFIX,werkecdn.me,PROXY

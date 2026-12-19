@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/citic@!cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,citics.com.hk,PROXY
+HOST-SUFFIX,cncbinternational.com,PROXY
+HOST-SUFFIX,csci.hk,PROXY

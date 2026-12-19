@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/avaxhome.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,avh.world,PROXY
+HOST-SUFFIX,avxde.org,PROXY
+HOST-SUFFIX,avxhm.is,PROXY
+HOST-SUFFIX,avxhm.se,PROXY
+HOST-SUFFIX,avxlive.icu,PROXY
+HOST-SUFFIX,xsava.xyz,PROXY
+HOST-SUFFIX,zavat.pw,PROXY

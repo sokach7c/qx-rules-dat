@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/comfy.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,comfy.org,PROXY
+HOST-SUFFIX,comfyci.org,PROXY
+HOST-SUFFIX,comfyregistry.org,PROXY
+HOST-SUFFIX,oystermercury.top,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aljazeera.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,ajplus.net,PROXY
+HOST-SUFFIX,aljazeera.com,PROXY
+HOST-SUFFIX,aljazeera.net,PROXY
+HOST-SUFFIX,palestineremix.com,PROXY
+HOST-SUFFIX,sarajevopodopsadom.com,PROXY
+HOST-SUFFIX,srebrenica360.com,PROXY
+HOST-SUFFIX,syhacked.com,PROXY

@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hkt.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,1010.com.hk,PROXY
+HOST-SUFFIX,esmarthealth.com,PROXY
+HOST-SUFFIX,hkcsl.com,PROXY
+HOST-SUFFIX,hkt,PROXY
+HOST-SUFFIX,hkt-enterprise.com,PROXY
+HOST-SUFFIX,hkt-eye.com,PROXY
+HOST-SUFFIX,hkt.com,PROXY
+HOST-SUFFIX,hkteducation.com,PROXY
+HOST-SUFFIX,hktpremier.com,PROXY
+HOST-SUFFIX,hktshop.com,PROXY
+HOST-SUFFIX,netvigator.com,PROXY
+HOST-SUFFIX,theclub.com.hk,PROXY
+HOST-SUFFIX,uhub.com,PROXY

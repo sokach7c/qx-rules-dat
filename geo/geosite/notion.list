@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/notion.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,notion-static.com,PROXY
+HOST-SUFFIX,notion-status.com,PROXY
+HOST-SUFFIX,notion.com,PROXY
+HOST-SUFFIX,notion.new,PROXY
+HOST-SUFFIX,notion.site,PROXY
+HOST-SUFFIX,notion.so,PROXY
+HOST-SUFFIX,notionusercontent.com,PROXY

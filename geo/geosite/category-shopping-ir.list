@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-shopping-ir.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,digi-kala.com,PROXY
+HOST-SUFFIX,digikala.com,PROXY
+HOST-SUFFIX,digikalabusiness.com,PROXY
+HOST-SUFFIX,digikalajet.com,PROXY
+HOST-SUFFIX,digistyle.com,PROXY
+HOST-SUFFIX,divar.cloud,PROXY
+HOST-SUFFIX,divar.ir,PROXY
+HOST-SUFFIX,divarcdn.com,PROXY
+HOST-SUFFIX,emalls.ir,PROXY
+HOST-SUFFIX,esam.ir,PROXY
+HOST-SUFFIX,janebi.com,PROXY
+HOST-SUFFIX,janebi.ir,PROXY
+HOST-SUFFIX,sheypoor.com,PROXY
+HOST-SUFFIX,torob.com,PROXY
+HOST-SUFFIX,zanbil.ir,PROXY

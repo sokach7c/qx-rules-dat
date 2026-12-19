@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lysol.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,lizol.co.in,PROXY
+HOST-SUFFIX,lysol.ca,PROXY
+HOST-SUFFIX,lysol.cl,PROXY
+HOST-SUFFIX,lysol.cn,PROXY
+HOST-SUFFIX,lysol.co.cr,PROXY
+HOST-SUFFIX,lysol.com,PROXY
+HOST-SUFFIX,lysol.com.cn,PROXY
+HOST-SUFFIX,lysol.com.mx,PROXY
+HOST-SUFFIX,lysol.net,PROXY

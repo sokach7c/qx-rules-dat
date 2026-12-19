@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/readthedocs.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,readthedocs-hosted.com,PROXY
+HOST-SUFFIX,readthedocs.com,PROXY
+HOST-SUFFIX,readthedocs.io,PROXY
+HOST-SUFFIX,readthedocs.org,PROXY

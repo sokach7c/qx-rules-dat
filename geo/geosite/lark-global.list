@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lark-global.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,frontier-lark-lb-v3.lf.bytelb.net,PROXY
+HOST-SUFFIX,lark-passport-qa-sg.net,PROXY
+HOST-SUFFIX,lark.cn,PROXY
+HOST-SUFFIX,larkcloud.com,PROXY
+HOST-SUFFIX,larkcloud.net,PROXY
+HOST-SUFFIX,larkfn.com,PROXY
+HOST-SUFFIX,larkmeetings.cn,PROXY
+HOST-SUFFIX,larkmeetings.com,PROXY
+HOST-SUFFIX,larkoffice.com,PROXY
+HOST-SUFFIX,larkoffice.com.bytedns1.com,PROXY
+HOST-SUFFIX,larkofficeapp-boe.com,PROXY
+HOST-SUFFIX,larkofficeapp-pre.com,PROXY
+HOST-SUFFIX,larkofficeapp.com,PROXY
+HOST-SUFFIX,larkofficeboe.com,PROXY
+HOST-SUFFIX,larkofficecdn.com,PROXY
+HOST-SUFFIX,larkofficeimg.com,PROXY
+HOST-SUFFIX,larkofficepkg.com,PROXY
+HOST-SUFFIX,larkofficepre.com,PROXY
+HOST-SUFFIX,larkrooms.cn,PROXY
+HOST-SUFFIX,larkrooms.com,PROXY
+HOST-SUFFIX,larksuite-pre.com,PROXY
+HOST-SUFFIX,larksuite.com,PROXY
+HOST-SUFFIX,larksuite.com.ttdns1.com,PROXY
+HOST-SUFFIX,larksuite.com.ttdns2.com,PROXY
+HOST-SUFFIX,larksuitecdn.com,PROXY
+HOST-SUFFIX,larksuiteimg-boe.com,PROXY
+HOST-SUFFIX,larksuiteimg-pre.com,PROXY
+HOST-SUFFIX,larksuiteimg.com,PROXY
+HOST-SUFFIX,larkvc.com,PROXY
+HOST-SUFFIX,statuslarkoffice.com,PROXY
+HOST-SUFFIX,thelarkcloud.com,PROXY

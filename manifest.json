@@ -1,0 +1,20 @@
+{
+  "schema": "qx-rules-dat/v1",
+  "upstream_repo": "MetaCubeX/meta-rules-dat",
+  "upstream_branch": "meta",
+  "upstream_sha": "65cb85b26572d5d803a17fb86fae9a17c3fa2c92",
+  "generated_at": "2026-12-19T10:00:04.457543Z",
+  "policy_placeholder": "PROXY",
+  "geoip_no_resolve": true,
+  "pruned": true,
+  "stats": {
+    "files": 2300,
+    "geosite_files": 2039,
+    "geoip_files": 261,
+    "input_rules": 1309319,
+    "output_rules": 1304193,
+    "pruned_rules": 5126,
+    "skipped_lines": 0,
+    "empty_file_count": 8
+  }
+}

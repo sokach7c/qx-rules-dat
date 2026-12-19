@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bridgestone@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bridgestone.cn,PROXY
+HOST-SUFFIX,bridgestone.com.cn,PROXY
+HOST-SUFFIX,nokiantyres.cn,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kindle@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,kindle.cn,PROXY
+HOST-SUFFIX,kindleoasis.cn,PROXY
+HOST-SUFFIX,kindleoasis.com.cn,PROXY

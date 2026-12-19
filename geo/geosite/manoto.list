@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/manoto.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,manoto1.tv,PROXY
+HOST-SUFFIX,manototv.com,PROXY

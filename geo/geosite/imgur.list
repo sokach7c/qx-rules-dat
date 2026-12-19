@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/imgur.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,imgur.com,PROXY
+HOST-SUFFIX,imgur.io,PROXY
+HOST-SUFFIX,imgurinc.com,PROXY

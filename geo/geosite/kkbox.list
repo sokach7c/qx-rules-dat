@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kkbox.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,kfs.io,PROXY
+HOST-SUFFIX,kk.stream,PROXY
+HOST-SUFFIX,kkbox.com,PROXY
+HOST-SUFFIX,kkbox.com.tw,PROXY
+HOST-SUFFIX,kktix.com,PROXY

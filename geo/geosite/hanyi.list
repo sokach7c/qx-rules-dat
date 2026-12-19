@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hanyi.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,fontstar.com.cn,PROXY
+HOST-SUFFIX,hanyi.com,PROXY
+HOST-SUFFIX,hanyi.com.cn,PROXY
+HOST-SUFFIX,hellofont.cn,PROXY
+HOST-SUFFIX,hellowebfont.com,PROXY
+HOST,hellofontpreview.oss-cn-beijing.aliyuncs.com,PROXY
+HOST,hellowebfonts.oss-cn-beijing.aliyuncs.com,PROXY

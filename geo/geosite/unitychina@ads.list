@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unitychina@ads.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,ads.unitychina.cn,PROXY
+HOST-SUFFIX,splash-ads.cdn.unity.cn,PROXY
+HOST-SUFFIX,splash-ads.unitychina.cn,PROXY
+HOST-SUFFIX,unityads.unity.cn,PROXY
+HOST-SUFFIX,unityads.unitychina.cn,PROXY

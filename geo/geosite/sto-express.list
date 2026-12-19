@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sto-express.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,sto-express.cn,PROXY
+HOST-SUFFIX,sto-express.com,PROXY
+HOST-SUFFIX,sto-express.com.cn,PROXY
+HOST-SUFFIX,sto.cn,PROXY
+HOST-SUFFIX,stointl.com,PROXY
+HOST-SUFFIX,stosolution.com,PROXY

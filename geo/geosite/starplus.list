@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/starplus.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,star.api.edge.bamgrid.com,PROXY
+HOST-SUFFIX,star.connections.edge.bamgrid.com,PROXY
+HOST-SUFFIX,star.content.edge.bamgrid.com,PROXY
+HOST-SUFFIX,star.playback.edge.bamgrid.com,PROXY
+HOST-SUFFIX,starott.com,PROXY
+HOST-SUFFIX,starplus.com,PROXY

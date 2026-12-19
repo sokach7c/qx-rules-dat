@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/afdian.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,afdian.com,PROXY
+HOST-SUFFIX,afdian.net,PROXY
+HOST-SUFFIX,afdiancdn.com,PROXY
+HOST-SUFFIX,ifdian.net,PROXY

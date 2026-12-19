@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/symantec.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,symantec.com,PROXY
+HOST-SUFFIX,symantecliveupdate.com,PROXY

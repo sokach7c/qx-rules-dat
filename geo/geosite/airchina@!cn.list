@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/airchina@!cn.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,airchina.ae,PROXY
+HOST-SUFFIX,airchina.at,PROXY
+HOST-SUFFIX,airchina.ca,PROXY
+HOST-SUFFIX,airchina.ch,PROXY
+HOST-SUFFIX,airchina.co.id,PROXY
+HOST-SUFFIX,airchina.co.in,PROXY
+HOST-SUFFIX,airchina.co.th,PROXY
+HOST-SUFFIX,airchina.co.uk,PROXY
+HOST-SUFFIX,airchina.com.au,PROXY
+HOST-SUFFIX,airchina.com.br,PROXY
+HOST-SUFFIX,airchina.com.my,PROXY
+HOST-SUFFIX,airchina.com.ph,PROXY
+HOST-SUFFIX,airchina.com.tw,PROXY
+HOST-SUFFIX,airchina.de,PROXY
+HOST-SUFFIX,airchina.dk,PROXY
+HOST-SUFFIX,airchina.es,PROXY
+HOST-SUFFIX,airchina.fr,PROXY
+HOST-SUFFIX,airchina.gr,PROXY
+HOST-SUFFIX,airchina.hk,PROXY
+HOST-SUFFIX,airchina.hu,PROXY
+HOST-SUFFIX,airchina.it,PROXY
+HOST-SUFFIX,airchina.jp,PROXY
+HOST-SUFFIX,airchina.kr,PROXY
+HOST-SUFFIX,airchina.nz,PROXY
+HOST-SUFFIX,airchina.se,PROXY
+HOST-SUFFIX,airchina.sg,PROXY
+HOST-SUFFIX,airchina.us,PROXY
+HOST-SUFFIX,airchina.vn,PROXY

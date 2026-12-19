@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mortein.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,mortein.cn,PROXY
+HOST-SUFFIX,mortein.co.in,PROXY
+HOST-SUFFIX,mortein.co.nz,PROXY
+HOST-SUFFIX,mortein.co.za,PROXY
+HOST-SUFFIX,mortein.com,PROXY
+HOST-SUFFIX,mortein.com.au,PROXY
+HOST-SUFFIX,mortein.com.br,PROXY
+HOST-SUFFIX,mortein.com.ng,PROXY
+HOST-SUFFIX,mortein.com.pk,PROXY
+HOST-SUFFIX,morteincam.com,PROXY
+HOST-SUFFIX,pifpafarabia.com,PROXY

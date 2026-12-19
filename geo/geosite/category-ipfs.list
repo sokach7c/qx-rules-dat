@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ipfs.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,4everland.io,PROXY
+HOST-SUFFIX,c4rex.co,PROXY
+HOST-SUFFIX,cf-ipfs.com,PROXY
+HOST-SUFFIX,cloudflare-ipfs.com,PROXY
+HOST-SUFFIX,crustwebsites.net,PROXY
+HOST-SUFFIX,dweb.link,PROXY
+HOST-SUFFIX,gateway.pinata.cloud,PROXY
+HOST-SUFFIX,ipfs-gateway.cloud,PROXY
+HOST-SUFFIX,ipfs.anonymize.com,PROXY
+HOST-SUFFIX,ipfs.best-practice.se,PROXY
+HOST-SUFFIX,ipfs.eternum.io,PROXY
+HOST-SUFFIX,ipfs.eth.aragon.network,PROXY
+HOST-SUFFIX,ipfs.fleek.co,PROXY
+HOST-SUFFIX,ipfs.io,PROXY
+HOST-SUFFIX,ipfs.lain.la,PROXY
+HOST-SUFFIX,ipfs.runfission.com,PROXY
+HOST-SUFFIX,ipfs.tech,PROXY
+HOST-SUFFIX,ipns.co,PROXY
+HOST-SUFFIX,jorropo.net,PROXY
+HOST-SUFFIX,nftstorage.link,PROXY
+HOST-SUFFIX,via0.com,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/microsoft-pki.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,msocsp.com,PROXY
+HOST,crl.microsoft.com,PROXY
+HOST,mscrl.microsoft.com,PROXY
+HOST,ocsp.microsoft.com,PROXY
+HOST,oneocsp.microsoft.com,PROXY
+HOST,www.microsoft.com,PROXY

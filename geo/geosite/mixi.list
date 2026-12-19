@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mixi.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,mixi.co.jp,PROXY
+HOST-SUFFIX,mixi.jp,PROXY
+HOST-SUFFIX,mixi.net,PROXY

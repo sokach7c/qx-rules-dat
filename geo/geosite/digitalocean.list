@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/digitalocean.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,digitalocean-ui.com,PROXY
+HOST-SUFFIX,digitalocean.com,PROXY
+HOST-SUFFIX,digitaloceanspaces.com,PROXY
+HOST-SUFFIX,do.co,PROXY
+HOST-SUFFIX,nginxconfig.io,PROXY
+HOST-SUFFIX,ondigitalocean.com,PROXY

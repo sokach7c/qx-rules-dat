@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jd@!cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,jd.co.th,PROXY
+HOST-SUFFIX,jd.hk,PROXY
+HOST-SUFFIX,jd.id,PROXY
+HOST-SUFFIX,jd.ru,PROXY

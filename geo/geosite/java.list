@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/java.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,java,PROXY
+HOST-SUFFIX,java.com,PROXY
+HOST-SUFFIX,java.net,PROXY

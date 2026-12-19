@@ -1,0 +1,26 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-game-platforms-download@cn.list
+# Rules: 24 (input=25, pruned=1)
+HOST,alibaba.cdn.steampipe.steamcontent.com,PROXY
+HOST,assets1.xboxlive.cn,PROXY
+HOST,assets2.xboxlive.cn,PROXY
+HOST,blzdist-d3.necdn.leihuo.netease.com,PROXY
+HOST,blzdist-di.necdn.leihuo.netease.com,PROXY
+HOST,blzdist-hs.necdn.leihuo.netease.com,PROXY
+HOST,blzdist-ow.necdn.leihuo.netease.com,PROXY
+HOST,blzdist-phx.necdn.leihuo.netease.com,PROXY
+HOST,blzdist-wow.necdn.leihuo.netease.com,PROXY
+HOST,cdn-ali.content.steamchina.com,PROXY
+HOST,cdn-qc.content.steamchina.com,PROXY
+HOST,cdn-ws.content.steamchina.com,PROXY
+HOST,dl.delivery.mp.microsoft.com,PROXY
+HOST,dl.steam.clngaa.com,PROXY
+HOST,epicgames-download1-1251447533.file.myqcloud.com,PROXY
+HOST,lv.queniujq.cn,PROXY
+HOST,st-bak.viv.wanwang.space,PROXY
+HOST,st.dl.bscstorage.net,PROXY
+HOST,st.dl.eccdnx.com,PROXY
+HOST,tlu.dl.delivery.mp.microsoft.com,PROXY
+HOST,trts.baishancdnx.cn,PROXY
+HOST,ubisoftconnect.eo-edgefunctions7.com,PROXY
+HOST,uplaypc-s-ubisoft.cdn.ubionline.com.cn,PROXY
+HOST,xz.pphimalayanrt.com,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-telemetry@cn.list
+# Rules: 4 (input=5, pruned=1)
+HOST-SUFFIX,cloudflareinsights-cn.com,PROXY
+HOST,crashlyticsreports-pa.googleapis.com,PROXY
+HOST,firebase-settings.crashlytics.com,PROXY
+HOST,update.crashlytics.com,PROXY

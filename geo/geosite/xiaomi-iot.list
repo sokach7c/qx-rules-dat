@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaomi-iot.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,account.xiaomi.com,PROXY
+HOST-SUFFIX,cn-ha.mqtt.io.mi.com,PROXY
+HOST-SUFFIX,ha.api.io.mi.com,PROXY
+HOST-SUFFIX,miot-spec.org,PROXY

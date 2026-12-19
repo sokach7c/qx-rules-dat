@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-social-media-!cn@ads.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,ads-twitter.com,PROXY
+HOST-SUFFIX,adv.vk.com,PROXY
+HOST-SUFFIX,analytics.facebook.com,PROXY
+HOST-SUFFIX,analytics.vk.com,PROXY
+HOST-SUFFIX,facebookads.com,PROXY
+HOST-SUFFIX,graph-fallback.instagram.com,PROXY
+HOST-SUFFIX,graph.instagram.com,PROXY
+HOST-SUFFIX,ms.vk.com,PROXY
+HOST-SUFFIX,ms.vk.ru,PROXY
+HOST-SUFFIX,pixel.facebook.com,PROXY
+HOST-SUFFIX,target.vk.ru,PROXY
+HOST-SUFFIX,vk-analytics.ru,PROXY
+HOST,adblogger.vk.com,PROXY
+HOST,adblogger.vk.ru,PROXY
+HOST,ads.vk.com,PROXY
+HOST,ads.vk.ru,PROXY
+HOST,adv.vk.ru,PROXY
+HOST,advk.vk.ru,PROXY
+HOST,analytics.vk.ru,PROXY
+HOST,stats.vk-portal.net,PROXY
+HOST,target.vk.com,PROXY

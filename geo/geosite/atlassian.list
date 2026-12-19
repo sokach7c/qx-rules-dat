@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/atlassian.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,atl-paas.net,PROXY
+HOST-SUFFIX,atlassian-dev.net,PROXY
+HOST-SUFFIX,atlassian.com,PROXY
+HOST-SUFFIX,atlassian.net,PROXY
+HOST-SUFFIX,bitbucket.io,PROXY
+HOST-SUFFIX,bitbucket.org,PROXY
+HOST-SUFFIX,jira.com,PROXY
+HOST-SUFFIX,ss-inf.net,PROXY
+HOST-SUFFIX,statuspage.io,PROXY
+HOST-SUFFIX,trello.com,PROXY
+HOST-SUFFIX,trellocdn.com,PROXY

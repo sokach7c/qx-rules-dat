@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sciencedirect.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,sciencedirect.com,PROXY
+HOST-SUFFIX,sciencedirectassets.com,PROXY

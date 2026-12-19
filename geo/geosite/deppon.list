@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/deppon.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,deppon.com,PROXY
+HOST-SUFFIX,deppon.com.cn,PROXY
+HOST-SUFFIX,dpma.cc,PROXY

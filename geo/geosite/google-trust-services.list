@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/google-trust-services.list
+# Rules: 6 (input=12, pruned=6)
+HOST-SUFFIX,pki.goog,PROXY
+HOST,clients1.google.com,PROXY
+HOST,pki-goog.l.google.com,PROXY
+HOST,pki.google.com,PROXY
+HOST,preprod-publicca.googleapis.com,PROXY
+HOST,publicca.googleapis.com,PROXY

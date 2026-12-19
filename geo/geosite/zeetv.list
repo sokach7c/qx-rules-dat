@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zeetv.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,z5.app,PROXY
+HOST-SUFFIX,z5.com,PROXY
+HOST-SUFFIX,zee5.com,PROXY
+HOST-SUFFIX,zee5.in,PROXY
+HOST-SUFFIX,zee5.tv,PROXY
+HOST-SUFFIX,zeebioskop.com,PROXY
+HOST-SUFFIX,zeetv.co.uk,PROXY
+HOST-SUFFIX,zeetv.com,PROXY
+HOST-SUFFIX,zeeuk.com,PROXY

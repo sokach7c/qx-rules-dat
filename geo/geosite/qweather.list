@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qweather.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,hecdn.net,PROXY
+HOST-SUFFIX,heweather.net,PROXY
+HOST-SUFFIX,qweather.com,PROXY
+HOST-SUFFIX,qweather.net,PROXY
+HOST-SUFFIX,qweatherapi.com,PROXY

@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/globalsign.list
+# Rules: 20 (input=21, pruned=1)
+HOST-SUFFIX,alphassl.com,PROXY
+HOST-SUFFIX,easy-signing.com,PROXY
+HOST-SUFFIX,globalsign-media.com,PROXY
+HOST-SUFFIX,globalsign.be,PROXY
+HOST-SUFFIX,globalsign.ch,PROXY
+HOST-SUFFIX,globalsign.cloud,PROXY
+HOST-SUFFIX,globalsign.cn,PROXY
+HOST-SUFFIX,globalsign.co.uk,PROXY
+HOST-SUFFIX,globalsign.com,PROXY
+HOST-SUFFIX,globalsign.com.au,PROXY
+HOST-SUFFIX,globalsign.com.br,PROXY
+HOST-SUFFIX,globalsign.com.hk,PROXY
+HOST-SUFFIX,globalsign.com.sg,PROXY
+HOST-SUFFIX,globalsign.es,PROXY
+HOST-SUFFIX,globalsign.eu,PROXY
+HOST-SUFFIX,globalsign.fr,PROXY
+HOST-SUFFIX,globalsign.net,PROXY
+HOST-SUFFIX,globalsign.nl,PROXY
+HOST-SUFFIX,globalsigncdn.com,PROXY
+HOST,cdn.globalsigncdn.com.cdn.cloudflare.net,PROXY

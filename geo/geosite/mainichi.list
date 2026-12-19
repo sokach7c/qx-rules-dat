@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mainichi.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,machigoto.jp,PROXY
+HOST-SUFFIX,mainichi-athletepartners.jp,PROXY
+HOST-SUFFIX,mainichi.jp,PROXY
+HOST-SUFFIX,mainichibooks.com,PROXY
+HOST-SUFFIX,meijinsen.jp,PROXY
+HOST-SUFFIX,mirailab.tech,PROXY
+HOST-SUFFIX,mottainai.info,PROXY
+HOST-SUFFIX,newsgawakaru.com,PROXY
+HOST-SUFFIX,sponichi.co.jp,PROXY
+HOST-SUFFIX,weekly-economist.com,PROXY

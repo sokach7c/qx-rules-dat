@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ibm.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,appdomain.cloud,PROXY
+HOST-SUFFIX,bluemix.com,PROXY
+HOST-SUFFIX,bluemix.net,PROXY
+HOST-SUFFIX,consul.io,PROXY
+HOST-SUFFIX,hashicorp.com,PROXY
+HOST-SUFFIX,ibm,PROXY
+HOST-SUFFIX,ibm.com,PROXY
+HOST-SUFFIX,ibm.eu,PROXY
+HOST-SUFFIX,ibm.net,PROXY
+HOST-SUFFIX,ibm.us,PROXY
+HOST-SUFFIX,nomadproject.io,PROXY
+HOST-SUFFIX,packer.io,PROXY
+HOST-SUFFIX,s-bluemix.net,PROXY
+HOST-SUFFIX,s81c.com,PROXY
+HOST-SUFFIX,terraform.io,PROXY
+HOST-SUFFIX,vagrantcloud.com,PROXY
+HOST-SUFFIX,vagrantup.com,PROXY
+HOST-SUFFIX,vaultproject.io,PROXY
+HOST-SUFFIX,weather,PROXY
+HOST-SUFFIX,weatherchannel,PROXY

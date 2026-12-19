@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dlsite.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,chobit.cc,PROXY
+HOST-SUFFIX,ci-en.jp,PROXY
+HOST-SUFFIX,ci-en.net,PROXY
+HOST-SUFFIX,dlaf.jp,PROXY
+HOST-SUFFIX,dlsite.com,PROXY
+HOST-SUFFIX,dlsite.com.tw,PROXY
+HOST-SUFFIX,dlsite.jp,PROXY
+HOST-SUFFIX,dlsitestudio.com,PROXY
+HOST-SUFFIX,nijiyome.jp,PROXY
+HOST-SUFFIX,triokini.com,PROXY

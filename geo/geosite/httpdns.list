@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/httpdns.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,httpdns.baidu.com,PROXY
+HOST-SUFFIX,httpdns.baidubce.com,PROXY
+HOST-SUFFIX,httpdns.pro,PROXY
+HOST-SUFFIX,httpsdns.baidu.com,PROXY
+HOST,dns.jd.com,PROXY
+HOST,dns.weibo.cn,PROXY
+HOST,dns.weixin.qq.com,PROXY
+HOST,dns.weixin.qq.com.cn,PROXY
+HOST,httpdns-api.aliyuncs.com,PROXY
+HOST,httpdns-sc.aliyuncs.com,PROXY
+HOST,httpdns.alicdn.com,PROXY
+HOST,httpdns.bilivideo.com,PROXY
+HOST,httpdns.c.cdnhwc2.com,PROXY
+HOST,httpdns.calorietech.com,PROXY
+HOST,httpdns.meituan.com,PROXY
+HOST,httpdns.music.163.com,PROXY
+HOST,httpdns.n.netease.com,PROXY
+HOST,httpdns.push.oppomobile.com,PROXY
+HOST,httpdns.volcengineapi.com,PROXY
+HOST,httpdns.yunxindns.com,PROXY
+HOST,lofter.httpdns.c.163.com,PROXY
+HOST,music.httpdns.c.163.com,PROXY

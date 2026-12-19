@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nodeseek.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,22112211.xyz,PROXY
+HOST-SUFFIX,deepflood.com,PROXY
+HOST-SUFFIX,nodeget.com,PROXY
+HOST-SUFFIX,nodeimage.com,PROXY
+HOST-SUFFIX,nodequality.com,PROXY
+HOST-SUFFIX,nodeseek.com,PROXY
+HOST-SUFFIX,nodeseek.org,PROXY

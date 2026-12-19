@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gettyimages.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,gettyimages.ae,PROXY
+HOST-SUFFIX,gettyimages.at,PROXY
+HOST-SUFFIX,gettyimages.be,PROXY
+HOST-SUFFIX,gettyimages.ca,PROXY
+HOST-SUFFIX,gettyimages.ch,PROXY
+HOST-SUFFIX,gettyimages.co.jp,PROXY
+HOST-SUFFIX,gettyimages.co.nz,PROXY
+HOST-SUFFIX,gettyimages.co.uk,PROXY
+HOST-SUFFIX,gettyimages.com,PROXY
+HOST-SUFFIX,gettyimages.com.au,PROXY
+HOST-SUFFIX,gettyimages.com.br,PROXY
+HOST-SUFFIX,gettyimages.com.mx,PROXY
+HOST-SUFFIX,gettyimages.de,PROXY
+HOST-SUFFIX,gettyimages.dk,PROXY
+HOST-SUFFIX,gettyimages.es,PROXY
+HOST-SUFFIX,gettyimages.fi,PROXY
+HOST-SUFFIX,gettyimages.fr,PROXY
+HOST-SUFFIX,gettyimages.hk,PROXY
+HOST-SUFFIX,gettyimages.ie,PROXY
+HOST-SUFFIX,gettyimages.in,PROXY
+HOST-SUFFIX,gettyimages.it,PROXY
+HOST-SUFFIX,gettyimages.nl,PROXY
+HOST-SUFFIX,gettyimages.no,PROXY
+HOST-SUFFIX,gettyimages.pt,PROXY
+HOST-SUFFIX,gettyimages.se,PROXY

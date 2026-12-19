@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fflogs.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,fflogs.com,PROXY
+HOST-SUFFIX,rpglogs.cn,PROXY
+HOST-SUFFIX,rpglogs.com,PROXY

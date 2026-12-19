@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wholefoodsmarket.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,wfm.com,PROXY
+HOST-SUFFIX,wholecitiesfoundation.org,PROXY
+HOST-SUFFIX,wholefoods.com,PROXY
+HOST-SUFFIX,wholefoodsmarket.co.uk,PROXY
+HOST-SUFFIX,wholefoodsmarket.com,PROXY
+HOST-SUFFIX,wholekidsfoundation.org,PROXY
+HOST-SUFFIX,wholeplanetfoundation.org,PROXY

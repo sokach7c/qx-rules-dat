@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/manorama.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,malayalamanorama.com,PROXY
+HOST-SUFFIX,manorama.com,PROXY
+HOST-SUFFIX,manoramanews.com,PROXY
+HOST-SUFFIX,manoramaonline.com,PROXY
+HOST-SUFFIX,manoramayearbook.in,PROXY
+HOST-SUFFIX,onmanorama.com,PROXY
+HOST-SUFFIX,radiomango.fm,PROXY
+HOST-SUFFIX,theman.in,PROXY
+HOST-SUFFIX,theweek.in,PROXY
+HOST-SUFFIX,vanitaonline.com,PROXY
+HOST-SUFFIX,vanitha.in,PROXY
+HOST-SUFFIX,vanithaveedu.com,PROXY

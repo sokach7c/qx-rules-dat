@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hashicorp.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,consul.io,PROXY
+HOST-SUFFIX,hashicorp.com,PROXY
+HOST-SUFFIX,nomadproject.io,PROXY
+HOST-SUFFIX,packer.io,PROXY
+HOST-SUFFIX,terraform.io,PROXY
+HOST-SUFFIX,vagrantcloud.com,PROXY
+HOST-SUFFIX,vagrantup.com,PROXY
+HOST-SUFFIX,vaultproject.io,PROXY

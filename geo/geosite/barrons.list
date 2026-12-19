@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/barrons.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,barrons-advisor.com,PROXY
+HOST-SUFFIX,barrons-conferences.com,PROXY
+HOST-SUFFIX,barrons.com,PROXY
+HOST-SUFFIX,wsjbarrons.com,PROXY

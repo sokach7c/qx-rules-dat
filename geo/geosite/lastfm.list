@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lastfm.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,last.fm,PROXY
+HOST,lastfm-img.freetls.fastly.net,PROXY
+HOST,lastfm.freetls.fastly.net,PROXY
+HOST,ws.audioscrobbler.com,PROXY

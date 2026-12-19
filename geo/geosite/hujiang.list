@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hujiang.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cctalk.com,PROXY
+HOST-SUFFIX,hjapi.com,PROXY
+HOST-SUFFIX,hjfile.cn,PROXY
+HOST-SUFFIX,hujiang.com,PROXY
+HOST-SUFFIX,yeshj.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/metart.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,metart.com,PROXY
+HOST-SUFFIX,metartnetwork.com,PROXY
+HOST-SUFFIX,metcams.com,PROXY
+HOST-SUFFIX,naiadsystems.com,PROXY
+HOST-SUFFIX,nsimg.net,PROXY

@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-documents-cn.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,1ppt.com,PROXY
+HOST-SUFFIX,360doc.com,PROXY
+HOST-SUFFIX,51pptmoban.com,PROXY
+HOST-SUFFIX,51wendang.com,PROXY
+HOST-SUFFIX,52ppt.com,PROXY
+HOST-SUFFIX,777ppt.com,PROXY
+HOST-SUFFIX,badou.com,PROXY
+HOST-SUFFIX,book118.com,PROXY
+HOST-SUFFIX,daodoc.com,PROXY
+HOST-SUFFIX,doc88.com,PROXY
+HOST-SUFFIX,docin.com,PROXY
+HOST-SUFFIX,douding.cn,PROXY
+HOST-SUFFIX,goldhoe.com,PROXY
+HOST-SUFFIX,haohaodoc.com,PROXY
+HOST-SUFFIX,jinchutou.com,PROXY
+HOST-SUFFIX,lazyer.net,PROXY
+HOST-SUFFIX,renrendoc.com,PROXY
+HOST-SUFFIX,safewk.com,PROXY
+HOST-SUFFIX,taodocs.com,PROXY
+HOST-SUFFIX,wenkeju.com,PROXY
+HOST-SUFFIX,wenkub.com,PROXY
+HOST-SUFFIX,ypppt.com,PROXY
+HOST-SUFFIX,zhijidoc.com,PROXY

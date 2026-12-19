@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wordpress.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,videopress.com,PROXY
+HOST-SUFFIX,w.org,PROXY
+HOST-SUFFIX,wordcamp.org,PROXY
+HOST-SUFFIX,wordpress.com,PROXY
+HOST-SUFFIX,wordpress.net,PROXY
+HOST-SUFFIX,wordpress.org,PROXY
+HOST-SUFFIX,wordpress.tv,PROXY
+HOST-SUFFIX,wp-themes.com,PROXY
+HOST-SUFFIX,wp.com,PROXY
+HOST-SUFFIX,wpvip.com,PROXY

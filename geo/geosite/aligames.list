@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aligames.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,9game.cn,PROXY
+HOST-SUFFIX,aligames.com,PROXY
+HOST-SUFFIX,jiaoyimao.cn,PROXY
+HOST-SUFFIX,jiaoyimao.com,PROXY
+HOST-SUFFIX,lingxigames.com,PROXY

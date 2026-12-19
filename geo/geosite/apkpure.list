@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apkpure.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,apkpure.com,PROXY
+HOST-SUFFIX,apkpure.net,PROXY
+HOST-SUFFIX,apkpures.xyz,PROXY
+HOST-SUFFIX,cdnpure.com,PROXY
+HOST-SUFFIX,pureapk.com,PROXY
+HOST-SUFFIX,winudf.com,PROXY

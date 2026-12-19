@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/op.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,op.gg,PROXY
+HOST,opgg-static.akamaized.net,PROXY

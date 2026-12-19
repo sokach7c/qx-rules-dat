@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ideco-ru.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ideco.dev,PROXY
+HOST-SUFFIX,ideco.ru,PROXY
+HOST-SUFFIX,idecosoftware.ru,PROXY

@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/agilebits.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,1infra.net,PROXY
+HOST-SUFFIX,1password.ca,PROXY
+HOST-SUFFIX,1password.co,PROXY
+HOST-SUFFIX,1password.com,PROXY
+HOST-SUFFIX,1password.community,PROXY
+HOST-SUFFIX,1password.dev,PROXY
+HOST-SUFFIX,1password.eu,PROXY
+HOST-SUFFIX,1password.io,PROXY
+HOST-SUFFIX,1passwordservices.com,PROXY
+HOST-SUFFIX,1passwordusercontent.ca,PROXY
+HOST-SUFFIX,1passwordusercontent.com,PROXY
+HOST-SUFFIX,1passwordusercontent.eu,PROXY
+HOST-SUFFIX,agilebits.com,PROXY
+HOST-SUFFIX,passage.id,PROXY
+HOST,1password.drift.click,PROXY

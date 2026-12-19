@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gismeteo.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,gismeteo.by,PROXY
+HOST-SUFFIX,gismeteo.com,PROXY
+HOST-SUFFIX,gismeteo.net,PROXY
+HOST-SUFFIX,gismeteo.ru,PROXY
+HOST-SUFFIX,gismeteo.st,PROXY
+HOST-SUFFIX,meteofor.com,PROXY
+HOST-SUFFIX,meteofor.st,PROXY

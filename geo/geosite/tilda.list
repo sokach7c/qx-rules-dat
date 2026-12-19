@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tilda.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,tilda.cc,PROXY
+HOST-SUFFIX,tilda.ru,PROXY
+HOST-SUFFIX,tilda.ws,PROXY
+HOST-SUFFIX,tildaapi.com,PROXY
+HOST-SUFFIX,tildacdn.com,PROXY
+HOST-SUFFIX,tildacdn.net,PROXY

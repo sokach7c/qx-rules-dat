@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youzan.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,daogou.ai,PROXY
+HOST-SUFFIX,koudaitong.com,PROXY
+HOST-SUFFIX,quntuantuan.cn,PROXY
+HOST-SUFFIX,xinlingshou.com,PROXY
+HOST-SUFFIX,youzan.com,PROXY
+HOST-SUFFIX,youzanyun.com,PROXY
+HOST-SUFFIX,yzcdn.cn,PROXY

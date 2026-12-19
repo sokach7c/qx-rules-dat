@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dcard.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,dcard.cc,PROXY
+HOST-SUFFIX,dcard.io,PROXY
+HOST-SUFFIX,dcard.link,PROXY
+HOST-SUFFIX,dcard.tw,PROXY

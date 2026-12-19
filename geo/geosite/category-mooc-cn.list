@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-mooc-cn.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,chinesemooc.org,PROXY
+HOST-SUFFIX,cnmooc.org,PROXY
+HOST-SUFFIX,icourse163.org,PROXY
+HOST-SUFFIX,icourses.cn,PROXY
+HOST-SUFFIX,icve.com.cn,PROXY
+HOST-SUFFIX,mooc.cn,PROXY
+HOST-SUFFIX,openlearning.com,PROXY
+HOST-SUFFIX,pmphmooc.com,PROXY
+HOST,moocs.unipus.cn,PROXY
+HOST,opencourse.pku.edu.cn,PROXY
+HOST,study.163.com,PROXY

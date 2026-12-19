@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-speedtest@cn.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,cnspeedtest.cn,PROXY
+HOST-SUFFIX,speed.neu6.edu.cn,PROXY
+HOST-SUFFIX,speed.nju.edu.cn,PROXY
+HOST-SUFFIX,speed.nuaa.edu.cn,PROXY
+HOST-SUFFIX,speed.qlu.edu.cn,PROXY
+HOST-SUFFIX,speed.ujs.edu.cn,PROXY
+HOST-SUFFIX,speed6.ujs.edu.cn,PROXY
+HOST-SUFFIX,speedtest.cn,PROXY
+HOST-SUFFIX,speedtest.mfcyun.com,PROXY
+HOST-SUFFIX,speedtest.shu.edu.cn,PROXY
+HOST-SUFFIX,speedtest.xaut.edu.cn,PROXY
+HOST-SUFFIX,speedtest6.shu.edu.cn,PROXY
+HOST-SUFFIX,test.nju.edu.cn,PROXY
+HOST-SUFFIX,test.ustc.edu.cn,PROXY
+HOST-SUFFIX,test6.nju.edu.cn,PROXY
+HOST-SUFFIX,test6.ustc.edu.cn,PROXY
+HOST-SUFFIX,wangsuceshi.bmcx.com,PROXY
+HOST-SUFFIX,xnfz.seu.edu.cn,PROXY

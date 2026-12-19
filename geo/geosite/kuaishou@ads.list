@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kuaishou@ads.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,adbkwai.com,PROXY
+HOST-SUFFIX,adkwai.com,PROXY
+HOST-SUFFIX,adukwai.com,PROXY
+HOST-SUFFIX,e.kuaishou.cn,PROXY
+HOST-SUFFIX,e.kuaishou.com,PROXY
+HOST,apilog-web.acfun.cn,PROXY
+HOST,log-sdk.gifshow.com,PROXY
+HOST,wlog.kuaishou.com,PROXY

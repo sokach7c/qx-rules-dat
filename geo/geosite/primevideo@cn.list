@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/primevideo@cn.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,amazonprimevideo.cn,PROXY
+HOST-SUFFIX,amazonprimevideo.com.cn,PROXY

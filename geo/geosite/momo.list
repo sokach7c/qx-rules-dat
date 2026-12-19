@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/momo.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,momo.dm,PROXY
+HOST-SUFFIX,momo5188.com,PROXY
+HOST-SUFFIX,momomall.com.tw,PROXY
+HOST-SUFFIX,momoshop.com.tw,PROXY

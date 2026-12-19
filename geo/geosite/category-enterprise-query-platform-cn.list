@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-enterprise-query-platform-cn.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,aiqicha.baidu.com,PROXY
+HOST-SUFFIX,aiqicha.cn,PROXY
+HOST-SUFFIX,aiqicha.com,PROXY
+HOST-SUFFIX,jindidata.com,PROXY
+HOST-SUFFIX,qcc.com,PROXY
+HOST-SUFFIX,qichacha.com,PROXY
+HOST-SUFFIX,qichamao.com,PROXY
+HOST-SUFFIX,qixin.com,PROXY
+HOST-SUFFIX,qyyjt.cn,PROXY
+HOST-SUFFIX,tianyancha.com,PROXY
+HOST-SUFFIX,x315.com,PROXY
+HOST-SUFFIX,xcc.cn,PROXY
+HOST-SUFFIX,xinchacha.com,PROXY

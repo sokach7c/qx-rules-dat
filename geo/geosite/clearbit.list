@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/clearbit.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,clearbit.com,PROXY
+HOST-SUFFIX,clearbitjs.com,PROXY
+HOST-SUFFIX,clearbitscripts.com,PROXY

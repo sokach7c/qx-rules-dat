@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/secom.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,managedpki.ne.jp,PROXY
+HOST-SUFFIX,secom.co.jp,PROXY
+HOST-SUFFIX,secomtrust.net,PROXY

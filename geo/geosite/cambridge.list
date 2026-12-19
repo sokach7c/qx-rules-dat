@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cambridge.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,cam.ac.uk,PROXY
+HOST-SUFFIX,cambridge.org,PROXY
+HOST-SUFFIX,cambridgedigital.net,PROXY
+HOST-SUFFIX,cambridgemaths.org,PROXY
+HOST-SUFFIX,cambridgeschoolshakespeare.com,PROXY
+HOST-SUFFIX,dlib.eastview.com,PROXY

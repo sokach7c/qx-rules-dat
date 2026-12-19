@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dmm-porn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,dmm.co.jp,PROXY
+HOST-SUFFIX,dmmrex.com,PROXY
+HOST-SUFFIX,fanza.jp,PROXY

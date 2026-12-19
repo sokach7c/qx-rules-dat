@@ -1,0 +1,29 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sina.list
+# Rules: 27 (input=58, pruned=31)
+HOST-SUFFIX,97973.com,PROXY
+HOST-SUFFIX,krcom.cn,PROXY
+HOST-SUFFIX,picself.cn,PROXY
+HOST-SUFFIX,sina,PROXY
+HOST-SUFFIX,sina.cn,PROXY
+HOST-SUFFIX,sina.com,PROXY
+HOST-SUFFIX,sina.com.cn,PROXY
+HOST-SUFFIX,sina.net,PROXY
+HOST-SUFFIX,sinaapp.com,PROXY
+HOST-SUFFIX,sinaedge.com,PROXY
+HOST-SUFFIX,sinaimg.cn,PROXY
+HOST-SUFFIX,sinaimg.com,PROXY
+HOST-SUFFIX,sinajs.cn,PROXY
+HOST-SUFFIX,sinajs.com,PROXY
+HOST-SUFFIX,t.cn,PROXY
+HOST-SUFFIX,videoself.cn,PROXY
+HOST-SUFFIX,wbimg.cn,PROXY
+HOST-SUFFIX,wbimg.com,PROXY
+HOST-SUFFIX,wcdn.cn,PROXY
+HOST-SUFFIX,weibo,PROXY
+HOST-SUFFIX,weibo.cn,PROXY
+HOST-SUFFIX,weibo.com,PROXY
+HOST-SUFFIX,weibo.com.cn,PROXY
+HOST-SUFFIX,weibocdn.com,PROXY
+HOST-SUFFIX,weibopay.com,PROXY
+HOST-SUFFIX,xhaiwai.com,PROXY
+HOST-SUFFIX,xn--9krt00a,PROXY

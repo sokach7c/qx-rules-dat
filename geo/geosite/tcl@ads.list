@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tcl@ads.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,ads-api-o.api.leiniao.com,PROXY
+HOST-SUFFIX,ads-api-t.my7v.com,PROXY
+HOST-SUFFIX,ads-o.res.leiniao.com,PROXY
+HOST-SUFFIX,ads-uo.api.leiniao.com,PROXY
+HOST-SUFFIX,ads-ut.api.leiniao.com,PROXY
+HOST-SUFFIX,ads.api.my7v.com,PROXY
+HOST-SUFFIX,euads-o.api.leiniao.com,PROXY
+HOST-SUFFIX,hwads-t.api.my7v.com,PROXY
+HOST-SUFFIX,isms-o.api.my7v.com,PROXY
+HOST-SUFFIX,testads.api.my7v.com,PROXY

@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/walmart.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,w-mt.co,PROXY
+HOST-SUFFIX,wal-mart.com,PROXY
+HOST-SUFFIX,wal.co,PROXY
+HOST-SUFFIX,walmart,PROXY
+HOST-SUFFIX,walmart-content.com,PROXY
+HOST-SUFFIX,walmart.cn,PROXY
+HOST-SUFFIX,walmart.com,PROXY
+HOST-SUFFIX,walmart.pharmacy,PROXY
+HOST-SUFFIX,walmartimages.com,PROXY
+HOST-SUFFIX,wmt.co,PROXY

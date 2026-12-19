@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-android-app-download.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,apkcombo.com,PROXY
+HOST-SUFFIX,apkmirror.com,PROXY
+HOST-SUFFIX,apkpure.com,PROXY
+HOST-SUFFIX,apkpure.net,PROXY
+HOST-SUFFIX,apkpures.xyz,PROXY
+HOST-SUFFIX,cdnpure.com,PROXY
+HOST-SUFFIX,pureapk.com,PROXY
+HOST-SUFFIX,uptodown.com,PROXY
+HOST-SUFFIX,utdstc.com,PROXY
+HOST-SUFFIX,winudf.com,PROXY
+HOST,apkmirror.disqus.com,PROXY

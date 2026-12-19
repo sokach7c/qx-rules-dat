@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/buymeacoffee.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,buymeacoff.ee,PROXY
+HOST-SUFFIX,buymeacoffee.com,PROXY

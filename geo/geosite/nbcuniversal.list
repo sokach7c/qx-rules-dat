@@ -1,0 +1,35 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nbcuniversal.list
+# Rules: 33 (input=33, pruned=0)
+HOST-SUFFIX,bravotv.com,PROXY
+HOST-SUFFIX,dreamworks.com,PROXY
+HOST-SUFFIX,focusfeatures.com,PROXY
+HOST-SUFFIX,hayu.com,PROXY
+HOST-SUFFIX,illumination.com,PROXY
+HOST-SUFFIX,nbc.co,PROXY
+HOST-SUFFIX,nbc.com,PROXY
+HOST-SUFFIX,nbcnews.com,PROXY
+HOST-SUFFIX,nbcolympics.com,PROXY
+HOST-SUFFIX,nbcsports.com,PROXY
+HOST-SUFFIX,nbcudigitaladops.com,PROXY
+HOST-SUFFIX,nbcumv.com,PROXY
+HOST-SUFFIX,nbcuni.com,PROXY
+HOST-SUFFIX,nbcunicareers.com,PROXY
+HOST-SUFFIX,nbcuniversal.com,PROXY
+HOST-SUFFIX,nbcuniversalprivacy.com,PROXY
+HOST-SUFFIX,peacocktv.com,PROXY
+HOST-SUFFIX,s-nbcnews.com,PROXY
+HOST-SUFFIX,telemundo.com,PROXY
+HOST-SUFFIX,udxfpp.com,PROXY
+HOST-SUFFIX,universalbeijingresort.com,PROXY
+HOST-SUFFIX,universalhorrorunleashed.com,PROXY
+HOST-SUFFIX,universalkidsresort.com,PROXY
+HOST-SUFFIX,universalorlando.com,PROXY
+HOST-SUFFIX,universalpictures.co.uk,PROXY
+HOST-SUFFIX,universalpictures.com,PROXY
+HOST-SUFFIX,universalpicturesathome.com,PROXY
+HOST-SUFFIX,universalpicturesinternational.com,PROXY
+HOST-SUFFIX,universalproductsexperiences.com,PROXY
+HOST-SUFFIX,universalstudioshollywood.com,PROXY
+HOST-SUFFIX,universalukproject.co.uk,PROXY
+HOST-SUFFIX,uphe.com,PROXY
+HOST-SUFFIX,usj.co.jp,PROXY

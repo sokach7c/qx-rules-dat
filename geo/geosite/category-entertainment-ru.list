@@ -1,0 +1,37 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment-ru.list
+# Rules: 35 (input=35, pruned=0)
+HOST-SUFFIX,24h.tv,PROXY
+HOST-SUFFIX,amediateka.ru,PROXY
+HOST-SUFFIX,beeline.tv,PROXY
+HOST-SUFFIX,cdnvideo.ru,PROXY
+HOST-SUFFIX,cdnvideohub.com,PROXY
+HOST-SUFFIX,ivi.ru,PROXY
+HOST-SUFFIX,ivi.tv,PROXY
+HOST-SUFFIX,ivicdn.tv,PROXY
+HOST-SUFFIX,kinescopecdn.net,PROXY
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,PROXY
+HOST-SUFFIX,kinopoisk.ru,PROXY
+HOST-SUFFIX,kinorium.com,PROXY
+HOST-SUFFIX,kp.yandex.net,PROXY
+HOST-SUFFIX,more.tv,PROXY
+HOST-SUFFIX,okko.sport,PROXY
+HOST-SUFFIX,okko.tv,PROXY
+HOST-SUFFIX,okkoapi.tv,PROXY
+HOST-SUFFIX,playfamily.ru,PROXY
+HOST-SUFFIX,premier.one,PROXY
+HOST-SUFFIX,promodj.com,PROXY
+HOST-SUFFIX,restream-media.net,PROXY
+HOST-SUFFIX,restream.ru,PROXY
+HOST-SUFFIX,rtbcdn.ru,PROXY
+HOST-SUFFIX,rutube.ru,PROXY
+HOST-SUFFIX,rutube.sport,PROXY
+HOST-SUFFIX,rutubelist.ru,PROXY
+HOST-SUFFIX,smotreshka.tv,PROXY
+HOST-SUFFIX,start.ru,PROXY
+HOST-SUFFIX,trbcdn.net,PROXY
+HOST-SUFFIX,tvigle.ru,PROXY
+HOST-SUFFIX,viju.ru,PROXY
+HOST-SUFFIX,wink.am,PROXY
+HOST-SUFFIX,wink.ru,PROXY
+HOST,kp-config-smart-tv.akamaized.net,PROXY
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,PROXY

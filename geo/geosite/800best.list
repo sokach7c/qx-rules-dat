@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/800best.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,56laile.com,PROXY
+HOST-SUFFIX,800best.cn,PROXY
+HOST-SUFFIX,800best.com,PROXY
+HOST-SUFFIX,800best.com.cn,PROXY
+HOST-SUFFIX,800best.net,PROXY
+HOST-SUFFIX,800bestapi.cn,PROXY
+HOST-SUFFIX,800bestapi.com,PROXY
+HOST-SUFFIX,800bestapp.cn,PROXY
+HOST-SUFFIX,800bestapp.com,PROXY
+HOST-SUFFIX,baishinetwork.com,PROXY
+HOST-SUFFIX,best-inc.com,PROXY
+HOST-SUFFIX,bestcrossborder.com,PROXY
+HOST-SUFFIX,bestdataclub.com,PROXY
+HOST-SUFFIX,bestincapi.cn,PROXY
+HOST-SUFFIX,bestincapi.com,PROXY
+HOST-SUFFIX,bestincapp.cn,PROXY
+HOST-SUFFIX,bestincapp.com,PROXY
+HOST-SUFFIX,linliyz.com,PROXY
+HOST-SUFFIX,qiancangwms.com,PROXY
+HOST-SUFFIX,qianyierp.com,PROXY
+HOST-SUFFIX,t1tms.com,PROXY
+HOST-SUFFIX,t8tms.com,PROXY
+HOST-SUFFIX,t9tms.com,PROXY
+HOST-SUFFIX,tnettms.com,PROXY
+HOST-SUFFIX,wangniuwms.com,PROXY
+HOST-SUFFIX,xinyuanfin.com,PROXY
+HOST-SUFFIX,youyierp.com,PROXY
+HOST-SUFFIX,youyitms.com,PROXY
+HOST-SUFFIX,youyiwms.com,PROXY

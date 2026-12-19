@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple@ads.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,advertising.apple.com,PROXY
+HOST-SUFFIX,api-adservices.apple.com,PROXY
+HOST-SUFFIX,iad.apple.com,PROXY
+HOST-SUFFIX,iadsdk.apple.com,PROXY
+HOST-SUFFIX,qwapi.com,PROXY

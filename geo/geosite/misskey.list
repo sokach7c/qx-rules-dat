@@ -1,0 +1,36 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/misskey.list
+# Rules: 34 (input=34, pruned=0)
+HOST-SUFFIX,9ineverse.com,PROXY
+HOST-SUFFIX,buicha.social,PROXY
+HOST-SUFFIX,gyutte.site,PROXY
+HOST-SUFFIX,labo.wovs.tk,PROXY
+HOST-SUFFIX,maniakey.homes,PROXY
+HOST-SUFFIX,mfmf.club,PROXY
+HOST-SUFFIX,mi.kochudaho.me,PROXY
+HOST-SUFFIX,mi.mashiro.site,PROXY
+HOST-SUFFIX,mi.nakn.jp,PROXY
+HOST-SUFFIX,misskey-square.net,PROXY
+HOST-SUFFIX,misskey.04.si,PROXY
+HOST-SUFFIX,misskey.always-we-need.games,PROXY
+HOST-SUFFIX,misskey.art,PROXY
+HOST-SUFFIX,misskey.cloud,PROXY
+HOST-SUFFIX,misskey.design,PROXY
+HOST-SUFFIX,misskey.flowers,PROXY
+HOST-SUFFIX,misskey.gamelore.fun,PROXY
+HOST-SUFFIX,misskey.gg,PROXY
+HOST-SUFFIX,misskey.io,PROXY
+HOST-SUFFIX,misskey.noellabo.jp,PROXY
+HOST-SUFFIX,misskey.ranranhome.info,PROXY
+HOST-SUFFIX,misskey.stream,PROXY
+HOST-SUFFIX,misskey.yukineko.me,PROXY
+HOST-SUFFIX,misskeyusercontent.jp,PROXY
+HOST-SUFFIX,mk.shrimpia.network,PROXY
+HOST-SUFFIX,mk.yopo.work,PROXY
+HOST-SUFFIX,mof.kemomi.me,PROXY
+HOST-SUFFIX,msk.ilnk.info,PROXY
+HOST-SUFFIX,msk.kitazawa.me,PROXY
+HOST-SUFFIX,nijimiss.moe,PROXY
+HOST-SUFFIX,oekakiskey.com,PROXY
+HOST-SUFFIX,submarin.online,PROXY
+HOST-SUFFIX,sushi.ski,PROXY
+HOST-SUFFIX,trpger.us,PROXY

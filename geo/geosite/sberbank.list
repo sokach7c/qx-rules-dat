@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sberbank.list
+# Rules: 15 (input=18, pruned=3)
+HOST-SUFFIX,bps-sberbank.by,PROXY
+HOST-SUFFIX,cplsb.ru,PROXY
+HOST-SUFFIX,sber-bank.by,PROXY
+HOST-SUFFIX,sber.ru,PROXY
+HOST-SUFFIX,sberbank.com,PROXY
+HOST-SUFFIX,sberbank.ru,PROXY
+HOST-SUFFIX,sberspasibo.ru,PROXY
+HOST-SUFFIX,sbrf.ru,PROXY
+HOST-SUFFIX,spasibo.digital,PROXY
+HOST-SUFFIX,spasibo.market,PROXY
+HOST-SUFFIX,spasibobonus.ru,PROXY
+HOST-SUFFIX,spasibosb.ru,PROXY
+HOST-SUFFIX,spasibosberbank.ru,PROXY
+HOST-SUFFIX,yookassa.ru,PROXY
+HOST-SUFFIX,yoomoney.ru,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cdn-!cn@telemetry.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,akstat.io,PROXY
+HOST-SUFFIX,cloudflareinsights-cn.com,PROXY
+HOST-SUFFIX,cloudflareinsights.com,PROXY

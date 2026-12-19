@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-music.list
+# Rules: 12 (input=19, pruned=7)
+HOST-SUFFIX,applemusic.berlin,PROXY
+HOST-SUFFIX,applemusic.co,PROXY
+HOST-SUFFIX,applemusic.com,PROXY
+HOST-SUFFIX,applemusic.com.au,PROXY
+HOST-SUFFIX,applemusic.hamburg,PROXY
+HOST-SUFFIX,applemusic.wang,PROXY
+HOST-SUFFIX,applemusicconnect.com,PROXY
+HOST-SUFFIX,applemusicfestival.com,PROXY
+HOST-SUFFIX,music.apple.com,PROXY
+HOST-SUFFIX,musickit.net,PROXY
+HOST-SUFFIX,wwwapplemusic.com,PROXY
+HOST,amp-api-edge.media.apple.com,PROXY

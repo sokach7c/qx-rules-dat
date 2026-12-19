@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/corel.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,corel.com,PROXY
+HOST-SUFFIX,corel.net,PROXY
+HOST-SUFFIX,coreldraw.app,PROXY
+HOST-SUFFIX,coreldraw.com,PROXY
+HOST-SUFFIX,corelstore.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/t2-ru.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,b2c-digest.ru,PROXY
+HOST-SUFFIX,t2.ru,PROXY
+HOST-SUFFIX,tele2.ru,PROXY

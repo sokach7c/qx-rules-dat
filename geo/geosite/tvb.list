@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tvb.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,bigbigchannel.com.hk,PROXY
+HOST-SUFFIX,bigbigshop.com,PROXY
+HOST-SUFFIX,encoretvb.com,PROXY
+HOST-SUFFIX,mytvsuper.com,PROXY
+HOST-SUFFIX,neigbuy.com,PROXY
+HOST-SUFFIX,tvb.com,PROXY
+HOST-SUFFIX,tvb.com.au,PROXY
+HOST-SUFFIX,tvbanywhere.com,PROXY
+HOST-SUFFIX,tvbanywhere.com.sg,PROXY
+HOST-SUFFIX,tvbc.com.cn,PROXY
+HOST-SUFFIX,tvbeventpower.com.hk,PROXY
+HOST-SUFFIX,tvbusa.com,PROXY
+HOST-SUFFIX,tvbweekly.com,PROXY
+HOST-SUFFIX,tvmedia.net.au,PROXY

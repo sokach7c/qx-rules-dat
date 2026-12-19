@@ -1,0 +1,37 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kuaishou.list
+# Rules: 35 (input=40, pruned=5)
+HOST-SUFFIX,ac.fun,PROXY
+HOST-SUFFIX,acfun.cn,PROXY
+HOST-SUFFIX,acfun.net,PROXY
+HOST-SUFFIX,acfunchina.cn,PROXY
+HOST-SUFFIX,acfunchina.com,PROXY
+HOST-SUFFIX,acfunchina.net,PROXY
+HOST-SUFFIX,adbkwai.com,PROXY
+HOST-SUFFIX,adkwai.com,PROXY
+HOST-SUFFIX,adukwai.com,PROXY
+HOST-SUFFIX,aixifan.com,PROXY
+HOST-SUFFIX,eckwai.com,PROXY
+HOST-SUFFIX,ecukwai.com,PROXY
+HOST-SUFFIX,gifshow.com,PROXY
+HOST-SUFFIX,inkuai.com,PROXY
+HOST-SUFFIX,inkwai.com,PROXY
+HOST-SUFFIX,ksapisrv.com,PROXY
+HOST-SUFFIX,kskwai.com,PROXY
+HOST-SUFFIX,kspkg.com,PROXY
+HOST-SUFFIX,kuaishou.cn,PROXY
+HOST-SUFFIX,kuaishou.com,PROXY
+HOST-SUFFIX,kuaishouapps.com,PROXY
+HOST-SUFFIX,kuaishoupay.com,PROXY
+HOST-SUFFIX,kuaishouzt.com,PROXY
+HOST-SUFFIX,kwaicdn.com,PROXY
+HOST-SUFFIX,kwaishop.com,PROXY
+HOST-SUFFIX,kwaixiaodian.com,PROXY
+HOST-SUFFIX,kwaiying.com,PROXY
+HOST-SUFFIX,kwaizt.com,PROXY
+HOST-SUFFIX,kwimgs.com,PROXY
+HOST-SUFFIX,mojidoc.com,PROXY
+HOST-SUFFIX,qingque.cn,PROXY
+HOST-SUFFIX,viviv.com,PROXY
+HOST-SUFFIX,wskwai.com,PROXY
+HOST-SUFFIX,wsukwai.com,PROXY
+HOST-SUFFIX,yximgs.com,PROXY

@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/erolabs.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,ero-labs.cloud,PROXY
+HOST-SUFFIX,ero-labs.com,PROXY
+HOST-SUFFIX,ero-labs.fun,PROXY
+HOST-SUFFIX,ero-labs.io,PROXY
+HOST-SUFFIX,ero-labs.net,PROXY
+HOST-SUFFIX,ero-labs.one,PROXY
+HOST-SUFFIX,ero-labs.online,PROXY
+HOST-SUFFIX,ero-labs.site,PROXY
+HOST-SUFFIX,erolabs.cloud,PROXY
+HOST-SUFFIX,erolabs.com,PROXY
+HOST-SUFFIX,erolabs.net,PROXY
+HOST-SUFFIX,erolabs.online,PROXY
+HOST-SUFFIX,erolabsshare.xyz,PROXY

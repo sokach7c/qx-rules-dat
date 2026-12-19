@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/panasonic.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,panasonic,PROXY
+HOST-SUFFIX,panasonic.cn,PROXY
+HOST-SUFFIX,panasonic.com,PROXY
+HOST-SUFFIX,panasonic.jp,PROXY
+HOST-SUFFIX,technics.com,PROXY

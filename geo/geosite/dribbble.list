@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dribbble.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,drbl.in,PROXY
+HOST-SUFFIX,dribbble.com,PROXY

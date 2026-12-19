@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bluesky.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bsky.app,PROXY
+HOST-SUFFIX,bsky.network,PROXY
+HOST-SUFFIX,bsky.social,PROXY

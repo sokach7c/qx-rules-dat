@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/viber.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,s-bid.rmp.rakuten.com,PROXY
+HOST-SUFFIX,vbcdn.com,PROXY
+HOST-SUFFIX,vbcdn.net,PROXY
+HOST-SUFFIX,viber.co,PROXY
+HOST-SUFFIX,viber.com,PROXY
+HOST-SUFFIX,viber.me,PROXY

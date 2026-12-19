@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sourceforge.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,fsdn.com,PROXY
+HOST-SUFFIX,sf.net,PROXY
+HOST-SUFFIX,sourceforge.com,PROXY
+HOST-SUFFIX,sourceforge.net,PROXY

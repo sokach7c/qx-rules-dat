@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/voxmedia.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,cstatic.net,PROXY
+HOST-SUFFIX,curbed.com,PROXY
+HOST-SUFFIX,eater.com,PROXY
+HOST-SUFFIX,funnyordie.com,PROXY
+HOST-SUFFIX,meridian.net,PROXY
+HOST-SUFFIX,polygon.com,PROXY
+HOST-SUFFIX,racked.com,PROXY
+HOST-SUFFIX,recode.net,PROXY
+HOST-SUFFIX,sbnation.com,PROXY
+HOST-SUFFIX,theverge.com,PROXY
+HOST-SUFFIX,vox-cdn.com,PROXY
+HOST-SUFFIX,vox.com,PROXY
+HOST-SUFFIX,voxcreative.com,PROXY
+HOST-SUFFIX,voxfieldguide.com,PROXY
+HOST-SUFFIX,voxmedia.com,PROXY
+HOST-SUFFIX,voxops.net,PROXY

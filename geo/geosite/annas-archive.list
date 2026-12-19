@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/annas-archive.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,annas-archive.gd,PROXY
+HOST-SUFFIX,annas-archive.gl,PROXY
+HOST-SUFFIX,annas-archive.in,PROXY
+HOST-SUFFIX,annas-archive.li,PROXY
+HOST-SUFFIX,annas-archive.org,PROXY
+HOST-SUFFIX,annas-archive.pk,PROXY
+HOST-SUFFIX,annas-archive.pm,PROXY
+HOST-SUFFIX,annas-archive.se,PROXY

@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/amplitude@telemetry.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,api-secure.amplitude.com,PROXY
+HOST-SUFFIX,api-secure.eu.amplitude.com,PROXY
+HOST-SUFFIX,api-sr.amplitude.com,PROXY
+HOST-SUFFIX,api-sr.eu.amplitude.com,PROXY
+HOST-SUFFIX,api.amplitude.com,PROXY
+HOST-SUFFIX,api.eu.amplitude.com,PROXY
+HOST-SUFFIX,api2.amplitude.com,PROXY
+HOST-SUFFIX,assistant-api.amplitude.com,PROXY
+HOST-SUFFIX,assistant-api.eu.amplitude.com,PROXY
+HOST-SUFFIX,cdn.amplitude.com,PROXY
+HOST-SUFFIX,cdn.eu.amplitude.com,PROXY
+HOST-SUFFIX,engagement-static.amplitude.com,PROXY
+HOST-SUFFIX,engagement-static.eu.amplitude.com,PROXY
+HOST-SUFFIX,gs.amplitude.com,PROXY
+HOST-SUFFIX,gs.eu.amplitude.com,PROXY
+HOST-SUFFIX,lab.amplitude.com,PROXY
+HOST-SUFFIX,lab.eu.amplitude.com,PROXY
+HOST-SUFFIX,regionconfig.amplitude.com,PROXY
+HOST-SUFFIX,regionconfig.eu.amplitude.com,PROXY
+HOST-SUFFIX,sr-client-cfg.amplitude.com,PROXY
+HOST-SUFFIX,sr-client-cfg.eu.amplitude.com,PROXY

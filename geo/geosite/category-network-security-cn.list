@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-network-security-cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cnmstl.net,PROXY
+HOST-SUFFIX,fofa.so,PROXY
+HOST-SUFFIX,t00ls.cc,PROXY
+HOST-SUFFIX,t00ls.net,PROXY
+HOST-SUFFIX,tools.team,PROXY

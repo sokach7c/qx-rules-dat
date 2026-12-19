@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ai-ru.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,aiesa.ru,PROXY
+HOST-SUFFIX,alice.yandex.net,PROXY
+HOST-SUFFIX,alice.yandex.ru,PROXY
+HOST-SUFFIX,alicepro.yandex.ru,PROXY
+HOST-SUFFIX,copymonkey.app,PROXY
+HOST-SUFFIX,devmachine.ai,PROXY
+HOST-SUFFIX,gerwin.io,PROXY
+HOST-SUFFIX,giga.chat,PROXY
+HOST-SUFFIX,gptunnel.ru,PROXY
+HOST-SUFFIX,kvantora.ai,PROXY
+HOST-SUFFIX,polza.ai,PROXY
+HOST-SUFFIX,robotext.io,PROXY
+HOST-SUFFIX,rugpt.io,PROXY
+HOST-SUFFIX,tokenator.top,PROXY

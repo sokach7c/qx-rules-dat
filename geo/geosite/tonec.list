@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tonec.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,internetdownloadmanager.com,PROXY
+HOST-SUFFIX,registeridm.com,PROXY
+HOST-SUFFIX,tonec.com,PROXY

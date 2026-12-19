@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/futu.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,futu.cn,PROXY
+HOST-SUFFIX,futu.link,PROXY
+HOST-SUFFIX,futu5.com,PROXY
+HOST-SUFFIX,futuau.com,PROXY
+HOST-SUFFIX,futuesop.com,PROXY
+HOST-SUFFIX,futufin.com,PROXY
+HOST-SUFFIX,futuhk.com,PROXY
+HOST-SUFFIX,futuhk1.com,PROXY
+HOST-SUFFIX,futuhk2.com,PROXY
+HOST-SUFFIX,futuhkapp.com,PROXY
+HOST-SUFFIX,futuhn.com,PROXY
+HOST-SUFFIX,futuholdings.com,PROXY
+HOST-SUFFIX,futuniuniu.com,PROXY
+HOST-SUFFIX,futunn.com,PROXY
+HOST-SUFFIX,futuoa.com,PROXY
+HOST-SUFFIX,futusg.com,PROXY
+HOST-SUFFIX,futustatic.com,PROXY
+HOST-SUFFIX,fututrade.com,PROXY
+HOST-SUFFIX,moomoo.com,PROXY
+HOST-SUFFIX,moomooequity.com,PROXY
+HOST-SUFFIX,moomootrustee.com,PROXY

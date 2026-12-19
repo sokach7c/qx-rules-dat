@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gaijin.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,acesofthunder.net,PROXY
+HOST-SUFFIX,activematter.game,PROXY
+HOST-SUFFIX,artstorm.com,PROXY
+HOST-SUFFIX,crossout.net,PROXY
+HOST-SUFFIX,crsed.net,PROXY
+HOST-SUFFIX,cubicodyssey.game,PROXY
+HOST-SUFFIX,enlisted.net,PROXY
+HOST-SUFFIX,gaijin.net,PROXY
+HOST-SUFFIX,gaijinent.com,PROXY
+HOST-SUFFIX,modernwarships.com,PROXY
+HOST-SUFFIX,star-conflict.com,PROXY
+HOST-SUFFIX,warthunder.com,PROXY
+HOST-SUFFIX,wtmobile.com,PROXY

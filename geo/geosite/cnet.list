@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cnet.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cnet.co.kr,PROXY
+HOST-SUFFIX,cnet.com,PROXY
+HOST-SUFFIX,cnet.de,PROXY
+HOST-SUFFIX,cnetfrance.fr,PROXY
+HOST-SUFFIX,download.com,PROXY

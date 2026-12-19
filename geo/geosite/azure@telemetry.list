@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/azure@telemetry.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,in.applicationinsights.azure.com,PROXY
+HOST,dc.applicationinsights.azure.com,PROXY
+HOST,live.applicationinsights.azure.com,PROXY

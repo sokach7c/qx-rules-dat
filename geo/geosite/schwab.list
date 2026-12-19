@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/schwab.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,aboutschwab.com,PROXY
+HOST-SUFFIX,schwab.co.uk,PROXY
+HOST-SUFFIX,schwab.com,PROXY
+HOST-SUFFIX,schwab.com.hk,PROXY
+HOST-SUFFIX,schwab.com.sg,PROXY
+HOST-SUFFIX,schwabassetmanagement.com,PROXY
+HOST-SUFFIX,schwabcdn.com,PROXY
+HOST-SUFFIX,schwabplan.com,PROXY
+HOST-SUFFIX,thinkorswim.com,PROXY

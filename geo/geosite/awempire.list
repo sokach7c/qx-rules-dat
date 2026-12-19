@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/awempire.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,awempire.com,PROXY
+HOST-SUFFIX,dditsadn.com,PROXY
+HOST-SUFFIX,dditscdn.com,PROXY
+HOST-SUFFIX,docleradn.com,PROXY
+HOST-SUFFIX,doclercdn.com,PROXY

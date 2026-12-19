@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openjsfoundation.list
+# Rules: 12 (input=13, pruned=1)
+HOST-SUFFIX,amp.dev,PROXY
+HOST-SUFFIX,ampproject.com,PROXY
+HOST-SUFFIX,ampproject.net,PROXY
+HOST-SUFFIX,ampproject.org,PROXY
+HOST-SUFFIX,electronjs.org,PROXY
+HOST-SUFFIX,jquery.com,PROXY
+HOST-SUFFIX,jquerymobile.com,PROXY
+HOST-SUFFIX,jqueryui.com,PROXY
+HOST-SUFFIX,mochajs.org,PROXY
+HOST-SUFFIX,nodejs.org,PROXY
+HOST-SUFFIX,openjsf.org,PROXY
+HOST,amp.akamaized.net,PROXY

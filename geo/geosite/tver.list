@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tver.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,dogatch.jp,PROXY
+HOST-SUFFIX,gorin.jp,PROXY
+HOST-SUFFIX,screens-lab.jp,PROXY
+HOST-SUFFIX,tver.co.jp,PROXY
+HOST-SUFFIX,tver.jp,PROXY

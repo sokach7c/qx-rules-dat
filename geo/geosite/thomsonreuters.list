@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/thomsonreuters.list
+# Rules: 32 (input=32, pruned=0)
+HOST-SUFFIX,aranzadi.es,PROXY
+HOST-SUFFIX,corepublishingsolutions.com,PROXY
+HOST-SUFFIX,elite.com,PROXY
+HOST-SUFFIX,legaltracker.com,PROXY
+HOST-SUFFIX,livrariart.com.br,PROXY
+HOST-SUFFIX,reut.rs,PROXY
+HOST-SUFFIX,reuters.com,PROXY
+HOST-SUFFIX,reuters.tv,PROXY
+HOST-SUFFIX,reutersagency.cn,PROXY
+HOST-SUFFIX,reutersmedia.net,PROXY
+HOST-SUFFIX,sweetandmaxwell.co.uk,PROXY
+HOST-SUFFIX,thomsonreuters.ca,PROXY
+HOST-SUFFIX,thomsonreuters.cn,PROXY
+HOST-SUFFIX,thomsonreuters.co.jp,PROXY
+HOST-SUFFIX,thomsonreuters.co.kr,PROXY
+HOST-SUFFIX,thomsonreuters.co.nz,PROXY
+HOST-SUFFIX,thomsonreuters.co.uk,PROXY
+HOST-SUFFIX,thomsonreuters.com,PROXY
+HOST-SUFFIX,thomsonreuters.com.ar,PROXY
+HOST-SUFFIX,thomsonreuters.com.au,PROXY
+HOST-SUFFIX,thomsonreuters.com.br,PROXY
+HOST-SUFFIX,thomsonreuters.com.hk,PROXY
+HOST-SUFFIX,thomsonreuters.com.my,PROXY
+HOST-SUFFIX,thomsonreuters.com.pe,PROXY
+HOST-SUFFIX,thomsonreuters.com.sg,PROXY
+HOST-SUFFIX,thomsonreuters.com.tr,PROXY
+HOST-SUFFIX,thomsonreuters.es,PROXY
+HOST-SUFFIX,thomsonreuters.in,PROXY
+HOST-SUFFIX,thomsonreuters.ru,PROXY
+HOST-SUFFIX,thomsonreutersmexico.com,PROXY
+HOST-SUFFIX,tmsnrt.rs,PROXY
+HOST-SUFFIX,tr.com,PROXY

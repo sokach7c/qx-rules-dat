@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hypergryph@!cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,gryphline.cn,PROXY
+HOST-SUFFIX,gryphline.com,PROXY
+HOST-SUFFIX,gryphline.com.cn,PROXY
+HOST-SUFFIX,gryphline.net,PROXY
+HOST-SUFFIX,hg-cdn.com,PROXY
+HOST-SUFFIX,skport.com,PROXY

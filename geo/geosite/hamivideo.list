@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hamivideo.list
+# Rules: 19 (input=19, pruned=0)
+HOST,apl-hamivideo.cdn.hinet.net,PROXY
+HOST,chatscc-hamivideo2.cdn.hinet.net,PROXY
+HOST,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net,PROXY
+HOST,favoritescc-hamivideo2.cdn.hinet.net,PROXY
+HOST,hamivideo.hinet.net,PROXY
+HOST,hls-hamivideo.cdn.hinet.net,PROXY
+HOST,lgcscc-hamivideo2.cdn.hinet.net,PROXY
+HOST,mobilelive-hamivideo.cdn.hinet.net,PROXY
+HOST,pvr-hamivideo.cdn.hinet.net,PROXY
+HOST,scc-hamivideo.cdn.hinet.net,PROXY
+HOST,scc.ott.hinet.net,PROXY
+HOST,static-hamivideo.cdn.hinet.net,PROXY
+HOST,t.ssp.hinet.net,PROXY
+HOST,thumbnail-hamivideo.cdn.hinet.net,PROXY
+HOST,tlmr-hamivideo2.cdn.hinet.net,PROXY
+HOST,tvcastlive-hamivideo.cdn.hinet.net,PROXY
+HOST,weblive-hamivideo.cdn.hinet.net,PROXY
+HOST,weblivea-hamivideo.cdn.hinet.net,PROXY
+HOST,webvodad-hamivideo.cdn.hinet.net,PROXY

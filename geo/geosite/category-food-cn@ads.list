@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-food-cn@ads.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,logger.qmai.cn,PROXY
+HOST-SUFFIX,tracking.mcdonalds.com.cn,PROXY
+HOST-SUFFIX,trackingprd.hwwt8.com,PROXY
+HOST-SUFFIX,trackserver.shuxinyc.com,PROXY

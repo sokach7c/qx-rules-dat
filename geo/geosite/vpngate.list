@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vpngate.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,opengw.net,PROXY
+HOST-SUFFIX,vpngate.jp,PROXY
+HOST-SUFFIX,vpngate.net,PROXY

@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fluxer.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,fluxer.app,PROXY
+HOST-SUFFIX,fluxer.com,PROXY
+HOST-SUFFIX,fluxer.dev,PROXY
+HOST-SUFFIX,fluxer.gg,PROXY
+HOST-SUFFIX,fluxer.gift,PROXY
+HOST-SUFFIX,fluxer.media,PROXY
+HOST-SUFFIX,fluxer.tools,PROXY
+HOST-SUFFIX,fluxerapp.com,PROXY
+HOST-SUFFIX,fluxerstatic.com,PROXY
+HOST-SUFFIX,fluxerstatus.com,PROXY
+HOST-SUFFIX,fluxerusercontent.com,PROXY

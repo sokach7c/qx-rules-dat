@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youku@telemetry.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,adashx.ut.youku.com,PROXY
+HOST-SUFFIX,e.stat.ykimg.com,PROXY
+HOST-SUFFIX,h-adashx.ut.youku.com,PROXY
+HOST-SUFFIX,lstat.youku.com,PROXY
+HOST-SUFFIX,p-log.ykimg.com,PROXY
+HOST-SUFFIX,passport-log.youku.com,PROXY
+HOST-SUFFIX,s-adashx.ut.youku.com,PROXY
+HOST-SUFFIX,stat.youku.com,PROXY
+HOST-SUFFIX,statis.api.3g.youku.com,PROXY
+HOST-SUFFIX,v6-adashx.ut.youku.com,PROXY

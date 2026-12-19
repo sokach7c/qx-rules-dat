@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/slack.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,slack-core.com,PROXY
+HOST-SUFFIX,slack-edge.com,PROXY
+HOST-SUFFIX,slack-files.com,PROXY
+HOST-SUFFIX,slack-imgs.com,PROXY
+HOST-SUFFIX,slack-msgs.com,PROXY
+HOST-SUFFIX,slack-redir.net,PROXY
+HOST-SUFFIX,slack.com,PROXY
+HOST-SUFFIX,slackb.com,PROXY
+HOST-SUFFIX,slackcertified.com,PROXY
+HOST-SUFFIX,slackdemo.com,PROXY
+HOST-SUFFIX,slackhq.com,PROXY

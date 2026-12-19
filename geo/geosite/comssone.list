@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/comssone.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,comss.club,PROXY
+HOST-SUFFIX,comss.info,PROXY
+HOST-SUFFIX,comss.me,PROXY
+HOST-SUFFIX,comss.net,PROXY
+HOST-SUFFIX,comss.news,PROXY
+HOST-SUFFIX,comss.one,PROXY
+HOST-SUFFIX,comss.online,PROXY
+HOST-SUFFIX,comss.org,PROXY
+HOST-SUFFIX,comss.ru,PROXY

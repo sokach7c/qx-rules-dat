@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/termux.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,termux.com,PROXY
+HOST-SUFFIX,termux.dev,PROXY
+HOST-SUFFIX,termux.org,PROXY

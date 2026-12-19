@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mediachinesegroup.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,chinapress.com.my,PROXY
+HOST-SUFFIX,enanyang.my,PROXY
+HOST-SUFFIX,guangming.com.my,PROXY
+HOST-SUFFIX,mediachinese.com,PROXY
+HOST-SUFFIX,mingpao.com,PROXY
+HOST-SUFFIX,mingpaocanada.com,PROXY
+HOST-SUFFIX,mingpaomonthly.com,PROXY
+HOST-SUFFIX,mingpaotor.com,PROXY
+HOST-SUFFIX,mingpaovan.com,PROXY
+HOST-SUFFIX,mings-fashion.com,PROXY
+HOST-SUFFIX,mings.hk,PROXY
+HOST-SUFFIX,mingshengbao.com,PROXY
+HOST-SUFFIX,mingwatch.com,PROXY
+HOST-SUFFIX,mpfinance.com,PROXY
+HOST-SUFFIX,mpweekly.com,PROXY
+HOST-SUFFIX,mysinchew.com,PROXY
+HOST-SUFFIX,omghk.com,PROXY
+HOST-SUFFIX,sinchew.com.my,PROXY
+HOST-SUFFIX,sinchew.my,PROXY
+HOST-SUFFIX,soccerfanz.com.my,PROXY
+HOST-SUFFIX,yzzk.com,PROXY

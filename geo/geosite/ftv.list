@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ftv.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,4gtv.tv,PROXY
+HOST-SUFFIX,ftv.com.tw,PROXY
+HOST-SUFFIX,ftvnews.com.tw,PROXY

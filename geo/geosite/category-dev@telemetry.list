@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev@telemetry.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,analytics.cloud.unity3d.com,PROXY
+HOST-SUFFIX,cafe.github.com,PROXY
+HOST-SUFFIX,collector.github.com,PROXY
+HOST-SUFFIX,perf-events.cloud.unity3d.com,PROXY
+HOST-SUFFIX,perf.cloud.unity3d.com,PROXY
+HOST,copilot-telemetry-service.githubusercontent.com,PROXY
+HOST,copilot-telemetry.githubusercontent.com,PROXY
+HOST,crashlyticsreports-pa.googleapis.com,PROXY
+HOST,dc.services.visualstudio.com,PROXY
+HOST,firebase-settings.crashlytics.com,PROXY
+HOST,firebaselogging-pa.googleapis.com,PROXY
+HOST,firebaselogging.googleapis.com,PROXY
+HOST,rt.services.visualstudio.com,PROXY
+HOST,update.crashlytics.com,PROXY

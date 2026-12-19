@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/spankbang.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,sb-cd.com,PROXY
+HOST-SUFFIX,spankbang.com,PROXY
+HOST-SUFFIX,spankbang.party,PROXY

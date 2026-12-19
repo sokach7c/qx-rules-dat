@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-payment-ir.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,asanpardakht.com,PROXY
+HOST-SUFFIX,asanpardakht.net,PROXY
+HOST-SUFFIX,behpardakht.com,PROXY
+HOST-SUFFIX,bitbarg.me,PROXY
+HOST-SUFFIX,iranicard.ir,PROXY
+HOST-SUFFIX,mydigipay.com,PROXY
+HOST-SUFFIX,pay.ir,PROXY
+HOST-SUFFIX,payping.ir,PROXY
+HOST-SUFFIX,pec.ir,PROXY
+HOST-SUFFIX,pep.co.ir,PROXY
+HOST-SUFFIX,sadadpsp.ir,PROXY
+HOST-SUFFIX,sep.ir,PROXY
+HOST-SUFFIX,shaparak.ir,PROXY
+HOST-SUFFIX,vandar.app,PROXY
+HOST-SUFFIX,vandar.io,PROXY
+HOST-SUFFIX,weswap.digital,PROXY
+HOST-SUFFIX,zarinpal.com,PROXY

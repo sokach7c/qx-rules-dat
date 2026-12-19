@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/geolocation-cn@telemetry.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,base.api.my7v.com,PROXY
+HOST-SUFFIX,cloudflareinsights-cn.com,PROXY
+HOST-SUFFIX,dc-conf-o.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-conf-t.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-o.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-t.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-uo.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-ut.api.leiniao.com,PROXY
+HOST-SUFFIX,meitustat.com,PROXY
+HOST-SUFFIX,qms-report-o.api.leiniao.com,PROXY
+HOST-SUFFIX,qms-report-t.api.leiniao.com,PROXY
+HOST-SUFFIX,shuqistat.com,PROXY

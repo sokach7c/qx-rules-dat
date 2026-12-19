@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/localizejs.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,localizecdn.com,PROXY
+HOST-SUFFIX,localizejs.com,PROXY
+HOST-SUFFIX,localizestatus.com,PROXY

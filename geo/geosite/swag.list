@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/swag.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,5w.ag,PROXY
+HOST-SUFFIX,swag-live.co,PROXY
+HOST-SUFFIX,swag.live,PROXY

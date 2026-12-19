@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qingtingfm.list
+# Rules: 3 (input=9, pruned=6)
+HOST-SUFFIX,qingting.fm,PROXY
+HOST-SUFFIX,qingtingfm.com,PROXY
+HOST-SUFFIX,qtfm.cn,PROXY

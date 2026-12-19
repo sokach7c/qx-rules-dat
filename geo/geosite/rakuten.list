@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rakuten.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,bfads.net,PROXY
+HOST-SUFFIX,buyservices.com,PROXY
+HOST-SUFFIX,ebates.ca,PROXY
+HOST-SUFFIX,ebates.kr,PROXY
+HOST-SUFFIX,ebates.sg,PROXY
+HOST-SUFFIX,ebatescanada.com,PROXY
+HOST-SUFFIX,ecbsn.com,PROXY
+HOST-SUFFIX,fatwallet.com,PROXY
+HOST-SUFFIX,kobo.com,PROXY
+HOST-SUFFIX,r10s.com,PROXY
+HOST-SUFFIX,r10s.jp,PROXY
+HOST-SUFFIX,rakuten-static.com,PROXY
+HOST-SUFFIX,rakuten.ca,PROXY
+HOST-SUFFIX,rakuten.co.jp,PROXY
+HOST-SUFFIX,rakuten.com,PROXY
+HOST-SUFFIX,rakuten.com.tw,PROXY
+HOST-SUFFIX,rakuten.ne.jp,PROXY
+HOST-SUFFIX,rakuten.tv,PROXY
+HOST-SUFFIX,rakuten.tw,PROXY
+HOST-SUFFIX,rakutenadvertising.com,PROXY
+HOST-SUFFIX,rakutengiftcards.ca,PROXY
+HOST-SUFFIX,rclon.com,PROXY
+HOST-SUFFIX,rebates.jp,PROXY
+HOST-SUFFIX,rrcbsn.com,PROXY
+HOST-SUFFIX,vbcdn.com,PROXY
+HOST-SUFFIX,vbcdn.net,PROXY
+HOST-SUFFIX,viber.co,PROXY
+HOST-SUFFIX,viber.com,PROXY
+HOST-SUFFIX,viber.me,PROXY
+HOST-SUFFIX,viki.com,PROXY

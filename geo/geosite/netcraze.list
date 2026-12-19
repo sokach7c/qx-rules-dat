@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/netcraze.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,crazedns.ru,PROXY
+HOST-SUFFIX,netcraze.club,PROXY
+HOST-SUFFIX,netcraze.link,PROXY
+HOST-SUFFIX,netcraze.pro,PROXY
+HOST-SUFFIX,netcraze.ru,PROXY

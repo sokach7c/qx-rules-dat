@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/teamspeak.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,myteamspeak.com,PROXY
+HOST-SUFFIX,teamspeak-services.com,PROXY
+HOST-SUFFIX,teamspeak.com,PROXY

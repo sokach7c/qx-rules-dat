@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aliyun@ads.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,acjs.aliyun.com,PROXY
+HOST-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com,PROXY
+HOST-SUFFIX,adash.man.aliyuncs.com,PROXY
+HOST-SUFFIX,alimama.alicdn.com,PROXY
+HOST-SUFFIX,atanx.alicdn.com,PROXY
+HOST-SUFFIX,atanx2.alicdn.com,PROXY
+HOST-SUFFIX,baichuan-sdk.alicdn.com,PROXY
+HOST-SUFFIX,nbsdk-baichuan.alicdn.com,PROXY
+HOST-SUFFIX,tce.alicdn.com,PROXY

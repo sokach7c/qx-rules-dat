@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dsn-host.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ds-servers.com,PROXY
+HOST-SUFFIX,dsn.host,PROXY
+HOST-SUFFIX,dsncdn.net,PROXY

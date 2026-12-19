@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/razer@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,razerapi.com,PROXY
+HOST-SUFFIX,razersynapse.com,PROXY
+HOST-SUFFIX,razerzone.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nypost.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,nypost.com,PROXY
+HOST-SUFFIX,nypost.help,PROXY
+HOST-SUFFIX,nypostreprints.com,PROXY

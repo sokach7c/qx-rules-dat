@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jtexpress.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,bxexpress.com.cn,PROXY
+HOST-SUFFIX,cr-cts.com,PROXY
+HOST-SUFFIX,crscm.com,PROXY
+HOST-SUFFIX,jet-ego.com,PROXY
+HOST-SUFFIX,jet-logistics.com,PROXY
+HOST-SUFFIX,jetlogistic.com,PROXY
+HOST-SUFFIX,jnt-express.com.cn,PROXY
+HOST-SUFFIX,jtexpress.cn,PROXY
+HOST-SUFFIX,jtexpress.com,PROXY
+HOST-SUFFIX,jtexpress.com.cn,PROXY
+HOST-SUFFIX,jtexpress.top,PROXY
+HOST-SUFFIX,jtfulfillment.cn,PROXY
+HOST-SUFFIX,jtfulfillment.com,PROXY
+HOST-SUFFIX,jtg2g.com,PROXY
+HOST-SUFFIX,jtjms-ae.com,PROXY
+HOST-SUFFIX,jtjms-br.com,PROXY
+HOST-SUFFIX,jtjms-eg.com,PROXY
+HOST-SUFFIX,jtjms-mx.com,PROXY
+HOST-SUFFIX,jtjms-sa.com,PROXY
+HOST-SUFFIX,upfos.cn,PROXY
+HOST-SUFFIX,upfos.com,PROXY
+HOST-SUFFIX,yl-scm.com,PROXY

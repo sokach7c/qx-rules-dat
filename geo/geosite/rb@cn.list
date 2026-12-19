@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rb@cn.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,aerogard.com.cn,PROXY
+HOST-SUFFIX,airwick.com.cn,PROXY
+HOST-SUFFIX,calgon.cn,PROXY
+HOST-SUFFIX,clearasil.cn,PROXY
+HOST-SUFFIX,clearasil.com.cn,PROXY
+HOST-SUFFIX,dettol.com.cn,PROXY
+HOST-SUFFIX,dishwashingexpert.com.cn,PROXY
+HOST-SUFFIX,durex.com.cn,PROXY
+HOST-SUFFIX,durexchina.com.cn,PROXY
+HOST-SUFFIX,enfinitas.com.cn,PROXY
+HOST-SUFFIX,finish.com.cn,PROXY
+HOST-SUFFIX,lovesexdurex.cn,PROXY
+HOST-SUFFIX,lysol.cn,PROXY
+HOST-SUFFIX,lysol.com.cn,PROXY
+HOST-SUFFIX,meadjohnson.com.cn,PROXY
+HOST-SUFFIX,mortein.cn,PROXY
+HOST-SUFFIX,movefree.cn,PROXY
+HOST-SUFFIX,nurofen.cn,PROXY
+HOST-SUFFIX,nurofen.com.cn,PROXY
+HOST-SUFFIX,reckittbenckiser.cn,PROXY
+HOST-SUFFIX,reckittbenckiser.com.cn,PROXY
+HOST-SUFFIX,strepsils.cn,PROXY
+HOST-SUFFIX,strepsils.com.cn,PROXY
+HOST-SUFFIX,vanish.cn,PROXY
+HOST-SUFFIX,veet.cn,PROXY
+HOST-SUFFIX,veet.com.cn,PROXY
+HOST-SUFFIX,woolite.cn,PROXY
+HOST-SUFFIX,woolite.com.cn,PROXY

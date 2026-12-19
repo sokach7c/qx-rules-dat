@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/piratebay.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,apibay.org,PROXY
+HOST-SUFFIX,pirates-forum.org,PROXY
+HOST-SUFFIX,thepiratebay.org,PROXY
+HOST-SUFFIX,torrindex.net,PROXY

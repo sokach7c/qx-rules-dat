@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hooligapps.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,cuntempire.com,PROXY
+HOST-SUFFIX,cuntwars.com,PROXY
+HOST-SUFFIX,dirtyleague.com,PROXY
+HOST-SUFFIX,faptitans.com,PROXY
+HOST-SUFFIX,hooligapps.com,PROXY
+HOST-SUFFIX,slotbitches.com,PROXY
+HOST-SUFFIX,smutstone.com,PROXY
+HOST-SUFFIX,townofsins.com,PROXY

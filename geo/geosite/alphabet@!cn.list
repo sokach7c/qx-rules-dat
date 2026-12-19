@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/alphabet@!cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST,alt1-mtalk.google.com,PROXY
+HOST,alt2-mtalk.google.com,PROXY
+HOST,alt3-mtalk.google.com,PROXY
+HOST,alt4-mtalk.google.com,PROXY
+HOST,alt5-mtalk.google.com,PROXY
+HOST,alt6-mtalk.google.com,PROXY
+HOST,mtalk.google.com,PROXY

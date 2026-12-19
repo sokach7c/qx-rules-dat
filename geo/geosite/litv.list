@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/litv.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,litv.tv,PROXY
+HOST-SUFFIX,litvfreepc.akamaized.net,PROXY
+HOST-SUFFIX,ofiii.com,PROXY
+HOST,ntdfreemobile-tgc.cdn.hinet.net,PROXY
+HOST,ntdfreepc-tgc.cdn.hinet.net,PROXY
+HOST,ntdfreetv-tgc.cdn.hinet.net,PROXY
+HOST,ntdfreevcpc-tgc.cdn.hinet.net,PROXY
+HOST,ntdofifreemobile-tgc.cdn.hinet.net,PROXY
+HOST,ntdofifreepc-tgc.cdn.hinet.net,PROXY
+HOST,ntdofifreetv-tgc.cdn.hinet.net,PROXY
+HOST,ntdofifreevcpc-tgc.cdn.hinet.net,PROXY

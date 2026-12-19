@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gateio.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,gate.com,PROXY
+HOST-SUFFIX,gate.io,PROXY
+HOST-SUFFIX,gate.tv,PROXY
+HOST-SUFFIX,gateapi.io,PROXY
+HOST-SUFFIX,gatedata.org,PROXY
+HOST-SUFFIX,gateimg.com,PROXY
+HOST-SUFFIX,gateio.live,PROXY
+HOST-SUFFIX,gateio.services,PROXY

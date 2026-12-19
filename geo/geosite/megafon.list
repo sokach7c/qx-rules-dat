@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/megafon.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,inplat.ru,PROXY
+HOST-SUFFIX,megafon.cloud,PROXY
+HOST-SUFFIX,megafon.com,PROXY
+HOST-SUFFIX,megafon.ru,PROXY
+HOST-SUFFIX,megafonpro.ru,PROXY
+HOST-SUFFIX,megapbx.ru,PROXY
+HOST-SUFFIX,megatech-it.ru,PROXY
+HOST-SUFFIX,mgfn.ru,PROXY
+HOST-SUFFIX,mobileid.ru,PROXY
+HOST-SUFFIX,multifon.ru,PROXY
+HOST-SUFFIX,report-megafon.ru,PROXY
+HOST-SUFFIX,scartel.ru,PROXY
+HOST-SUFFIX,xn--80a9a4b.xn--p1ai,PROXY
+HOST-SUFFIX,xn--80aj3b.xn--p1ai,PROXY
+HOST-SUFFIX,xn--80arpq.xn--p1ai,PROXY
+HOST-SUFFIX,yota.ru,PROXY
+HOST-SUFFIX,yotagamer.ru,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/watchout.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,waa.tw,PROXY
+HOST-SUFFIX,watchout.tw,PROXY

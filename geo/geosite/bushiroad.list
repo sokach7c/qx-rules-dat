@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bushiroad.list
+# Rules: 32 (input=32, pruned=0)
+HOST-SUFFIX,argo-bdp.com,PROXY
+HOST-SUFFIX,bang-dream.com,PROXY
+HOST-SUFFIX,bushi-navi.com,PROXY
+HOST-SUFFIX,bushimo.jp,PROXY
+HOST-SUFFIX,bushiroad-creative.com,PROXY
+HOST-SUFFIX,bushiroad-global-online-store.com,PROXY
+HOST-SUFFIX,bushiroad-move.com,PROXY
+HOST-SUFFIX,bushiroad-music.com,PROXY
+HOST-SUFFIX,bushiroad-store.com,PROXY
+HOST-SUFFIX,bushiroad-works.com,PROXY
+HOST-SUFFIX,bushiroad.co.jp,PROXY
+HOST-SUFFIX,bushiroad.com,PROXY
+HOST-SUFFIX,bushiroadgames.com,PROXY
+HOST-SUFFIX,cf-vanguard.com,PROXY
+HOST-SUFFIX,comic-growl.com,PROXY
+HOST-SUFFIX,comicbushi-web.com,PROXY
+HOST-SUFFIX,d4dj-pj.com,PROXY
+HOST-SUFFIX,dreamorder.com,PROXY
+HOST-SUFFIX,fc-buddyfight.com,PROXY
+HOST-SUFFIX,gamebiz.jp,PROXY
+HOST-SUFFIX,gekkan-bushi.com,PROXY
+HOST-SUFFIX,hibiki-cast.jp,PROXY
+HOST-SUFFIX,hikosen.co.jp,PROXY
+HOST-SUFFIX,njpw.co.jp,PROXY
+HOST-SUFFIX,njpw1972.com,PROXY
+HOST-SUFFIX,our-notes.jp,PROXY
+HOST-SUFFIX,rebirth-fy.com,PROXY
+HOST-SUFFIX,revuestarlight.com,PROXY
+HOST-SUFFIX,shadowverse-evolve.com,PROXY
+HOST-SUFFIX,ws-blau.com,PROXY
+HOST-SUFFIX,ws-tcg.com,PROXY
+HOST-SUFFIX,wwr-stardom.com,PROXY

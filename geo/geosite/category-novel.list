@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-novel.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ptzwx.com,PROXY
+HOST-SUFFIX,quanben-xiaoshuo.com,PROXY
+HOST-SUFFIX,quanben.io,PROXY
