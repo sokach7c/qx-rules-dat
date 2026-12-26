@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ixbt.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,ixbt.com,PROXY
+HOST-SUFFIX,ixbt.games,PROXY
+HOST-SUFFIX,ixbt.market,PROXY
+HOST-SUFFIX,ixbt.media,PROXY
+HOST-SUFFIX,ixbt.pro,PROXY
+HOST-SUFFIX,ixbt.ru,PROXY
+HOST-SUFFIX,ixbt.shop,PROXY
+HOST-SUFFIX,ixbt.site,PROXY
+HOST-SUFFIX,ixbt.video,PROXY

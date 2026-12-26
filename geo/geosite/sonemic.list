@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sonemic.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,glitchwave.com,PROXY
+HOST-SUFFIX,rateyourmusic.com,PROXY
+HOST-SUFFIX,rym.fm,PROXY
+HOST-SUFFIX,snmc.io,PROXY
+HOST-SUFFIX,sonematic.net,PROXY
+HOST-SUFFIX,sonemic.com,PROXY

@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/harpercollins.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,bookclubgirl.com,PROXY
+HOST-SUFFIX,collins.co.uk,PROXY
+HOST-SUFFIX,collins.in,PROXY
+HOST-SUFFIX,egmontbooks.co.uk,PROXY
+HOST-SUFFIX,epicreads.com,PROXY
+HOST-SUFFIX,harperacademic.com,PROXY
+HOST-SUFFIX,harperapps.com,PROXY
+HOST-SUFFIX,harpercollins.ca,PROXY
+HOST-SUFFIX,harpercollins.co.in,PROXY
+HOST-SUFFIX,harpercollins.co.uk,PROXY
+HOST-SUFFIX,harpercollins.com,PROXY
+HOST-SUFFIX,harpercollins.com.au,PROXY
+HOST-SUFFIX,harpercollinsadvantage.com,PROXY
+HOST-SUFFIX,harpercollinschildrensbooks.co.uk,PROXY
+HOST-SUFFIX,harpercollinschristian.com,PROXY
+HOST-SUFFIX,harpercollinsspeakersbureau.com,PROXY
+HOST-SUFFIX,hcpdts.com,PROXY
+HOST-SUFFIX,librarylovefest.com,PROXY
+HOST-SUFFIX,natgeokidsbooks.co.uk,PROXY
+HOST-SUFFIX,shelfstuff.com,PROXY

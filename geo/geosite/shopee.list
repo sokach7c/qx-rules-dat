@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/shopee.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,shopee.cl,PROXY
+HOST-SUFFIX,shopee.cn,PROXY
+HOST-SUFFIX,shopee.co.id,PROXY
+HOST-SUFFIX,shopee.co.th,PROXY
+HOST-SUFFIX,shopee.com,PROXY
+HOST-SUFFIX,shopee.com.br,PROXY
+HOST-SUFFIX,shopee.com.co,PROXY
+HOST-SUFFIX,shopee.com.mx,PROXY
+HOST-SUFFIX,shopee.com.my,PROXY
+HOST-SUFFIX,shopee.es,PROXY
+HOST-SUFFIX,shopee.fr,PROXY
+HOST-SUFFIX,shopee.id,PROXY
+HOST-SUFFIX,shopee.in,PROXY
+HOST-SUFFIX,shopee.io,PROXY
+HOST-SUFFIX,shopee.ph,PROXY
+HOST-SUFFIX,shopee.sg,PROXY
+HOST-SUFFIX,shopee.tw,PROXY
+HOST-SUFFIX,shopee.vn,PROXY
+HOST-SUFFIX,shopeemobile.com,PROXY
+HOST-SUFFIX,shopeesz.com,PROXY
+HOST-SUFFIX,shp.ee,PROXY

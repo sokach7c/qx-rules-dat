@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mapbox.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,mapbox.cn,PROXY
+HOST-SUFFIX,mapbox.com,PROXY

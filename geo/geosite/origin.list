@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/origin.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,dawngate.com,PROXY
+HOST-SUFFIX,eastore.com,PROXY
+HOST-SUFFIX,lordofultima.com,PROXY
+HOST-SUFFIX,origin.com,PROXY
+HOST-SUFFIX,origin.tv,PROXY
+HOST,cloudsync-prod.s3.amazonaws.com,PROXY
+HOST,origin-a.akamaihd.net,PROXY
+HOST,rtm.tnt-ea.com,PROXY
+HOST,ssl-lvlt.cdn.ea.com,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/archlinux.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,archlinux.de,PROXY
+HOST-SUFFIX,archlinux.org,PROXY
+HOST-SUFFIX,archlinux.page,PROXY
+HOST-SUFFIX,archlinuxarm.org,PROXY
+HOST-SUFFIX,archlinuxcn.org,PROXY
+HOST-SUFFIX,pkgbuild.com,PROXY

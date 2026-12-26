@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/shuqi.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,11222.cn,PROXY
+HOST-SUFFIX,aliwx.com.cn,PROXY
+HOST-SUFFIX,aliwx.net,PROXY
+HOST-SUFFIX,ishuqi.com,PROXY
+HOST-SUFFIX,newstjk.com,PROXY
+HOST-SUFFIX,shuqi.com,PROXY
+HOST-SUFFIX,shuqiapi.com,PROXY
+HOST-SUFFIX,shuqiread.com,PROXY
+HOST-SUFFIX,shuqireader.com,PROXY
+HOST-SUFFIX,shuqistat.com,PROXY
+HOST-SUFFIX,sqreader.com,PROXY

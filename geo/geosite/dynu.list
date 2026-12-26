@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dynu.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,1cooldns.com,PROXY
+HOST-SUFFIX,4cloud.click,PROXY
+HOST-SUFFIX,accesscam.org,PROXY
+HOST-SUFFIX,bumbleshrimp.com,PROXY
+HOST-SUFFIX,camdvr.org,PROXY
+HOST-SUFFIX,casacam.net,PROXY
+HOST-SUFFIX,ddnsfree.com,PROXY
+HOST-SUFFIX,ddnsgeek.com,PROXY
+HOST-SUFFIX,ddnsguru.com,PROXY
+HOST-SUFFIX,dynuddns.com,PROXY
+HOST-SUFFIX,dynuddns.net,PROXY
+HOST-SUFFIX,freeddns.org,PROXY
+HOST-SUFFIX,giize.com,PROXY
+HOST-SUFFIX,gleeze.com,PROXY
+HOST-SUFFIX,kozow.com,PROXY
+HOST-SUFFIX,loseyourip.com,PROXY
+HOST-SUFFIX,mysynology.net,PROXY
+HOST-SUFFIX,mywire.org,PROXY
+HOST-SUFFIX,ooguy.com,PROXY
+HOST-SUFFIX,theworkpc.com,PROXY
+HOST-SUFFIX,webredirect.org,PROXY

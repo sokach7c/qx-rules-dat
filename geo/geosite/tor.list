@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tor.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,exit,PROXY
+HOST-SUFFIX,onion,PROXY
+HOST-SUFFIX,tor,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ifanr.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,coolbuy.com,PROXY
+HOST-SUFFIX,ifanr.cn,PROXY
+HOST-SUFFIX,ifanr.com,PROXY
+HOST-SUFFIX,ifanr.in,PROXY
+HOST-SUFFIX,ifanrusercontent.com,PROXY
+HOST-SUFFIX,ifanrx.com,PROXY
+HOST-SUFFIX,minapp.com,PROXY

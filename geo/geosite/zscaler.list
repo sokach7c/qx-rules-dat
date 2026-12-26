@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zscaler.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,securecloudtransformation.com,PROXY
+HOST-SUFFIX,securitypreview.com,PROXY
+HOST-SUFFIX,threatlabz.com,PROXY
+HOST-SUFFIX,zdxbeta.net,PROXY
+HOST-SUFFIX,zdxcloud.net,PROXY
+HOST-SUFFIX,zpagov.net,PROXY
+HOST-SUFFIX,zpath.com,PROXY
+HOST-SUFFIX,zscaler.com,PROXY
+HOST-SUFFIX,zscaler.jp,PROXY
+HOST-SUFFIX,zscaler.net,PROXY
+HOST-SUFFIX,zscalerbeta.net,PROXY
+HOST-SUFFIX,zscalergov.net,PROXY
+HOST-SUFFIX,zscalerone.net,PROXY
+HOST-SUFFIX,zscalershift.com,PROXY
+HOST-SUFFIX,zscalerthree.net,PROXY
+HOST-SUFFIX,zscalertwo.net,PROXY
+HOST-SUFFIX,zscloud.net,PROXY

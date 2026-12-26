@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/firebase.list
+# Rules: 21 (input=23, pruned=2)
+HOST-SUFFIX,crashlytics.com,PROXY
+HOST-SUFFIX,firebase.com,PROXY
+HOST-SUFFIX,firebase.dev,PROXY
+HOST-SUFFIX,firebase.google.com,PROXY
+HOST-SUFFIX,firebase.io,PROXY
+HOST-SUFFIX,firebaseapp.com,PROXY
+HOST-SUFFIX,firebaseio.com,PROXY
+HOST,crashlyticsreports-pa.googleapis.com,PROXY
+HOST,firebase.googleapis.com,PROXY
+HOST,firebaseappcheck.googleapis.com,PROXY
+HOST,firebaseappdistribution.googleapis.com,PROXY
+HOST,firebaseapptesters.googleapis.com,PROXY
+HOST,firebasedynamiclinks-ipv4.googleapis.com,PROXY
+HOST,firebasedynamiclinks-ipv6.googleapis.com,PROXY
+HOST,firebasedynamiclinks.googleapis.com,PROXY
+HOST,firebaseinappmessaging.googleapis.com,PROXY
+HOST,firebaseinstallations.googleapis.com,PROXY
+HOST,firebaselogging-pa.googleapis.com,PROXY
+HOST,firebaselogging.googleapis.com,PROXY
+HOST,firebaseperusertopics-pa.googleapis.com,PROXY
+HOST,firebaseremoteconfig.googleapis.com,PROXY

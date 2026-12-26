@@ -1,0 +1,26 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jushuitan.list
+# Rules: 24 (input=24, pruned=0)
+HOST-SUFFIX,315dian.com,PROXY
+HOST-SUFFIX,doucang.cn,PROXY
+HOST-SUFFIX,doucang.com,PROXY
+HOST-SUFFIX,drp321.com,PROXY
+HOST-SUFFIX,erp.cn,PROXY
+HOST-SUFFIX,erp321.cn,PROXY
+HOST-SUFFIX,erp321.com,PROXY
+HOST-SUFFIX,erp321.net,PROXY
+HOST-SUFFIX,jsterp.cn,PROXY
+HOST-SUFFIX,jugongdan.com,PROXY
+HOST-SUFFIX,jushuitan-inc.com,PROXY
+HOST-SUFFIX,jushuitan.cn,PROXY
+HOST-SUFFIX,jushuitan.com,PROXY
+HOST-SUFFIX,jushuitan.net,PROXY
+HOST-SUFFIX,juxieyun.com,PROXY
+HOST-SUFFIX,scm121.cn,PROXY
+HOST-SUFFIX,scm121.com,PROXY
+HOST-SUFFIX,shopss.com,PROXY
+HOST-SUFFIX,shuiyaohuo.cn,PROXY
+HOST-SUFFIX,shuiyaohuo.com,PROXY
+HOST-SUFFIX,surerp.cn,PROXY
+HOST-SUFFIX,surerp.com,PROXY
+HOST-SUFFIX,sursung.cn,PROXY
+HOST-SUFFIX,sursung.com,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tutanota.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,keemail.me,PROXY
+HOST-SUFFIX,tuta.com,PROXY
+HOST-SUFFIX,tuta.io,PROXY
+HOST-SUFFIX,tutamail.com,PROXY
+HOST-SUFFIX,tutanota.com,PROXY
+HOST-SUFFIX,tutanota.de,PROXY

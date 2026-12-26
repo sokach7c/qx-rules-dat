@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lizhi.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,gzlzfm.com,PROXY
+HOST-SUFFIX,lizhi.fm,PROXY
+HOST-SUFFIX,lizhifm.com,PROXY
+HOST-SUFFIX,lizhiinc.com,PROXY
+HOST-SUFFIX,lz310.com,PROXY
+HOST-SUFFIX,lzpipi.com,PROXY

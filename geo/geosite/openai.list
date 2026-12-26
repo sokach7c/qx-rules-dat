@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openai.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,chat.com,PROXY
+HOST-SUFFIX,chatgpt.com,PROXY
+HOST-SUFFIX,chatgpt.livekit.cloud,PROXY
+HOST-SUFFIX,chatgpt.site,PROXY
+HOST-SUFFIX,crixet.com,PROXY
+HOST-SUFFIX,host.livekit.cloud,PROXY
+HOST-SUFFIX,oaistatic.com,PROXY
+HOST-SUFFIX,oaistatsig.com,PROXY
+HOST-SUFFIX,oaiusercontent.com,PROXY
+HOST-SUFFIX,openai.com,PROXY
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,openai.org,PROXY
+HOST-SUFFIX,openaifoundation.org,PROXY
+HOST-SUFFIX,openaimerge.com,PROXY
+HOST-SUFFIX,searchgpt.com,PROXY
+HOST-SUFFIX,sora.com,PROXY
+HOST-SUFFIX,turn.livekit.cloud,PROXY
+HOST,browser-intake-datadoghq.com,PROXY
+HOST,o207216.ingest.sentry.io,PROXY
+HOST,o207216.ingest.us.sentry.io,PROXY
+HOST,o33249.ingest.sentry.io,PROXY
+HOST,o33249.ingest.us.sentry.io,PROXY
+HOST,openai.qualtrics.com,PROXY
+HOST,openaiapi-site.azureedge.net,PROXY
+HOST,openaiassets.blob.core.windows.net,PROXY
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,PROXY
+HOST,openaicom.imgix.net,PROXY
+HOST,openaicomproductionae4b.blob.core.windows.net,PROXY
+HOST,production-openaicom-storage.azureedge.net,PROXY

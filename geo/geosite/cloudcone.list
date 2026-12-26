@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cloudcone.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,clco.cc,PROXY
+HOST-SUFFIX,cloudc.one,PROXY
+HOST-SUFFIX,cloudcone.com,PROXY
+HOST-SUFFIX,cloudcone.net,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openai@ads.list
+# Rules: 6 (input=6, pruned=0)
+HOST,browser-intake-datadoghq.com,PROXY
+HOST,o207216.ingest.sentry.io,PROXY
+HOST,o207216.ingest.us.sentry.io,PROXY
+HOST,o33249.ingest.sentry.io,PROXY
+HOST,o33249.ingest.us.sentry.io,PROXY
+HOST,openai.qualtrics.com,PROXY

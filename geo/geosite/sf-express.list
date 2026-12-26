@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sf-express.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,feng1.com,PROXY
+HOST-SUFFIX,ibobscs.com,PROXY
+HOST-SUFFIX,rongechain.com,PROXY
+HOST-SUFFIX,sf-airlines.com,PROXY
+HOST-SUFFIX,sf-cityrush.com,PROXY
+HOST-SUFFIX,sf-express.com,PROXY
+HOST-SUFFIX,sf-financial.com,PROXY
+HOST-SUFFIX,sf-international.com,PROXY
+HOST-SUFFIX,sf-saas.com,PROXY
+HOST-SUFFIX,sf-tech.com.cn,PROXY
+HOST-SUFFIX,sf.cn,PROXY
+HOST-SUFFIX,sfbuy.com,PROXY
+HOST-SUFFIX,sfcar.hk,PROXY
+HOST-SUFFIX,sffix.cn,PROXY
+HOST-SUFFIX,sfgy.org,PROXY

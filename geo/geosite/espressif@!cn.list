@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/espressif@!cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,esp32.com,PROXY
+HOST-SUFFIX,esp8266.com,PROXY
+HOST-SUFFIX,espressif.com,PROXY

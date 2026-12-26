@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent-dev.list
+# Rules: 15 (input=16, pruned=1)
+HOST-SUFFIX,cnb.cool,PROXY
+HOST-SUFFIX,cnb.space,PROXY
+HOST-SUFFIX,coding.me,PROXY
+HOST-SUFFIX,coding.net,PROXY
+HOST-SUFFIX,openmidas.com,PROXY
+HOST-SUFFIX,qq.design,PROXY
+HOST-SUFFIX,qqgamedesign.com,PROXY
+HOST-SUFFIX,tencent-cloud.cn,PROXY
+HOST-SUFFIX,tencent-cloud.com,PROXY
+HOST-SUFFIX,tencent.design,PROXY
+HOST-SUFFIX,tencentcloud.com,PROXY
+HOST-SUFFIX,tjstats.com,PROXY
+HOST-SUFFIX,wegamedeveloper.com,PROXY
+HOST-SUFFIX,weixinbridge.com,PROXY
+HOST-SUFFIX,weui.io,PROXY

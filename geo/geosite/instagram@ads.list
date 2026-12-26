@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/instagram@ads.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,graph-fallback.instagram.com,PROXY
+HOST-SUFFIX,graph.instagram.com,PROXY

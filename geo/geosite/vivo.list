@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vivo.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,blueos.com.cn,PROXY
+HOST-SUFFIX,budingscan.com,PROXY
+HOST-SUFFIX,iqoo.com,PROXY
+HOST-SUFFIX,vivo.cn,PROXY
+HOST-SUFFIX,vivo.com,PROXY
+HOST-SUFFIX,vivo.com.cn,PROXY
+HOST-SUFFIX,vivoglobal.com,PROXY
+HOST-SUFFIX,vvstc.com,PROXY

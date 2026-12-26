@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ft.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,agendaweek.com,PROXY
+HOST-SUFFIX,excedo.com,PROXY
+HOST-SUFFIX,exec-appointments.com,PROXY
+HOST-SUFFIX,fdiintelligence.com,PROXY
+HOST-SUFFIX,financialadvisoriq.com,PROXY
+HOST-SUFFIX,ft.com,PROXY
+HOST-SUFFIX,ftadviser.com,PROXY
+HOST-SUFFIX,ftchinese.com,PROXY
+HOST-SUFFIX,ftiecla.com,PROXY
+HOST-SUFFIX,fundfire.com,PROXY
+HOST-SUFFIX,gisplanning.com,PROXY
+HOST-SUFFIX,globalriskregulator.com,PROXY
+HOST-SUFFIX,ignites.com,PROXY
+HOST-SUFFIX,ignitesasia.com,PROXY
+HOST-SUFFIX,igniteseurope.com,PROXY
+HOST-SUFFIX,investorschronicle.co.uk,PROXY
+HOST-SUFFIX,mandatewire.com,PROXY
+HOST-SUFFIX,pensions-expert.com,PROXY
+HOST-SUFFIX,pwmnet.com,PROXY
+HOST-SUFFIX,thebanker.com,PROXY
+HOST-SUFFIX,thebankerdatabase.com,PROXY
+HOST-SUFFIX,thenextweb.com,PROXY

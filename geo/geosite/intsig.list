@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/intsig.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,camcard.com,PROXY
+HOST-SUFFIX,camscanner.com,PROXY
+HOST-SUFFIX,intsig.com,PROXY
+HOST-SUFFIX,intsig.net,PROXY
+HOST-SUFFIX,qixin.com,PROXY

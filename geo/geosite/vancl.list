@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vancl.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,vancl.com,PROXY
+HOST-SUFFIX,vanclimg.com,PROXY
+HOST-SUFFIX,vcimg.com,PROXY

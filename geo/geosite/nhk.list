@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nhk.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,nhk,PROXY
+HOST-SUFFIX,nhk.jp,PROXY
+HOST-SUFFIX,nhk.or.jp,PROXY
+HOST-SUFFIX,nhkworld.jp,PROXY

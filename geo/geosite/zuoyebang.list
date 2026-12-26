@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zuoyebang.list
+# Rules: 4 (input=5, pruned=1)
+HOST-SUFFIX,kuaiduizuoye.com,PROXY
+HOST-SUFFIX,zuoyebang.cc,PROXY
+HOST-SUFFIX,zuoyebang.com,PROXY
+HOST-SUFFIX,zybang.com,PROXY

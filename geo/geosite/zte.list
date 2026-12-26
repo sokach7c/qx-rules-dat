@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zte.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,nubia.cn,PROXY
+HOST-SUFFIX,nubia.com,PROXY
+HOST-SUFFIX,redmagic.com,PROXY
+HOST-SUFFIX,zte.com.cn,PROXY
+HOST-SUFFIX,ztedevices.com,PROXY
+HOST-SUFFIX,ztemall.com,PROXY
+HOST-SUFFIX,ztems.com,PROXY

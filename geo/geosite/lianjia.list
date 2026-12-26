@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lianjia.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,beckyroom.com,PROXY
+HOST-SUFFIX,bkzhibo.com,PROXY
+HOST-SUFFIX,ke.com,PROXY
+HOST-SUFFIX,lianjia.com,PROXY
+HOST-SUFFIX,ljcdn.com,PROXY

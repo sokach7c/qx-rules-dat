@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geoip/tf.list
+# Rules: 20 (input=20, pruned=0)
+IP-CIDR,104.28.13.67/32,PROXY,no-resolve
+IP-CIDR,104.28.13.68/31,PROXY,no-resolve
+IP-CIDR,140.248.57.215/32,PROXY,no-resolve
+IP-CIDR,140.248.58.215/32,PROXY,no-resolve
+IP-CIDR,140.248.59.215/32,PROXY,no-resolve
+IP-CIDR,140.248.60.215/32,PROXY,no-resolve
+IP-CIDR,140.248.61.215/32,PROXY,no-resolve
+IP-CIDR,140.248.62.215/32,PROXY,no-resolve
+IP-CIDR,140.248.63.215/32,PROXY,no-resolve
+IP-CIDR,143.246.176.218/32,PROXY,no-resolve
+IP6-CIDR,2401:3620:232:da::/64,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:402d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:403d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:404d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:405d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:406d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:407d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a04:4e41:408d:7000::/52,PROXY,no-resolve
+IP6-CIDR,2a09:bac4:6b0::/45,PROXY,no-resolve
+IP6-CIDR,2a09:bac4:16b0::/45,PROXY,no-resolve

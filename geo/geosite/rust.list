@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rust.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,crates.io,PROXY
+HOST-SUFFIX,docs.rs,PROXY
+HOST-SUFFIX,rust-lang.org,PROXY
+HOST-SUFFIX,rustup.rs,PROXY

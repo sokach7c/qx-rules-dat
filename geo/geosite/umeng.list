@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/umeng.list
+# Rules: 11 (input=32, pruned=21)
+HOST-SUFFIX,cnzz.com,PROXY
+HOST-SUFFIX,mobmore.com,PROXY
+HOST-SUFFIX,new-aaid.umeng.com.gds.alibabadns.com,PROXY
+HOST-SUFFIX,puata.info,PROXY
+HOST-SUFFIX,shujupie.com,PROXY
+HOST-SUFFIX,umeng.com,PROXY
+HOST-SUFFIX,umengcloud.com,PROXY
+HOST-SUFFIX,umsns.com,PROXY
+HOST-SUFFIX,umtrack.com,PROXY
+HOST-SUFFIX,uyunad.com,PROXY
+HOST-SUFFIX,whalecloud.com,PROXY

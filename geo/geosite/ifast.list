@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ifast.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,fsmone.com,PROXY
+HOST-SUFFIX,fsmone.com.hk,PROXY
+HOST-SUFFIX,fsmone.com.my,PROXY
+HOST-SUFFIX,fundsupermart.com,PROXY
+HOST-SUFFIX,ifastcapital.com.my,PROXY
+HOST-SUFFIX,ifastcorp.com,PROXY
+HOST-SUFFIX,ifastfinancial.co.in,PROXY
+HOST-SUFFIX,ifastfinancial.com.hk,PROXY
+HOST-SUFFIX,ifastgb.com,PROXY
+HOST-SUFFIX,ifastgp.com,PROXY
+HOST-SUFFIX,ifastgp.com.hk,PROXY
+HOST-SUFFIX,ifastnetwork.com,PROXY
+HOST-SUFFIX,ifastps.com.cn,PROXY
+HOST-SUFFIX,ifasttv.com,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/greatfire.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,applecensorship.com,PROXY
+HOST-SUFFIX,freebrowser.org,PROXY
+HOST-SUFFIX,freewechat.com,PROXY
+HOST-SUFFIX,freeweibo.com,PROXY
+HOST-SUFFIX,freezhihu.org,PROXY
+HOST-SUFFIX,googlecensorship.org,PROXY
+HOST-SUFFIX,googleplaycensorship.com,PROXY
+HOST-SUFFIX,greatfire.org,PROXY
+HOST-SUFFIX,greatfirevpn.com,PROXY
+HOST-SUFFIX,manyvoices.news,PROXY
+HOST-SUFFIX,pao-pao.net,PROXY
+HOST-SUFFIX,wikiunblocked.org,PROXY

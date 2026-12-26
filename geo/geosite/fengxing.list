@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fengxing.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,fspcdn.com,PROXY
+HOST-SUFFIX,fun.tv,PROXY
+HOST-SUFFIX,funshion.com,PROXY
+HOST-SUFFIX,funshion.net,PROXY
+HOST-SUFFIX,ibidian.com,PROXY
+HOST-SUFFIX,jvcsmart.cn,PROXY
+HOST-SUFFIX,jvcsmart.com.cn,PROXY

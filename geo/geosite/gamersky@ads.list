@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gamersky@ads.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,click.gamersky.com,PROXY
+HOST-SUFFIX,ja.gamersky.com,PROXY
+HOST-SUFFIX,ja1.gamersky.com,PROXY
+HOST-SUFFIX,ja2.gamersky.com,PROXY
+HOST-SUFFIX,wmbd.gamersky.com,PROXY

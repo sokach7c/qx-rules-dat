@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jinshuju.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,jinshuju.net,PROXY
+HOST-SUFFIX,jinshujucdn.com,PROXY
+HOST-SUFFIX,jsj.top,PROXY

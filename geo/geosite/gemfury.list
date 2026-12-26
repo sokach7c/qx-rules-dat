@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gemfury.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,fury.blog,PROXY
+HOST-SUFFIX,fury.co,PROXY
+HOST-SUFFIX,fury.dev,PROXY
+HOST-SUFFIX,fury.help,PROXY
+HOST-SUFFIX,fury.io,PROXY
+HOST-SUFFIX,gemfury.com,PROXY

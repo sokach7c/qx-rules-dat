@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/webflow.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,webflow-ext.com,PROXY
+HOST-SUFFIX,webflow.com,PROXY
+HOST-SUFFIX,webflow.io,PROXY
+HOST-SUFFIX,website-files.com,PROXY

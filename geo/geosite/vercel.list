@@ -1,0 +1,36 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vercel.list
+# Rules: 34 (input=34, pruned=0)
+HOST-SUFFIX,ai-sdk.dev,PROXY
+HOST-SUFFIX,err.sh,PROXY
+HOST-SUFFIX,hyper.is,PROXY
+HOST-SUFFIX,nextjs.org,PROXY
+HOST-SUFFIX,now.sh,PROXY
+HOST-SUFFIX,skills.sh,PROXY
+HOST-SUFFIX,static.fun,PROXY
+HOST-SUFFIX,title.sh,PROXY
+HOST-SUFFIX,turborepo.dev,PROXY
+HOST-SUFFIX,turborepo.org,PROXY
+HOST-SUFFIX,v0.app,PROXY
+HOST-SUFFIX,v0.com,PROXY
+HOST-SUFFIX,vercel-analytics.com,PROXY
+HOST-SUFFIX,vercel-dns.com,PROXY
+HOST-SUFFIX,vercel-insights.com,PROXY
+HOST-SUFFIX,vercel-status.com,PROXY
+HOST-SUFFIX,vercel-storage.com,PROXY
+HOST-SUFFIX,vercel.app,PROXY
+HOST-SUFFIX,vercel.blog,PROXY
+HOST-SUFFIX,vercel.com,PROXY
+HOST-SUFFIX,vercel.dev,PROXY
+HOST-SUFFIX,vercel.events,PROXY
+HOST-SUFFIX,vercel.link,PROXY
+HOST-SUFFIX,vercel.live,PROXY
+HOST-SUFFIX,vercel.pub,PROXY
+HOST-SUFFIX,vercel.sh,PROXY
+HOST-SUFFIX,vercel.store,PROXY
+HOST-SUFFIX,zeit-world.co.uk,PROXY
+HOST-SUFFIX,zeit-world.com,PROXY
+HOST-SUFFIX,zeit-world.net,PROXY
+HOST-SUFFIX,zeit-world.org,PROXY
+HOST-SUFFIX,zeit.co,PROXY
+HOST-SUFFIX,zeit.sh,PROXY
+HOST-SUFFIX,zeitworld.com,PROXY

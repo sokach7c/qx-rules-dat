@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vimeo.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,livestream.com,PROXY
+HOST-SUFFIX,vhx.tv,PROXY
+HOST-SUFFIX,vhxqa1.com,PROXY
+HOST-SUFFIX,vhxqa2.com,PROXY
+HOST-SUFFIX,vhxqa3.com,PROXY
+HOST-SUFFIX,vhxqa4.com,PROXY
+HOST-SUFFIX,vhxqa6.com,PROXY
+HOST-SUFFIX,vimeo-staging.com,PROXY
+HOST-SUFFIX,vimeo-staging2.com,PROXY
+HOST-SUFFIX,vimeo.com,PROXY
+HOST-SUFFIX,vimeo.fr,PROXY
+HOST-SUFFIX,vimeobusiness.com,PROXY
+HOST-SUFFIX,vimeocdn.com,PROXY
+HOST-SUFFIX,vimeogoods.com,PROXY
+HOST-SUFFIX,vimeoondemand.com,PROXY
+HOST-SUFFIX,vimeostatus.com,PROXY

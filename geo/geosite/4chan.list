@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/4chan.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,4cdn.org,PROXY
+HOST-SUFFIX,4chan.org,PROXY
+HOST-SUFFIX,4channel.org,PROXY

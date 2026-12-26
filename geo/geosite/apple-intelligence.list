@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-intelligence.list
+# Rules: 5 (input=5, pruned=0)
+HOST,apple-relay.apple.com,PROXY
+HOST,apple-relay.cloudflare.com,PROXY
+HOST,apple-relay.fastly-edge.com,PROXY
+HOST,apple-relay.mask.apple-dns.net,PROXY
+HOST,gspe1-ssl.ls.apple.com,PROXY

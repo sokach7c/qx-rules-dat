@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/take-two.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,2k.com,PROXY
+HOST-SUFFIX,2kcoretech.online,PROXY
+HOST-SUFFIX,2kct.onl,PROXY
+HOST-SUFFIX,2kgames.com,PROXY
+HOST-SUFFIX,2ksports.com,PROXY
+HOST-SUFFIX,2kweb.online,PROXY
+HOST-SUFFIX,rockstargames.com,PROXY
+HOST-SUFFIX,rockstarnorth.com,PROXY
+HOST-SUFFIX,rsg.ms,PROXY
+HOST-SUFFIX,rsg.sc,PROXY
+HOST-SUFFIX,take2games.com,PROXY
+HOST-SUFFIX,zynga.com,PROXY
+HOST-SUFFIX,zyngaplayersupport.com,PROXY
+HOST-SUFFIX,zyngapoker.com,PROXY
+HOST,gamedownloads-rockstargames-com.akamaized.net,PROXY
+HOST,media-rockstargames-com.akamaized.net,PROXY
+HOST,videos-rockstargames-com.akamaized.net,PROXY

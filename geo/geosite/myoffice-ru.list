@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/myoffice-ru.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,myoffice.ru,PROXY
+HOST-SUFFIX,myoffice.team,PROXY

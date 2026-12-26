@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/reagroup.list
+# Rules: 32 (input=32, pruned=0)
+HOST-SUFFIX,flatmates.com.au,PROXY
+HOST-SUFFIX,hackday.com.au,PROXY
+HOST-SUFFIX,hometrack.com.au,PROXY
+HOST-SUFFIX,housing.com,PROXY
+HOST-SUFFIX,housingcdn.com,PROXY
+HOST-SUFFIX,inventorship.com.au,PROXY
+HOST-SUFFIX,ippstatic.com,PROXY
+HOST-SUFFIX,iproperty.com,PROXY
+HOST-SUFFIX,iproperty.com.my,PROXY
+HOST-SUFFIX,iproperty.com.sg,PROXY
+HOST-SUFFIX,makaan.com,PROXY
+HOST-SUFFIX,move.com,PROXY
+HOST-SUFFIX,moveaws.com,PROXY
+HOST-SUFFIX,myfun.com,PROXY
+HOST-SUFFIX,property.com.au,PROXY
+HOST-SUFFIX,proptiger.com,PROXY
+HOST-SUFFIX,rea-asia.com,PROXY
+HOST-SUFFIX,rea-group.com,PROXY
+HOST-SUFFIX,rea.design,PROXY
+HOST-SUFFIX,rea.global,PROXY
+HOST-SUFFIX,rea.io,PROXY
+HOST-SUFFIX,rea.tech,PROXY
+HOST-SUFFIX,realcommercial.com.au,PROXY
+HOST-SUFFIX,realestate.com.au,PROXY
+HOST-SUFFIX,realtor.com,PROXY
+HOST-SUFFIX,reastatic.net,PROXY
+HOST-SUFFIX,rumah123.com,PROXY
+HOST-SUFFIX,smartexpos.com,PROXY
+HOST-SUFFIX,smartline.com.au,PROXY
+HOST-SUFFIX,spacely.com.au,PROXY
+HOST-SUFFIX,squarefoot.com.hk,PROXY
+HOST-SUFFIX,thinkofliving.com,PROXY

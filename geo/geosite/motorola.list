@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/motorola.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,hellomoto.com,PROXY
+HOST-SUFFIX,moto.com,PROXY
+HOST-SUFFIX,motorola.ca,PROXY
+HOST-SUFFIX,motorola.cl,PROXY
+HOST-SUFFIX,motorola.co,PROXY
+HOST-SUFFIX,motorola.co.id,PROXY
+HOST-SUFFIX,motorola.co.jp,PROXY
+HOST-SUFFIX,motorola.co.th,PROXY
+HOST-SUFFIX,motorola.co.uk,PROXY
+HOST-SUFFIX,motorola.com,PROXY
+HOST-SUFFIX,motorola.com.au,PROXY
+HOST-SUFFIX,motorola.com.co,PROXY
+HOST-SUFFIX,motorola.com.pe,PROXY
+HOST-SUFFIX,motorola.com.pr,PROXY
+HOST-SUFFIX,motorola.de,PROXY
+HOST-SUFFIX,motorola.es,PROXY
+HOST-SUFFIX,motorola.fr,PROXY
+HOST-SUFFIX,motorola.gr,PROXY
+HOST-SUFFIX,motorola.in,PROXY
+HOST-SUFFIX,motorola.it,PROXY
+HOST-SUFFIX,motorola.net,PROXY
+HOST-SUFFIX,motorola.vn,PROXY
+HOST-SUFFIX,motorolacareers.com,PROXY
+HOST-SUFFIX,motorolanews.com,PROXY
+HOST-SUFFIX,motorolasolutions.com,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/4plebs.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,4pcdn.org,PROXY
+HOST-SUFFIX,4plebs.org,PROXY

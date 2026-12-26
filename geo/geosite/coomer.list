@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/coomer.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,coomer.party,PROXY
+HOST-SUFFIX,coomer.st,PROXY
+HOST-SUFFIX,coomer.su,PROXY

@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-dev@cn.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,researchkit.cn,PROXY
+HOST-SUFFIX,researchkit.com.cn,PROXY
+HOST-SUFFIX,swiftui.cn,PROXY
+HOST-SUFFIX,swiftui.com.cn,PROXY
+HOST,cdn-cn.apple-mapkit.com,PROXY
+HOST,cdn-cn1.apple-mapkit.com,PROXY
+HOST,cdn-cn2.apple-mapkit.com,PROXY
+HOST,cdn-cn3.apple-mapkit.com,PROXY
+HOST,cdn-cn4.apple-mapkit.com,PROXY
+HOST,cdn.apple-mapkit.com,PROXY
+HOST,cdn1.apple-mapkit.com,PROXY
+HOST,cdn2.apple-mapkit.com,PROXY
+HOST,cdn3.apple-mapkit.com,PROXY
+HOST,cdn4.apple-mapkit.com,PROXY

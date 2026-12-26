@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dedao.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,biji.com,PROXY
+HOST-SUFFIX,ddmogo.com,PROXY
+HOST-SUFFIX,dedao.cn,PROXY
+HOST-SUFFIX,igetget.cn,PROXY
+HOST-SUFFIX,igetget.com,PROXY
+HOST-SUFFIX,luojilab.com,PROXY
+HOST-SUFFIX,mogoo.com,PROXY
+HOST-SUFFIX,sao.cn,PROXY
+HOST-SUFFIX,saolife.com,PROXY
+HOST-SUFFIX,umiwi.com,PROXY

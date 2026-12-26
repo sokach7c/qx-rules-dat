@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/didi.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,didi-food.com,PROXY
+HOST-SUFFIX,didi.cn,PROXY
+HOST-SUFFIX,didialift.com,PROXY
+HOST-SUFFIX,didiaustralia.blog,PROXY
+HOST-SUFFIX,didichuxing.com,PROXY
+HOST-SUFFIX,didiglobal.com,PROXY
+HOST-SUFFIX,didimobility.co.jp,PROXY
+HOST-SUFFIX,didistatic.com,PROXY
+HOST-SUFFIX,diditaxi.com.cn,PROXY
+HOST-SUFFIX,hongyibo.com.cn,PROXY
+HOST-SUFFIX,udache.com,PROXY
+HOST-SUFFIX,xiaojukeji.com,PROXY

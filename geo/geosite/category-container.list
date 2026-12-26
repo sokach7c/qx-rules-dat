@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-container.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,azurecr.io,PROXY
+HOST-SUFFIX,docker.io,PROXY
+HOST-SUFFIX,ecr.aws,PROXY
+HOST-SUFFIX,gcr.io,PROXY
+HOST-SUFFIX,ghcr.io,PROXY
+HOST-SUFFIX,mcr.microsoft.com,PROXY
+HOST-SUFFIX,quay.io,PROXY
+HOST-SUFFIX,registry.gitlab.com,PROXY
+HOST-SUFFIX,registry.k8s.io,PROXY

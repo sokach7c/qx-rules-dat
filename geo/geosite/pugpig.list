@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pugpig.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,pugpig-dev.com,PROXY
+HOST-SUFFIX,pugpig-stage.com,PROXY
+HOST-SUFFIX,pugpig.com,PROXY

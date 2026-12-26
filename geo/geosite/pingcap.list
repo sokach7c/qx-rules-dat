@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pingcap.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,asktug.com,PROXY
+HOST-SUFFIX,pingcap.cn,PROXY
+HOST-SUFFIX,pingcap.com,PROXY
+HOST-SUFFIX,tidb.ai,PROXY
+HOST-SUFFIX,tidb.net,PROXY
+HOST-SUFFIX,tidbcloud.com,PROXY
+HOST-SUFFIX,tikv.org,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/suishouji.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,feidee.cn,PROXY
+HOST-SUFFIX,feidee.com,PROXY
+HOST-SUFFIX,feidee.net,PROXY
+HOST-SUFFIX,ssjlicai.com,PROXY
+HOST-SUFFIX,sui.com,PROXY

@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zto-express.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,95311.com,PROXY
+HOST-SUFFIX,izto.com,PROXY
+HOST-SUFFIX,izto.com.cn,PROXY
+HOST-SUFFIX,mlzt.com.cn,PROXY
+HOST-SUFFIX,tuxi.com,PROXY
+HOST-SUFFIX,zt-express.com,PROXY
+HOST-SUFFIX,zto.cn,PROXY
+HOST-SUFFIX,zto.com,PROXY
+HOST-SUFFIX,zto.net,PROXY
+HOST-SUFFIX,ztoapp.com,PROXY
+HOST-SUFFIX,ztoglobal.com,PROXY
+HOST-SUFFIX,ztogroup.com,PROXY
+HOST-SUFFIX,ztoyh.com,PROXY

@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-pt@!cn.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,dmhy.best,PROXY
+HOST-SUFFIX,dmhy.org,PROXY
+HOST-SUFFIX,m-team.cc,PROXY
+HOST-SUFFIX,m-team.io,PROXY
+HOST-SUFFIX,mt.cc,PROXY
+HOST-SUFFIX,myanonamouse.net,PROXY
+HOST-SUFFIX,nebulance.io,PROXY
+HOST-SUFFIX,skyey2.com,PROXY
+HOST-SUFFIX,skyeysnow.com,PROXY
+HOST-SUFFIX,torrentleech.cc,PROXY
+HOST-SUFFIX,torrentleech.org,PROXY

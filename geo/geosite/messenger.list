@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/messenger.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,fbmessenger.com,PROXY
+HOST-SUFFIX,m.me,PROXY
+HOST-SUFFIX,messenger.com,PROXY
+HOST-SUFFIX,nbabot.net,PROXY

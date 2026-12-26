@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bootcdn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,bootcdn.cn,PROXY
+HOST-SUFFIX,bootcdn.net,PROXY
+HOST-SUFFIX,bootcss.com,PROXY
+HOST-SUFFIX,phpcomposer.com,PROXY

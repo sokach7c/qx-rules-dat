@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/9news.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,9cdn.net,PROXY
+HOST-SUFFIX,9nation.com.au,PROXY
+HOST-SUFFIX,9news.com.au,PROXY
+HOST-SUFFIX,9now.com.au,PROXY
+HOST-SUFFIX,freeviewplus.net.au,PROXY
+HOST-SUFFIX,mi9.com.au,PROXY
+HOST-SUFFIX,mi9cdn.com,PROXY
+HOST-SUFFIX,nine.com.au,PROXY
+HOST-SUFFIX,nineentertainment.com.au,PROXY
+HOST-SUFFIX,nineentertainmentco.com.au,PROXY
+HOST-SUFFIX,ninemediaroom.com.au,PROXY
+HOST-SUFFIX,ninemsn.com.au,PROXY
+HOST-SUFFIX,static9.net.au,PROXY
+HOST-SUFFIX,yourtv.com.au,PROXY

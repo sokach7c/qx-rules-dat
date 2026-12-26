@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vrchat.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,vrchat.cloud,PROXY
+HOST-SUFFIX,vrchat.com,PROXY
+HOST-SUFFIX,vrchat.net,PROXY

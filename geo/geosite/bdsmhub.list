@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bdsmhub.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,bdsm123.xyz,PROXY
+HOST-SUFFIX,bondagesm.xyz,PROXY

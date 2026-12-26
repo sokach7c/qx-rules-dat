@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bitly.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bit.ly,PROXY
+HOST-SUFFIX,bitly.com,PROXY
+HOST-SUFFIX,bitly.is,PROXY

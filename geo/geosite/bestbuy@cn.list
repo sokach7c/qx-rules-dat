@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bestbuy@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bestbuy.cn,PROXY
+HOST-SUFFIX,bestbuy.com.cn,PROXY
+HOST-SUFFIX,magnoliaav.com.cn,PROXY

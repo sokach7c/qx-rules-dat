@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/iqiyi@ads.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,ad.m.iqiyi.com,PROXY
+HOST-SUFFIX,afp.iqiyi.com,PROXY
+HOST-SUFFIX,c.uaa.iqiyi.com,PROXY
+HOST-SUFFIX,cloudpush.iqiyi.com,PROXY
+HOST-SUFFIX,cupid.iqiyi.com,PROXY
+HOST-SUFFIX,ifacelog.iqiyi.com,PROXY
+HOST-SUFFIX,mbdlog.iqiyi.com,PROXY
+HOST-SUFFIX,msg.video.qiyi.com,PROXY
+HOST-SUFFIX,msg2.video.qiyi.com,PROXY
+HOST-SUFFIX,policy.video.iqiyi.com,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xtom.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,v.ps,PROXY
+HOST-SUFFIX,vps.hosting,PROXY
+HOST-SUFFIX,xtom.au,PROXY
+HOST-SUFFIX,xtom.com,PROXY
+HOST-SUFFIX,xtom.de,PROXY
+HOST-SUFFIX,xtom.ee,PROXY
+HOST-SUFFIX,xtom.hk,PROXY
+HOST-SUFFIX,xtom.jp,PROXY
+HOST-SUFFIX,xtom.nl,PROXY
+HOST-SUFFIX,xtom.sg,PROXY
+HOST-SUFFIX,xtom.social,PROXY
+HOST-SUFFIX,xtom.us,PROXY

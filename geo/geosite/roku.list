@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/roku.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,fandango.com,PROXY
+HOST-SUFFIX,mgo-images.com,PROXY
+HOST-SUFFIX,mgo.com,PROXY
+HOST-SUFFIX,ravm.tv,PROXY
+HOST-SUFFIX,roku.com,PROXY
+HOST-SUFFIX,rokutime.com,PROXY

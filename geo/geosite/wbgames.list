@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wbgames.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,warnerbrosgames.com,PROXY
+HOST-SUFFIX,wbagora.com,PROXY
+HOST-SUFFIX,wbgames.com,PROXY
+HOST-SUFFIX,wbinsights.com,PROXY
+HOST,datarouter.apps.netherrealm.com,PROXY
+HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,PROXY

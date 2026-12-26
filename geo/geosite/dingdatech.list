@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dingdatech.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,diiing.cn,PROXY
+HOST-SUFFIX,dingdachuxing.com,PROXY
+HOST-SUFFIX,dingdatech.com,PROXY
+HOST-SUFFIX,jintdev.com,PROXY
+HOST-SUFFIX,xiangbababus.com,PROXY

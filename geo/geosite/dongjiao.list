@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dongjiao.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,anmo.com,PROXY
+HOST-SUFFIX,djdjapp.com,PROXY
+HOST-SUFFIX,dongjiao.cc,PROXY
+HOST-SUFFIX,dongjiaoapp.com,PROXY

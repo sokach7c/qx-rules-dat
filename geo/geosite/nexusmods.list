@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nexusmods.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,nexus-cdn.com,PROXY
+HOST-SUFFIX,nexusmods.com,PROXY

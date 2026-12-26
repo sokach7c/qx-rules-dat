@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/onedrive.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,1drv.com,PROXY
+HOST-SUFFIX,1drv.ms,PROXY
+HOST-SUFFIX,livefilestore.com,PROXY
+HOST-SUFFIX,onedrive.co,PROXY
+HOST-SUFFIX,onedrive.co.uk,PROXY
+HOST-SUFFIX,onedrive.com,PROXY
+HOST-SUFFIX,onedrive.eu,PROXY
+HOST-SUFFIX,onedrive.live.com,PROXY
+HOST-SUFFIX,onedrive.net,PROXY
+HOST-SUFFIX,onedrive.org,PROXY
+HOST-SUFFIX,storage.live.com,PROXY

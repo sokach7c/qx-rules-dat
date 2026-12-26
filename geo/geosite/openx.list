@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openx.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,openx.net,PROXY
+HOST-SUFFIX,openxadexchange.com,PROXY
+HOST-SUFFIX,openxcdn.net,PROXY
+HOST-SUFFIX,openxenterprise.com,PROXY
+HOST-SUFFIX,openxmarket.asia,PROXY

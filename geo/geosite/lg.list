@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lg.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,lg.com,PROXY
+HOST-SUFFIX,lgappstv.com,PROXY
+HOST-SUFFIX,lge.co.kr,PROXY
+HOST-SUFFIX,lge.com,PROXY
+HOST-SUFFIX,lgecareers.com,PROXY
+HOST-SUFFIX,lghvac.com,PROXY
+HOST-SUFFIX,lghvacstory.com,PROXY
+HOST-SUFFIX,lgrecyclingprogram.com,PROXY
+HOST-SUFFIX,lgsalesportal.com,PROXY
+HOST,lgelectronics.122.2o7.net,PROXY

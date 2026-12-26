@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unext.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,nxtv.jp,PROXY
+HOST-SUFFIX,unext-info.jp,PROXY
+HOST-SUFFIX,unext.co.jp,PROXY
+HOST-SUFFIX,unext.jp,PROXY

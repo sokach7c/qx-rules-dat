@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/brightcove.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,bcove.video,PROXY
+HOST-SUFFIX,bcovlive.io,PROXY
+HOST-SUFFIX,bcvp0rtal.com,PROXY
+HOST-SUFFIX,boltdns.net,PROXY
+HOST-SUFFIX,brightcove.com,PROXY
+HOST-SUFFIX,brightcove.net,PROXY
+HOST-SUFFIX,brightcove.services,PROXY
+HOST-SUFFIX,brightcovecdn.com,PROXY
+HOST-SUFFIX,videojs.com,PROXY
+HOST-SUFFIX,zencdn.net,PROXY
+HOST-SUFFIX,zencoder.com,PROXY
+HOST,bcovlive-a.akamaihd.net,PROXY
+HOST,bcsecure01-a.akamaihd.net,PROXY
+HOST,brightcove.imgix.net,PROXY

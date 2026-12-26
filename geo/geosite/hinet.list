@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hinet.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,cht.com.tw,PROXY
+HOST-SUFFIX,chtf.org.tw,PROXY
+HOST-SUFFIX,emome.net,PROXY
+HOST-SUFFIX,gtlsca.nat.gov.tw,PROXY
+HOST-SUFFIX,hinet.net,PROXY
+HOST-SUFFIX,xuite.net,PROXY

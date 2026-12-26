@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-mobile-repair.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,androidfilehost.com,PROXY
+HOST-SUFFIX,borneo.world,PROXY
+HOST-SUFFIX,borneoasia.com,PROXY
+HOST-SUFFIX,borneoschematic.com,PROXY
+HOST-SUFFIX,bosharso.net,PROXY
+HOST-SUFFIX,easy-jtag.com,PROXY
+HOST-SUFFIX,hostborneo.org,PROXY
+HOST-SUFFIX,unlocktool.net,PROXY
+HOST-SUFFIX,z3x-team.com,PROXY

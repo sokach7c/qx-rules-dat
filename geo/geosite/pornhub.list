@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pornhub.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,gaytube.com,PROXY
+HOST-SUFFIX,phncdn.com,PROXY
+HOST-SUFFIX,phprcdn.com,PROXY
+HOST-SUFFIX,porngub.com,PROXY
+HOST-SUFFIX,pornhub-deutsch.net,PROXY
+HOST-SUFFIX,pornhub.com,PROXY
+HOST-SUFFIX,pornhub.org,PROXY
+HOST-SUFFIX,pornhubapparel.com,PROXY
+HOST-SUFFIX,pornhubpremium.com,PROXY

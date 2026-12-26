@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tongcheng.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,17u.cn,PROXY
+HOST-SUFFIX,17u.net,PROXY
+HOST-SUFFIX,17usoft.com,PROXY
+HOST-SUFFIX,17usoft.net,PROXY
+HOST-SUFFIX,40017.cn,PROXY
+HOST-SUFFIX,elong.com,PROXY
+HOST-SUFFIX,elongstatic.com,PROXY
+HOST-SUFFIX,ly.com,PROXY

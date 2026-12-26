@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/framer.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,framer.com,PROXY
+HOST-SUFFIX,framer.website,PROXY
+HOST-SUFFIX,framercanvas.com,PROXY
+HOST-SUFFIX,framerstatic.com,PROXY
+HOST-SUFFIX,framerusercontent.com,PROXY

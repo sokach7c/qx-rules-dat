@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/meizu.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,flyme.cn,PROXY
+HOST-SUFFIX,flyme.com,PROXY
+HOST-SUFFIX,flymeauto.com,PROXY
+HOST-SUFFIX,meizu.cn,PROXY
+HOST-SUFFIX,meizu.com,PROXY
+HOST-SUFFIX,mzres.com,PROXY

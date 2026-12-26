@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/durex@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,durex.com.cn,PROXY
+HOST-SUFFIX,durexchina.com.cn,PROXY
+HOST-SUFFIX,lovesexdurex.cn,PROXY

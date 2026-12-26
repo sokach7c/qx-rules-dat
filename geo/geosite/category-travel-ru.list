@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-travel-ru.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,2gis.ru,PROXY
+HOST-SUFFIX,aviasales.com,PROXY
+HOST-SUFFIX,aviasales.ru,PROXY
+HOST-SUFFIX,avs.io,PROXY
+HOST-SUFFIX,avtovokzaly.ru,PROXY
+HOST-SUFFIX,blablacar.ru,PROXY
+HOST-SUFFIX,fasten.ru,PROXY
+HOST-SUFFIX,gorodpay.ru,PROXY
+HOST-SUFFIX,greywallpass.com,PROXY
+HOST-SUFFIX,mosmetro.ru,PROXY
+HOST-SUFFIX,mosmetro.tech,PROXY
+HOST-SUFFIX,ostrovok.ru,PROXY
+HOST-SUFFIX,otello.ru,PROXY
+HOST-SUFFIX,rrtp.ru,PROXY
+HOST-SUFFIX,rzd-bonus.ru,PROXY
+HOST-SUFFIX,rzd.ru,PROXY
+HOST-SUFFIX,sber.ru,PROXY
+HOST-SUFFIX,tutu.ru,PROXY
+HOST,arenda.yandex.ru,PROXY
+HOST,bilet.nspk.ru,PROXY
+HOST,metro.spb.ru,PROXY
+HOST,mos.transport.vtb.ru,PROXY
+HOST,podorozhnik.spb.ru,PROXY
+HOST,taxi.yandex.ru,PROXY
+HOST,transport.mos.ru,PROXY

@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-betting-ru.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,betboom.ru,PROXY
+HOST-SUFFIX,bk6bba-resources.com,PROXY
+HOST-SUFFIX,bk6bba-resources.ru,PROXY
+HOST-SUFFIX,fon.bet,PROXY
+HOST-SUFFIX,fon.promo,PROXY
+HOST-SUFFIX,ligadobra.ru,PROXY
+HOST-SUFFIX,ligastavok-csr.ru,PROXY
+HOST-SUFFIX,ligastavok.ru,PROXY
+HOST-SUFFIX,mobile-bb.com,PROXY
+HOST-SUFFIX,sozvezdie-dobra.ru,PROXY
+HOST-SUFFIX,win-line.ru,PROXY
+HOST-SUFFIX,winline.ru,PROXY
+HOST-SUFFIX,winlinebet.ru,PROXY

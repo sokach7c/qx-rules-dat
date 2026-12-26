@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/garena.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,garena.co.id,PROXY
+HOST-SUFFIX,garena.co.th,PROXY
+HOST-SUFFIX,garena.com,PROXY
+HOST-SUFFIX,garena.live,PROXY
+HOST-SUFFIX,garena.my,PROXY
+HOST-SUFFIX,garena.ph,PROXY
+HOST-SUFFIX,garena.sg,PROXY
+HOST-SUFFIX,garena.tv,PROXY
+HOST-SUFFIX,garena.tw,PROXY
+HOST-SUFFIX,garena.vn,PROXY
+HOST-SUFFIX,garenanow.com,PROXY
+HOST-SUFFIX,seagroup.com,PROXY
+HOST,avatargarenanow-a.akamaihd.net,PROXY
+HOST,cdngarenanow-a.akamaihd.net,PROXY
+HOST,dlgarenanow-a.akamaihd.net,PROXY
+HOST,dlmobilegarena-a.akamaihd.net,PROXY

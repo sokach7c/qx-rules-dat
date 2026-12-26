@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jwplayer.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,jwpcdn.com,PROXY
+HOST-SUFFIX,jwplatform.com,PROXY
+HOST-SUFFIX,jwplayer.com,PROXY
+HOST-SUFFIX,jwpltx.com,PROXY
+HOST-SUFFIX,jwpsrv.com,PROXY
+HOST-SUFFIX,longtailvideo.com,PROXY

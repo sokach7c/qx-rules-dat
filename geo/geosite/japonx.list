@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/japonx.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,x18r.co,PROXY
+HOST-SUFFIX,x18r.com,PROXY
+HOST-SUFFIX,z18r.co,PROXY
+HOST-SUFFIX,z18r.com,PROXY

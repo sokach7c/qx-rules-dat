@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/timeweb.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,timeweb.cloud,PROXY
+HOST-SUFFIX,timeweb.com,PROXY
+HOST-SUFFIX,timeweb.org,PROXY
+HOST-SUFFIX,timeweb.tech,PROXY
+HOST-SUFFIX,timewebcloud.kz,PROXY
+HOST-SUFFIX,tw1.ru,PROXY
+HOST-SUFFIX,tw1.su,PROXY
+HOST-SUFFIX,twc1.net,PROXY
+HOST-SUFFIX,twcstorage.ru,PROXY
+HOST-SUFFIX,webtm.ru,PROXY

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cnblogs.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,blogjava.net,PROXY
+HOST-SUFFIX,cnblogs.com,PROXY
+HOST-SUFFIX,cnblogs.vip,PROXY
+HOST-SUFFIX,cnitblog.com,PROXY
+HOST-SUFFIX,cnweblog.com,PROXY
+HOST-SUFFIX,cppblog.com,PROXY
+HOST-SUFFIX,phpweblog.net,PROXY
+HOST-SUFFIX,teachblog.net,PROXY

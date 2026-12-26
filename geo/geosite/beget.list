@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/beget.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,beget.app,PROXY
+HOST-SUFFIX,beget.cloud,PROXY
+HOST-SUFFIX,beget.com,PROXY
+HOST-SUFFIX,beget.de,PROXY
+HOST-SUFFIX,beget.email,PROXY
+HOST-SUFFIX,beget.hosting,PROXY
+HOST-SUFFIX,beget.pro,PROXY
+HOST-SUFFIX,beget.ru,PROXY
+HOST-SUFFIX,beget.tech,PROXY
+HOST-SUFFIX,begetcdn.cloud,PROXY
+HOST-SUFFIX,beserver.ru,PROXY
+HOST-SUFFIX,bget.ru,PROXY
+HOST-SUFFIX,sprut.io,PROXY
+HOST-SUFFIX,xn--90aefb9d.xn--p1ai,PROXY

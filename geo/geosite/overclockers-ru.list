@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/overclockers-ru.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,ovcl.ru,PROXY
+HOST-SUFFIX,overclock.ru,PROXY
+HOST-SUFFIX,overclocker.ru,PROXY
+HOST-SUFFIX,overclockers.ru,PROXY
+HOST-SUFFIX,overclocking.ru,PROXY
+HOST-SUFFIX,overi.ru,PROXY
+HOST-SUFFIX,xn--80aglfyfk.xn--p1ai,PROXY
+HOST-SUFFIX,xn--80aglzei.xn--p1ai,PROXY
+HOST-SUFFIX,xn--b1agatafrepfl.xn--p1ai,PROXY
+HOST-SUFFIX,xn--b1agpaeoen.xn--p1ai,PROXY
+HOST-SUFFIX,xn--b1agzk.xn--p1ai,PROXY
+HOST-SUFFIX,xn--b1agzk9c.xn--p1ai,PROXY

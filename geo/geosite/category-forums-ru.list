@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-forums-ru.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,dtf.ru,PROXY
+HOST-SUFFIX,joyreactor.cc,PROXY
+HOST-SUFFIX,opennet.dev,PROXY
+HOST-SUFFIX,opennet.ru,PROXY
+HOST-SUFFIX,pikabu.ru,PROXY
+HOST-SUFFIX,prodota.ru,PROXY
+HOST-SUFFIX,tischenko.su,PROXY
+HOST-SUFFIX,vc.ru,PROXY
+HOST-SUFFIX,yap.ru,PROXY
+HOST-SUFFIX,yapfiles.ru,PROXY
+HOST-SUFFIX,yaplakal.com,PROXY

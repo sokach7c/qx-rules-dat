@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fans66.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,fans66.tw,PROXY
+HOST-SUFFIX,fansking.tw,PROXY

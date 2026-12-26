@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aviasales.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,aviasales.com,PROXY
+HOST-SUFFIX,aviasales.ru,PROXY
+HOST-SUFFIX,avs.io,PROXY

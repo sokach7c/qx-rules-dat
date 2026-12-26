@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaomi@ads.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,a.market.xiaomi.com,PROXY
+HOST-SUFFIX,ad.intl.xiaomi.com,PROXY
+HOST-SUFFIX,ad.mi.com,PROXY
+HOST-SUFFIX,ad.xiaomi.com,PROXY
+HOST-SUFFIX,ad1.xiaomi.com,PROXY
+HOST-SUFFIX,admob.xiaomi.com,PROXY
+HOST-SUFFIX,adv.sec.intl.miui.com,PROXY
+HOST-SUFFIX,adv.sec.miui.com,PROXY
+HOST-SUFFIX,data.mistat.india.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.intl.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.rus.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.xiaomi.com,PROXY
+HOST-SUFFIX,logupdate.avlyun.sec.miui.com,PROXY
+HOST-SUFFIX,misc.in.duokanbox.com,PROXY
+HOST-SUFFIX,sentry.d.mi.com,PROXY
+HOST-SUFFIX,sentry.d.xiaomi.net,PROXY
+HOST-SUFFIX,stats.music.xiaomi.com,PROXY
+HOST-SUFFIX,tjqonline.cn,PROXY
+HOST-SUFFIX,tracker.ai.xiaomi.com,PROXY
+HOST-SUFFIX,tracker.xiaomixiaoai.com,PROXY
+HOST-SUFFIX,tracking.miui.com,PROXY

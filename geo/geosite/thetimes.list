@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/thetimes.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,driving.co.uk,PROXY
+HOST-SUFFIX,mytimesplus.co.uk,PROXY
+HOST-SUFFIX,sportswomanoftheyear.co.uk,PROXY
+HOST-SUFFIX,sportswomenoftheyear.co.uk,PROXY
+HOST-SUFFIX,the-tls.co.uk,PROXY
+HOST-SUFFIX,thesundaytimes.co.uk,PROXY
+HOST-SUFFIX,thetimes.co.uk,PROXY
+HOST-SUFFIX,thetimes.ie,PROXY
+HOST-SUFFIX,timesmembership.com,PROXY

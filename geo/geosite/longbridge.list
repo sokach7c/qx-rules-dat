@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/longbridge.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,lbctrl.com,PROXY
+HOST-SUFFIX,lbkrs.com,PROXY
+HOST-SUFFIX,longbridge.cloud,PROXY
+HOST-SUFFIX,longbridge.cn,PROXY
+HOST-SUFFIX,longbridge.com,PROXY
+HOST-SUFFIX,longbridge.global,PROXY
+HOST-SUFFIX,longbridge.hk,PROXY
+HOST-SUFFIX,longbridge.sg,PROXY
+HOST-SUFFIX,longbridgeapp.com,PROXY
+HOST-SUFFIX,longbridgehk.com,PROXY
+HOST-SUFFIX,longportapp.com,PROXY
+HOST-SUFFIX,wbrks.com,PROXY

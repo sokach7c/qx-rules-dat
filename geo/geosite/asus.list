@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/asus.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,asus.com,PROXY
+HOST-SUFFIX,asus.com.cn,PROXY
+HOST-SUFFIX,asuscloud.com,PROXY
+HOST-SUFFIX,asuswebstorage.com,PROXY

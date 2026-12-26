@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dropbox.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,addtodropbox.com,PROXY
+HOST-SUFFIX,dash.ai,PROXY
+HOST-SUFFIX,db.tt,PROXY
+HOST-SUFFIX,docsend.com,PROXY
+HOST-SUFFIX,dropbox-dns.com,PROXY
+HOST-SUFFIX,dropbox.com,PROXY
+HOST-SUFFIX,dropbox.tech,PROXY
+HOST-SUFFIX,dropboxapi.com,PROXY
+HOST-SUFFIX,dropboxbusiness.com,PROXY
+HOST-SUFFIX,dropboxcaptcha.com,PROXY
+HOST-SUFFIX,dropboxexperiment.com,PROXY
+HOST-SUFFIX,dropboxforum.com,PROXY
+HOST-SUFFIX,dropboxforums.com,PROXY
+HOST-SUFFIX,dropboxinsiders.com,PROXY
+HOST-SUFFIX,dropboxlegal.com,PROXY
+HOST-SUFFIX,dropboxmail.com,PROXY
+HOST-SUFFIX,dropboxpartners.com,PROXY
+HOST-SUFFIX,dropboxstatic.com,PROXY
+HOST-SUFFIX,dropboxteam.com,PROXY
+HOST-SUFFIX,dropboxusercontent.com,PROXY
+HOST-SUFFIX,getdropbox.com,PROXY
+HOST-SUFFIX,hellofax.com,PROXY
+HOST-SUFFIX,hellosign.com,PROXY
+HOST,dropbox.zendesk.com,PROXY
+HOST,paper-attachments.s3.amazonaws.com,PROXY

@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/visualarts.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,abow.jp,PROXY
+HOST-SUFFIX,angelbeats.jp,PROXY
+HOST-SUFFIX,anigema.jp,PROXY
+HOST-SUFFIX,charlotte-anime.jp,PROXY
+HOST-SUFFIX,clannad-movie.jp,PROXY
+HOST-SUFFIX,heaven-burns-red.com,PROXY
+HOST-SUFFIX,kamisama-day.jp,PROXY
+HOST-SUFFIX,kamisama-maeda-lab.com,PROXY
+HOST-SUFFIX,koubaibu.jp,PROXY
+HOST-SUFFIX,litbus-anime.com,PROXY
+HOST-SUFFIX,product.co.jp,PROXY
+HOST-SUFFIX,rewrite-anime.tv,PROXY
+HOST-SUFFIX,visual-arts.jp,PROXY
+HOST-SUFFIX,visualarts.gr.jp,PROXY

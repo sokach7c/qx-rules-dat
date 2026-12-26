@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gannett.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,gannett-cdn.com,PROXY
+HOST-SUFFIX,gannett.com,PROXY
+HOST-SUFFIX,gannettdigital.com,PROXY
+HOST-SUFFIX,usatoday.com,PROXY
+HOST-SUFFIX,usatodaynetworkservice.com,PROXY

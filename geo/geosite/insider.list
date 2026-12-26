@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/insider.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,businessinsider.co.za,PROXY
+HOST-SUFFIX,businessinsider.com,PROXY
+HOST-SUFFIX,businessinsider.com.au,PROXY
+HOST-SUFFIX,businessinsider.com.pl,PROXY
+HOST-SUFFIX,businessinsider.de,PROXY
+HOST-SUFFIX,businessinsider.es,PROXY
+HOST-SUFFIX,businessinsider.fr,PROXY
+HOST-SUFFIX,businessinsider.in,PROXY
+HOST-SUFFIX,businessinsider.jp,PROXY
+HOST-SUFFIX,businessinsider.mx,PROXY
+HOST-SUFFIX,businessinsider.my,PROXY
+HOST-SUFFIX,businessinsider.nl,PROXY
+HOST-SUFFIX,businessinsider.sg,PROXY
+HOST-SUFFIX,insider-intelligence.com,PROXY
+HOST-SUFFIX,insider.com,PROXY
+HOST-SUFFIX,insiderintelligence.com,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/petrochina.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,95504.net,PROXY
+HOST-SUFFIX,95504test.com,PROXY
+HOST-SUFFIX,cnpc.com.cn,PROXY
+HOST-SUFFIX,petrochina.com.cn,PROXY

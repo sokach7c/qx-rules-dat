@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/symantec-pki.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,pki.symantec.com,PROXY
+HOST-SUFFIX,symauth.com,PROXY
+HOST-SUFFIX,symcb.com,PROXY
+HOST-SUFFIX,symcd.com,PROXY
+HOST-SUFFIX,ws.symantec.com,PROXY

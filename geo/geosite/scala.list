@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/scala.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,scala-lang.org,PROXY
+HOST-SUFFIX,scala-sbt.org,PROXY

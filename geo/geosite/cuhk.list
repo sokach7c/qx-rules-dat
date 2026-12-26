@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cuhk.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,cuhk.edu.hk,PROXY
+HOST-SUFFIX,cuhk.hk,PROXY
+HOST-SUFFIX,xn--fiq80y.hk,PROXY
+HOST-SUFFIX,xn--fiq80y.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwr.hk,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwr.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.hk,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g,PROXY

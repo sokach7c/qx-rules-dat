@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qiniu.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,qbox.me,PROXY
+HOST-SUFFIX,qiniu.com,PROXY
+HOST-SUFFIX,qiniucdn.com,PROXY
+HOST-SUFFIX,qiniudn.com,PROXY
+HOST-SUFFIX,qiniudns.com,PROXY
+HOST-SUFFIX,qiniup.com,PROXY
+HOST-SUFFIX,qnsdk.com,PROXY
+HOST-SUFFIX,qnssl.com,PROXY
+HOST-SUFFIX,staticfile.net,PROXY
+HOST-SUFFIX,staticfile.org,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ubiquiti@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,amplifi.com.cn,PROXY
+HOST-SUFFIX,frontrow.com.cn,PROXY
+HOST-SUFFIX,ubnt.com,PROXY
+HOST-SUFFIX,ubnt.com.cn,PROXY
+HOST-SUFFIX,ui.com.cn,PROXY
+HOST-SUFFIX,uum.com.cn,PROXY
+HOST-SUFFIX,uwn.com,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/taptap.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,tapapks.com,PROXY
+HOST-SUFFIX,tapimg.com,PROXY
+HOST-SUFFIX,tapimg.net,PROXY
+HOST-SUFFIX,taptap.cn,PROXY
+HOST-SUFFIX,taptap.com,PROXY
+HOST-SUFFIX,taptap.io,PROXY
+HOST-SUFFIX,taptapdada.com,PROXY

@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/picacg.list
+# Rules: 11 (input=13, pruned=2)
+HOST-SUFFIX,bikaa.xyz,PROXY
+HOST-SUFFIX,bikac.xyz,PROXY
+HOST-SUFFIX,bikaios.xyz,PROXY
+HOST-SUFFIX,diwodiwo.xyz,PROXY
+HOST-SUFFIX,manhuabika.com,PROXY
+HOST-SUFFIX,picacgp.com,PROXY
+HOST-SUFFIX,picacgy.com,PROXY
+HOST-SUFFIX,picacn.xyz,PROXY
+HOST-SUFFIX,picacomic.com,PROXY
+HOST-SUFFIX,picacomic.xyz,PROXY
+HOST-SUFFIX,wikawika.xyz,PROXY

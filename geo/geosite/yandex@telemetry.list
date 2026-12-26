@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yandex@telemetry.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,appmetrica.yandex.com,PROXY
+HOST-SUFFIX,appmetrica.yandex.net,PROXY
+HOST-SUFFIX,appmetrica.yandex.ru,PROXY
+HOST-SUFFIX,appmetrica.yango.com,PROXY
+HOST-SUFFIX,counter.yandex.ru,PROXY
+HOST-SUFFIX,mc.yandex.ru,PROXY
+HOST-SUFFIX,metrika.yandex.com,PROXY
+HOST-SUFFIX,metrika.yandex.net,PROXY
+HOST-SUFFIX,metrika.yandex.ru,PROXY
+HOST-SUFFIX,webvisor.com,PROXY
+HOST-SUFFIX,webvisor.org,PROXY
+HOST-SUFFIX,yandex-metrica.ru,PROXY
+HOST-SUFFIX,yandexmetrica.com,PROXY
+HOST,analytics.mobile.yandex.net,PROXY
+HOST,log.strm.yandex.ru,PROXY
+HOST,mc.yandex.com,PROXY
+HOST,mc.yandex.net,PROXY
+HOST,mc.yango.com,PROXY

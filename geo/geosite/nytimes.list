@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nytimes.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,nyt.com,PROXY
+HOST-SUFFIX,nyt.net,PROXY
+HOST-SUFFIX,nytchina.com,PROXY
+HOST-SUFFIX,nytcn.me,PROXY
+HOST-SUFFIX,nytco.com,PROXY
+HOST-SUFFIX,nyti.ms,PROXY
+HOST-SUFFIX,nytimes.com,PROXY
+HOST-SUFFIX,nytstyle.com,PROXY
+HOST-SUFFIX,timestalks.com,PROXY

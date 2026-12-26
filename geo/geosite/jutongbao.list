@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jutongbao.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,guanggaotongapp.cn,PROXY
+HOST-SUFFIX,jutongbao.online,PROXY
+HOST-SUFFIX,jutongbao.top,PROXY

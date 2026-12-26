@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/brazzers.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,brazzer.com,PROXY
+HOST-SUFFIX,brazzers.com,PROXY
+HOST-SUFFIX,brazzers.xxx,PROXY
+HOST-SUFFIX,brazzersnetwork.com,PROXY
+HOST-SUFFIX,mofos.com,PROXY

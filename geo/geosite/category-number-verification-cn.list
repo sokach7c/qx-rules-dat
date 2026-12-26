@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-number-verification-cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,cmpassport.com,PROXY
+HOST,enrichgw.10010.com,PROXY
+HOST,hap.10010.com,PROXY
+HOST,hs.wosms.cn,PROXY
+HOST,id6.me,PROXY
+HOST,opencloud.wostore.cn,PROXY

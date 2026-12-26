@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hisense.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,hisense-home.com,PROXY
+HOST-SUFFIX,hisense.com,PROXY
+HOST-SUFFIX,hisensehitachi.com,PROXY
+HOST-SUFFIX,hisensekf.com,PROXY
+HOST-SUFFIX,hismarttv.com,PROXY
+HOST-SUFFIX,juhaokan.org,PROXY
+HOST-SUFFIX,ronshen.com.cn,PROXY
+HOST-SUFFIX,vidda.tv,PROXY

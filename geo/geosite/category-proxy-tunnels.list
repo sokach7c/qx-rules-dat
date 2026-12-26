@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-proxy-tunnels.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,equinox.io,PROXY
+HOST-SUFFIX,ngrok-agent.com,PROXY
+HOST-SUFFIX,ngrok-free.app,PROXY
+HOST-SUFFIX,ngrok-free.dev,PROXY
+HOST-SUFFIX,ngrok-free.pizza,PROXY
+HOST-SUFFIX,ngrok.app,PROXY
+HOST-SUFFIX,ngrok.com,PROXY
+HOST-SUFFIX,ngrok.dev,PROXY
+HOST-SUFFIX,ngrok.io,PROXY
+HOST-SUFFIX,ngrok.pizza,PROXY
+HOST-SUFFIX,ngrok.pro,PROXY
+HOST-SUFFIX,pinggy.io,PROXY
+HOST-SUFFIX,pinggy.link,PROXY
+HOST-SUFFIX,tailscale.com,PROXY
+HOST-SUFFIX,tailscale.io,PROXY
+HOST-SUFFIX,ts.net,PROXY

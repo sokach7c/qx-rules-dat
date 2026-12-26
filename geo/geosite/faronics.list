@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/faronics.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,clickedu.co.uk,PROXY
+HOST-SUFFIX,deepfreeze.co.uk,PROXY
+HOST-SUFFIX,deepfreeze.com,PROXY
+HOST-SUFFIX,deepfreeze.com.br,PROXY
+HOST-SUFFIX,deepfreeze.eu,PROXY
+HOST-SUFFIX,deepfreeze.net,PROXY
+HOST-SUFFIX,deepfreeze.tech,PROXY
+HOST-SUFFIX,faronics.ca,PROXY
+HOST-SUFFIX,faronics.co.uk,PROXY
+HOST-SUFFIX,faronics.com,PROXY
+HOST-SUFFIX,faronics.com.au,PROXY
+HOST-SUFFIX,faronics.com.sg,PROXY
+HOST-SUFFIX,faronics.eu,PROXY
+HOST-SUFFIX,faronics.tech,PROXY
+HOST-SUFFIX,faronicslabs.com,PROXY
+HOST-SUFFIX,faronicswise.co.uk,PROXY
+HOST-SUFFIX,faronicswise.com,PROXY
+HOST,faronics.kayako.com,PROXY

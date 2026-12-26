@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/beats@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,beats1.cn,PROXY
+HOST-SUFFIX,beats1.com.cn,PROXY
+HOST-SUFFIX,beats2.com.cn,PROXY
+HOST-SUFFIX,beats4.cn,PROXY
+HOST-SUFFIX,beatsbydre.com,PROXY
+HOST-SUFFIX,beatsbydre.com.cn,PROXY
+HOST-SUFFIX,beatsep.cn,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/agora.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,agora.io,PROXY
+HOST-SUFFIX,agoraio.cn,PROXY
+HOST-SUFFIX,agoralab.co,PROXY
+HOST-SUFFIX,easemob.com,PROXY
+HOST-SUFFIX,shengwang.cn,PROXY

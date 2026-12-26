@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ntp-cn@cn.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,cn.pool.ntp.org,PROXY
+HOST-SUFFIX,ntp.neu.edu.cn,PROXY
+HOST-SUFFIX,ntp.ntsc.ac.cn,PROXY
+HOST-SUFFIX,ntp.org.cn,PROXY
+HOST,izattime.qcomgeo2.com,PROXY
+HOST,ntp.aliyun.com,PROXY
+HOST,ntp.tencent.com,PROXY
+HOST,ntp1.aliyun.com,PROXY
+HOST,ntp1.tencent.com,PROXY
+HOST,ntp2.aliyun.com,PROXY
+HOST,ntp2.tencent.com,PROXY
+HOST,ntp3.aliyun.com,PROXY
+HOST,ntp3.tencent.com,PROXY
+HOST,ntp4.aliyun.com,PROXY
+HOST,ntp4.tencent.com,PROXY
+HOST,ntp5.aliyun.com,PROXY
+HOST,ntp5.tencent.com,PROXY
+HOST,ntp6.aliyun.com,PROXY
+HOST,ntp7.aliyun.com,PROXY
+HOST,time.amazonaws.cn,PROXY
+HOST,time.izatcloud.net,PROXY
+HOST,time.xtracloud.net,PROXY
+HOST,xtratime.qcomgeo2.com,PROXY

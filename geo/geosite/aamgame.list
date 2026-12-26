@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aamgame.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,aamgame.com,PROXY
+HOST-SUFFIX,aamgame.mobi,PROXY
+HOST-SUFFIX,aamgame.net,PROXY
+HOST-SUFFIX,aamsmart.com,PROXY
+HOST-SUFFIX,singworld.net,PROXY

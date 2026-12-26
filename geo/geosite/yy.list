@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yy.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,duowan.com,PROXY
+HOST-SUFFIX,dwstatic.com,PROXY
+HOST-SUFFIX,yy.com,PROXY
+HOST-SUFFIX,yyeshop.cn,PROXY
+HOST-SUFFIX,yystatic.com,PROXY

@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cheetahmobile.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,cheetahfun.com,PROXY
+HOST-SUFFIX,cmcm.com,PROXY
+HOST-SUFFIX,cmcmcdn.com,PROXY
+HOST-SUFFIX,drivergenius.com,PROXY
+HOST-SUFFIX,duba.com,PROXY
+HOST-SUFFIX,duba.net,PROXY
+HOST-SUFFIX,ijinshan.com,PROXY
+HOST-SUFFIX,keniu.com,PROXY
+HOST-SUFFIX,liebao.cn,PROXY
+HOST-SUFFIX,yuanqidesk.com,PROXY
+HOST-SUFFIX,zhhainiao.com,PROXY

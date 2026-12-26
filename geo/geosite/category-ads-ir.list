@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ads-ir.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,adivery.com,PROXY
+HOST-SUFFIX,adivery.ir,PROXY
+HOST-SUFFIX,kaprila.com,PROXY
+HOST-SUFFIX,najva.com,PROXY
+HOST-SUFFIX,sabavision.com,PROXY
+HOST-SUFFIX,tapsell.ir,PROXY
+HOST-SUFFIX,yektanet.com,PROXY

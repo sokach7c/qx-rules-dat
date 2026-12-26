@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/2kgames.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,2k.com,PROXY
+HOST-SUFFIX,2kcoretech.online,PROXY
+HOST-SUFFIX,2kct.onl,PROXY
+HOST-SUFFIX,2kgames.com,PROXY
+HOST-SUFFIX,2ksports.com,PROXY
+HOST-SUFFIX,2kweb.online,PROXY

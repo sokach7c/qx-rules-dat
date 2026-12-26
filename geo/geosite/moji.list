@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/moji.list
+# Rules: 6 (input=7, pruned=1)
+HOST-SUFFIX,airnut.com,PROXY
+HOST-SUFFIX,moji.com,PROXY
+HOST-SUFFIX,moji001.com,PROXY
+HOST-SUFFIX,moji002.com,PROXY
+HOST-SUFFIX,mojicdn.com,PROXY
+HOST-SUFFIX,mojichina.com,PROXY

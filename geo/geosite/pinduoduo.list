@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pinduoduo.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,pddcdn.com,PROXY
+HOST-SUFFIX,pddim.com,PROXY
+HOST-SUFFIX,pddpic.com,PROXY
+HOST-SUFFIX,pddugc.com,PROXY
+HOST-SUFFIX,pinduoduo.com,PROXY
+HOST-SUFFIX,pinduoduo.net,PROXY
+HOST-SUFFIX,yangkeduo.com,PROXY

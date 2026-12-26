@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/idg.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,idg.com,PROXY
+HOST-SUFFIX,idgcommunications.net,PROXY
+HOST-SUFFIX,idgconnect-direct.com,PROXY
+HOST-SUFFIX,idgconnect-resources.com,PROXY
+HOST-SUFFIX,idgconnect.com,PROXY
+HOST-SUFFIX,idgesg.net,PROXY
+HOST-SUFFIX,idginc.com,PROXY
+HOST-SUFFIX,idginsiderpro.com,PROXY

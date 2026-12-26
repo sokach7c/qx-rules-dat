@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hcaptcha.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,botstop.com,PROXY
+HOST-SUFFIX,hcaptcha.com,PROXY
+HOST-SUFFIX,hcaptchastatus.com,PROXY

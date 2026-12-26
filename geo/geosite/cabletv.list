@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cabletv.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cabletv.com.hk,PROXY
+HOST-SUFFIX,fantv.hk,PROXY
+HOST-SUFFIX,hkopentv.com,PROXY
+HOST-SUFFIX,hoy.tv,PROXY
+HOST-SUFFIX,i-cable.com,PROXY

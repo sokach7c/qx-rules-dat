@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/boc.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,bank-of-china.com,PROXY
+HOST-SUFFIX,bankofchina.com,PROXY
+HOST-SUFFIX,boc.cn,PROXY
+HOST-SUFFIX,bocamchina.com,PROXY
+HOST-SUFFIX,bocaviation.com,PROXY
+HOST-SUFFIX,boccfc.cc,PROXY
+HOST-SUFFIX,boccfc.cn,PROXY
+HOST-SUFFIX,bocfullertonbank.com,PROXY
+HOST-SUFFIX,bocgi.com,PROXY
+HOST-SUFFIX,bocgins.com,PROXY
+HOST-SUFFIX,bochk.com,PROXY
+HOST-SUFFIX,bocichina.cn,PROXY
+HOST-SUFFIX,bocichina.com,PROXY
+HOST-SUFFIX,bocichina.com.cn,PROXY
+HOST-SUFFIX,bocifunds.cn,PROXY
+HOST-SUFFIX,bocifunds.com,PROXY
+HOST-SUFFIX,bocifunds.com.cn,PROXY
+HOST-SUFFIX,bocigroup.com,PROXY
+HOST-SUFFIX,bocim.com,PROXY
+HOST-SUFFIX,bocservices.com.cn,PROXY

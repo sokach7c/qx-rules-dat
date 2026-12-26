@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/7tv.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,7tv.app,PROXY
+HOST-SUFFIX,7tv.io,PROXY

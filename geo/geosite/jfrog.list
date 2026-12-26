@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jfrog.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,bintray.com,PROXY
+HOST-SUFFIX,jfrog.com,PROXY
+HOST-SUFFIX,jfrog.org,PROXY
+HOST,d29vzk4ow07wi7.cloudfront.net,PROXY

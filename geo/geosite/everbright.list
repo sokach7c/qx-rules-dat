@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/everbright.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,cebbank.com,PROXY
+HOST-SUFFIX,ceblease.com,PROXY
+HOST-SUFFIX,eb-ind.com,PROXY
+HOST-SUFFIX,ebasset.com,PROXY
+HOST-SUFFIX,ebchina.com,PROXY
+HOST-SUFFIX,ebchinaintl.com,PROXY
+HOST-SUFFIX,ebf.com.cn,PROXY
+HOST-SUFFIX,ebfcn.com,PROXY
+HOST-SUFFIX,ebfortune.com,PROXY
+HOST-SUFFIX,ebscn-am.com,PROXY
+HOST-SUFFIX,ebscn.com,PROXY
+HOST-SUFFIX,ebtrust.com,PROXY
+HOST-SUFFIX,everbright.com,PROXY
+HOST-SUFFIX,secec.com,PROXY
+HOST-SUFFIX,sunlife-everbright.com,PROXY

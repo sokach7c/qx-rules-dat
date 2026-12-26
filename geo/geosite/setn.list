@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/setn.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,setn.com,PROXY
+HOST-SUFFIX,settv.com.tw,PROXY

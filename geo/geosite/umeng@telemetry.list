@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/umeng@telemetry.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,alog.umeng.com,PROXY
+HOST-SUFFIX,alog.umengcloud.com,PROXY
+HOST-SUFFIX,alogs.umeng.com,PROXY
+HOST-SUFFIX,alogus.umeng.com,PROXY
+HOST-SUFFIX,cnlogs.umeng.com,PROXY
+HOST-SUFFIX,cnlogs.umengcloud.com,PROXY
+HOST-SUFFIX,plbslog.umeng.com,PROXY
+HOST-SUFFIX,ulogs.umeng.com,PROXY
+HOST-SUFFIX,ulogs.umengcloud.com,PROXY

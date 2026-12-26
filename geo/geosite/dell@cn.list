@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dell@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,dell-alw.com,PROXY
+HOST-SUFFIX,dell-brand.com,PROXY
+HOST-SUFFIX,dell.com.cn,PROXY
+HOST-SUFFIX,dellemc.com.cn,PROXY
+HOST-SUFFIX,dellmobile.cn,PROXY
+HOST-SUFFIX,delltechnologies.com.cn,PROXY
+HOST-SUFFIX,platform.dell.com,PROXY

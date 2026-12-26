@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nationalgeographic.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,natgeomaps.com,PROXY
+HOST-SUFFIX,nationalgeographic.com,PROXY
+HOST-SUFFIX,nationalgeographicpartners.com,PROXY
+HOST-SUFFIX,ngeo.com,PROXY

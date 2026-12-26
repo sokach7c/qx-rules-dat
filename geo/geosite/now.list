@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/now.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,now-ashare.com,PROXY
+HOST-SUFFIX,now-tv.com,PROXY
+HOST-SUFFIX,now.com,PROXY
+HOST-SUFFIX,now.com.hk,PROXY
+HOST-SUFFIX,nowe.com,PROXY
+HOST-SUFFIX,nowe.hk,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-enhance-gaming@cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,heavenlywind.cc,PROXY
+HOST-SUFFIX,ldmnq.com,PROXY
+HOST-SUFFIX,lsplayer.com,PROXY
+HOST-SUFFIX,rpglogs.cn,PROXY
+HOST-SUFFIX,steampp.net,PROXY
+HOST-SUFFIX,yeshen.com,PROXY

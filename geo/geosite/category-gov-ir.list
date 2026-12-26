@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-gov-ir.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,adliran.ir,PROXY
+HOST-SUFFIX,agrieng.org,PROXY
+HOST-SUFFIX,bazresi.ir,PROXY
+HOST-SUFFIX,bia-judiciary.ir,PROXY
+HOST-SUFFIX,budget.imo.org.ir,PROXY
+HOST-SUFFIX,dadiran.ir,PROXY
+HOST-SUFFIX,dadsara.ir,PROXY
+HOST-SUFFIX,dadsetani.ir,PROXY
+HOST-SUFFIX,divan-edalat.ir,PROXY
+HOST-SUFFIX,dmk.ir,PROXY
+HOST-SUFFIX,doe.ir,PROXY
+HOST-SUFFIX,dolat.ir,PROXY
+HOST-SUFFIX,eadl.ir,PROXY
+HOST-SUFFIX,enamad.ir,PROXY
+HOST-SUFFIX,gov.ir,PROXY
+HOST-SUFFIX,hadafmandi.ir,PROXY
+HOST-SUFFIX,intamedia.ir,PROXY
+HOST-SUFFIX,irimo.ir,PROXY
+HOST-SUFFIX,moi.ir,PROXY
+HOST-SUFFIX,mporg.ir,PROXY
+HOST-SUFFIX,parliran.ir,PROXY
+HOST-SUFFIX,post.ir,PROXY
+HOST-SUFFIX,president.ir,PROXY
+HOST-SUFFIX,refahi.ir,PROXY
+HOST-SUFFIX,sahamedalat.ir,PROXY
+HOST-SUFFIX,samandehi.ir,PROXY
+HOST-SUFFIX,samanese.ir,PROXY
+HOST-SUFFIX,sccr.ir,PROXY
+HOST-SUFFIX,shora-gc.ir,PROXY

@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/verizon.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,oath.cloud,PROXY
+HOST-SUFFIX,oath.com,PROXY
+HOST-SUFFIX,ouroath.com,PROXY
+HOST-SUFFIX,static-verizon.com,PROXY
+HOST-SUFFIX,uplynk.com,PROXY
+HOST-SUFFIX,verizon.com,PROXY
+HOST-SUFFIX,verizon.net,PROXY
+HOST-SUFFIX,verizonbusinessfios.com,PROXY
+HOST-SUFFIX,verizondigitalmedia.com,PROXY
+HOST-SUFFIX,verizonenterprise.com,PROXY
+HOST-SUFFIX,verizonfios.com,PROXY
+HOST-SUFFIX,verizonmedia.com,PROXY
+HOST-SUFFIX,verizonwireless.com,PROXY
+HOST-SUFFIX,vzw.com,PROXY
+HOST-SUFFIX,xo.com,PROXY

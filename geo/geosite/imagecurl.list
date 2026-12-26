@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/imagecurl.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,imagecurl.com,PROXY
+HOST-SUFFIX,imagecurl.org,PROXY
+HOST-SUFFIX,imgcrl.org,PROXY

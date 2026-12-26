@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/familymart.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,famifun.com.tw,PROXY
+HOST-SUFFIX,family.co.jp,PROXY
+HOST-SUFFIX,family.com.tw,PROXY
+HOST-SUFFIX,familymart.com.cn,PROXY
+HOST-SUFFIX,familymart.com.my,PROXY
+HOST-SUFFIX,familymart.com.ph,PROXY
+HOST-SUFFIX,famima.vn,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/boylove.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,boylove.cc,PROXY
+HOST-SUFFIX,boylove.live,PROXY
+HOST-SUFFIX,boylove1.cc,PROXY
+HOST-SUFFIX,boyloves.cc,PROXY
+HOST-SUFFIX,fuhouse.club,PROXY

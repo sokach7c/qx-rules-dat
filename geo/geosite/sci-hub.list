@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sci-hub.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,sci-hub.ee,PROXY
+HOST-SUFFIX,sci-hub.it.nf,PROXY
+HOST-SUFFIX,sci-hub.mksa.top,PROXY
+HOST-SUFFIX,sci-hub.se,PROXY
+HOST-SUFFIX,sci-hub.st,PROXY
+HOST-SUFFIX,sci.hubg.org,PROXY

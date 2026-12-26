@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/eleme@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,adashx.ut.ele.me,PROXY
+HOST-SUFFIX,h-adashx.ut.ele.me,PROXY
+HOST-SUFFIX,v6-adashx.ut.ele.me,PROXY

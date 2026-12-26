@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/adobe@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,advertising.adobe.com,PROXY
+HOST-SUFFIX,demdex.net,PROXY
+HOST-SUFFIX,tubemogul.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kodik.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,kodik-storage.com,PROXY
+HOST-SUFFIX,kodik.biz,PROXY
+HOST-SUFFIX,kodik.cc,PROXY
+HOST-SUFFIX,kodik.info,PROXY
+HOST-SUFFIX,kodikplayer.com,PROXY

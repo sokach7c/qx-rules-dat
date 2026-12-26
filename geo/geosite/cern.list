@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cern.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,ams02.space,PROXY
+HOST-SUFFIX,cern,PROXY
+HOST-SUFFIX,cern.ch,PROXY
+HOST-SUFFIX,cixp.net,PROXY
+HOST-SUFFIX,dotcernpilot.info,PROXY
+HOST-SUFFIX,ippog.org,PROXY
+HOST-SUFFIX,linearcollider.org,PROXY

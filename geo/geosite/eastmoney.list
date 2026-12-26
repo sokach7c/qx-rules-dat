@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/eastmoney.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,1234567.com.cn,PROXY
+HOST-SUFFIX,18.cn,PROXY
+HOST-SUFFIX,18.com.cn,PROXY
+HOST-SUFFIX,dfcfw.com,PROXY
+HOST-SUFFIX,eastmoney.com,PROXY
+HOST-SUFFIX,eastmoneyfutures.com,PROXY
+HOST-SUFFIX,emsec.hk,PROXY
+HOST-SUFFIX,guba.com.cn,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sectigo@cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,oemssl.cn,PROXY
+HOST-SUFFIX,oemssl.cn.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,sectigochina.com,PROXY
+HOST-SUFFIX,sectigochina.com.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,trust-provider.cn,PROXY

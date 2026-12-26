@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sectigo.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,aoc.cat,PROXY
+HOST-SUFFIX,catcert.cat,PROXY
+HOST-SUFFIX,comodoca.com,PROXY
+HOST-SUFFIX,comodoca2.com,PROXY
+HOST-SUFFIX,comodoca3.com,PROXY
+HOST-SUFFIX,comodoca4.com,PROXY
+HOST-SUFFIX,enterprisessl.com,PROXY
+HOST-SUFFIX,hackerguardian.com,PROXY
+HOST-SUFFIX,incommon-rsa.org,PROXY
+HOST-SUFFIX,instantssl.com,PROXY
+HOST-SUFFIX,netsolssl.com,PROXY
+HOST-SUFFIX,oemssl.cn,PROXY
+HOST-SUFFIX,oemssl.cn.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,optimumssl.com,PROXY
+HOST-SUFFIX,positivessl.com,PROXY
+HOST-SUFFIX,sectigo.com,PROXY
+HOST-SUFFIX,sectigochina.com,PROXY
+HOST-SUFFIX,sectigochina.com.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,trust-provider.cn,PROXY
+HOST-SUFFIX,trust-provider.com,PROXY
+HOST-SUFFIX,usertrust.com,PROXY

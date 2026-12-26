@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sumkoo.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,gongqingyun.cn,PROXY
+HOST-SUFFIX,jzfz.net,PROXY
+HOST-SUFFIX,sumkoo.cn,PROXY
+HOST-SUFFIX,sumkoo.com,PROXY
+HOST-SUFFIX,sumkoo.net,PROXY
+HOST-SUFFIX,veeqi.net,PROXY
+HOST-SUFFIX,wenmingban.com,PROXY
+HOST-SUFFIX,zhiyuanhe.cn,PROXY
+HOST-SUFFIX,zhiyuanyun.com.cn,PROXY
+HOST-SUFFIX,zyhe.com.cn,PROXY

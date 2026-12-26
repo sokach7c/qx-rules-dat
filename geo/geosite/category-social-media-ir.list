@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-social-media-ir.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,bale.ai,PROXY
+HOST-SUFFIX,eitaa.com,PROXY
+HOST-SUFFIX,eitaa.ir,PROXY
+HOST-SUFFIX,gap.im,PROXY
+HOST-SUFFIX,gaplication.com,PROXY
+HOST-SUFFIX,mizito.ir,PROXY
+HOST-SUFFIX,niniban.com,PROXY
+HOST-SUFFIX,ninisite.com,PROXY
+HOST-SUFFIX,rubika.ir,PROXY
+HOST-SUFFIX,splus.ir,PROXY
+HOST-SUFFIX,virasty.com,PROXY

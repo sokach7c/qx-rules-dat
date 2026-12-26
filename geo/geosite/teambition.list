@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/teambition.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,teambition.com,PROXY
+HOST-SUFFIX,teambition.net,PROXY
+HOST-SUFFIX,teambitionapis.com,PROXY

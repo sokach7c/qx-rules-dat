@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kyodonews.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,47gyosei.jp,PROXY
+HOST-SUFFIX,47news.jp,PROXY
+HOST-SUFFIX,kyodo-d.info,PROXY
+HOST-SUFFIX,kyodo-d.jp,PROXY
+HOST-SUFFIX,kyodoimages.jp,PROXY
+HOST-SUFFIX,kyodonews.jp,PROXY
+HOST-SUFFIX,kyodonews.net,PROXY
+HOST-SUFFIX,newsmart.jp,PROXY
+HOST-SUFFIX,nna.jp,PROXY

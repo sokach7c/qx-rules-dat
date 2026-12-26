@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sohu@ads.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,adnet.sohu.com,PROXY
+HOST-SUFFIX,ads.sohu.com,PROXY
+HOST-SUFFIX,adv-sv-show.focus.cn,PROXY
+HOST-SUFFIX,adv-sv-stat.focus.cn,PROXY
+HOST-SUFFIX,assp.sohu.com,PROXY
+HOST-SUFFIX,bdu.focus.cn,PROXY
+HOST-SUFFIX,fpb.sohu.com,PROXY
+HOST-SUFFIX,imp.go.sohu.com,PROXY
+HOST-SUFFIX,m.aty.sohu.com,PROXY
+HOST-SUFFIX,p.aty.sohu.com,PROXY
+HOST-SUFFIX,pv.hd.sohu.com,PROXY
+HOST-SUFFIX,pv.sohu.com,PROXY
+HOST-SUFFIX,qpb.sohu.com,PROXY
+HOST-SUFFIX,qpb1.sohu.com,PROXY
+HOST-SUFFIX,reke.at.sohu.com,PROXY
+HOST-SUFFIX,track.sohu.com,PROXY

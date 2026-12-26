@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/matrix.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,arewereadyyet.com,PROXY
+HOST-SUFFIX,cinny.in,PROXY
+HOST-SUFFIX,element.io,PROXY
+HOST-SUFFIX,fluffychat.im,PROXY
+HOST-SUFFIX,matrix.org,PROXY
+HOST-SUFFIX,matrix.to,PROXY
+HOST-SUFFIX,modular.im,PROXY
+HOST-SUFFIX,riot.im,PROXY
+HOST-SUFFIX,vector.im,PROXY

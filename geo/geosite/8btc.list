@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/8btc.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,8btc.com,PROXY
+HOST-SUFFIX,bystack.com,PROXY
+HOST-SUFFIX,chainnode.com,PROXY
+HOST-SUFFIX,matpool.com,PROXY
+HOST-SUFFIX,matpool.net,PROXY

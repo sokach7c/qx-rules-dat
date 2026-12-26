@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/envybox.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,bananacall.ru,PROXY
+HOST-SUFFIX,beesbfl.ru,PROXY
+HOST-SUFFIX,beescrm.ru,PROXY
+HOST-SUFFIX,bimsaas.ru,PROXY
+HOST-SUFFIX,callbackkiller.com,PROXY
+HOST-SUFFIX,cbkiller.com,PROXY
+HOST-SUFFIX,envybox.company,PROXY
+HOST-SUFFIX,envybox.family,PROXY
+HOST-SUFFIX,envybox.io,PROXY
+HOST-SUFFIX,envybox.kg,PROXY
+HOST-SUFFIX,envybox.su,PROXY
+HOST-SUFFIX,envycdp.com,PROXY
+HOST-SUFFIX,envycdp.ru,PROXY
+HOST-SUFFIX,envycrm.com,PROXY
+HOST-SUFFIX,envyday.ru,PROXY
+HOST-SUFFIX,killercb.ru,PROXY
+HOST-SUFFIX,myenvy.ru,PROXY
+HOST-SUFFIX,quizlink.ru,PROXY
+HOST-SUFFIX,saas-support.com,PROXY
+HOST-SUFFIX,whitesaas.com,PROXY
+HOST-SUFFIX,xn--90absjljw3g.xn--p1ai,PROXY

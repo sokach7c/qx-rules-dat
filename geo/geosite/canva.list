@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/canva.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,affinity-beta.s3.amazonaws.com,PROXY
+HOST-SUFFIX,affinity-lessons.s3.amazonaws.com,PROXY
+HOST-SUFFIX,affinity.api.serifservices.com,PROXY
+HOST-SUFFIX,affinity.studio,PROXY
+HOST-SUFFIX,canva.com,PROXY
+HOST-SUFFIX,canvastatus.com,PROXY

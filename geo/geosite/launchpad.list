@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/launchpad.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,launchpad.net,PROXY
+HOST-SUFFIX,launchpadcontent.net,PROXY
+HOST-SUFFIX,launchpadlibrarian.com,PROXY
+HOST-SUFFIX,launchpadlibrarian.net,PROXY
+HOST-SUFFIX,launchpadlibrarian.org,PROXY

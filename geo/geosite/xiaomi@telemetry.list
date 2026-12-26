@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaomi@telemetry.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,data.mistat.india.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.intl.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.rus.xiaomi.com,PROXY
+HOST-SUFFIX,data.mistat.xiaomi.com,PROXY
+HOST-SUFFIX,logupdate.avlyun.sec.miui.com,PROXY
+HOST-SUFFIX,sentry.d.mi.com,PROXY
+HOST-SUFFIX,sentry.d.xiaomi.net,PROXY
+HOST-SUFFIX,stats.music.xiaomi.com,PROXY

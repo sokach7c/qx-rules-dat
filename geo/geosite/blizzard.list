@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/blizzard.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,battle.net,PROXY
+HOST-SUFFIX,blizzard.com,PROXY
+HOST-SUFFIX,blizzardgearstore.com,PROXY
+HOST-SUFFIX,blz-contentstack.com,PROXY
+HOST-SUFFIX,diablo.com,PROXY
+HOST-SUFFIX,diablo3.com,PROXY
+HOST-SUFFIX,diablo4.com,PROXY
+HOST-SUFFIX,diabloimmortal.com,PROXY
+HOST-SUFFIX,firesidegatherings.com,PROXY
+HOST-SUFFIX,heroesofthestorm.com,PROXY
+HOST-SUFFIX,playhearthstone.com,PROXY
+HOST-SUFFIX,playoverwatch.com,PROXY
+HOST-SUFFIX,playwarcraft3.com,PROXY
+HOST-SUFFIX,starcraft.com,PROXY
+HOST-SUFFIX,starcraft2.com,PROXY
+HOST-SUFFIX,worldofwarcraft.com,PROXY
+HOST,blizzard.nefficient.co.kr,PROXY
+HOST,blizzcon-a.akamaihd.net,PROXY
+HOST,blzddist1-a.akamaihd.net,PROXY
+HOST,blzddistkr1-a.akamaihd.net,PROXY
+HOST,blzmedia-a.akamaihd.net,PROXY
+HOST,blznav.akamaized.net,PROXY
+HOST,bnetcmsus-a.akamaihd.net,PROXY
+HOST,bnetproduct-a.akamaihd.net,PROXY
+HOST,bnetshopus.akamaized.net,PROXY

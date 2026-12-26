@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/huobi.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,hbabit.com,PROXY
+HOST-SUFFIX,hbfile.net,PROXY
+HOST-SUFFIX,htx.com,PROXY
+HOST-SUFFIX,huobi.com,PROXY
+HOST-SUFFIX,huobi.me,PROXY
+HOST-SUFFIX,huobi.pro,PROXY
+HOST-SUFFIX,huobi.sc,PROXY
+HOST-SUFFIX,huobiasia.vip,PROXY
+HOST-SUFFIX,huobigroup.com,PROXY
+HOST-SUFFIX,huobitoken.com,PROXY

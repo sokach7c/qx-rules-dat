@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-music@cn.list
+# Rules: 8 (input=8, pruned=0)
+HOST,amp-api-edge.media.apple.com,PROXY
+HOST,amp-api-edge.music.apple.com,PROXY
+HOST,amp-api.music.apple.com,PROXY
+HOST,js-cdn.music.apple.com,PROXY
+HOST,music.apple.com,PROXY
+HOST,musicstatus.music.apple.com,PROXY
+HOST,play.music.apple.com,PROXY
+HOST,speedysub.music.apple.com,PROXY

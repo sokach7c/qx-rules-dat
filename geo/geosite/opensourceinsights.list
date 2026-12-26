@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/opensourceinsights.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,deps.dev,PROXY
+HOST-SUFFIX,deps.info,PROXY
+HOST-SUFFIX,opensourceinsight.dev,PROXY
+HOST-SUFFIX,opensourceinsights.dev,PROXY

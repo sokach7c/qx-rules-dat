@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-voip.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,agkn.com,PROXY
+HOST-SUFFIX,cohere.com,PROXY
+HOST-SUFFIX,inmobi.com,PROXY
+HOST-SUFFIX,ip-api.com,PROXY
+HOST-SUFFIX,kochava.com,PROXY
+HOST-SUFFIX,mobilefuse.com,PROXY
+HOST-SUFFIX,talkatone.com,PROXY
+HOST-SUFFIX,tktn.at,PROXY
+HOST-SUFFIX,tktn.be,PROXY

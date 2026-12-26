@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/microsoft@ads.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,bingads.com,PROXY
+HOST-SUFFIX,browser.events.data.msn.cn,PROXY
+HOST-SUFFIX,browser.events.data.msn.com,PROXY
+HOST-SUFFIX,clarity.ms,PROXY
+HOST-SUFFIX,microsoftads.com,PROXY
+HOST-SUFFIX,msads.net,PROXY
+HOST-SUFFIX,nelreports.net,PROXY

@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wanmei.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,111.com,PROXY
+HOST-SUFFIX,88.com,PROXY
+HOST-SUFFIX,88y.cn,PROXY
+HOST-SUFFIX,allhistory.com,PROXY
+HOST-SUFFIX,chengjiaxiangqin.cn,PROXY
+HOST-SUFFIX,email.cn,PROXY
+HOST-SUFFIX,laohu.com,PROXY
+HOST-SUFFIX,perfectlingo.com,PROXY
+HOST-SUFFIX,pwcinema.com,PROXY
+HOST-SUFFIX,pwesports.cn,PROXY
+HOST-SUFFIX,pwrd.com,PROXY
+HOST-SUFFIX,wanmei.com,PROXY
+HOST-SUFFIX,wmsj.cn,PROXY
+HOST-SUFFIX,wmupd.com,PROXY

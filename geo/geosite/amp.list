@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/amp.list
+# Rules: 5 (input=6, pruned=1)
+HOST-SUFFIX,amp.dev,PROXY
+HOST-SUFFIX,ampproject.com,PROXY
+HOST-SUFFIX,ampproject.net,PROXY
+HOST-SUFFIX,ampproject.org,PROXY
+HOST,amp.akamaized.net,PROXY

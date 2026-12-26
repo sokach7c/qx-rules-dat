@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/polyu.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cpce-polyu.edu.hk,PROXY
+HOST-SUFFIX,hkcc-polyu.edu.hk,PROXY
+HOST-SUFFIX,polyu.edu.hk,PROXY
+HOST-SUFFIX,polyu.hk,PROXY
+HOST-SUFFIX,speed-polyu.edu.hk,PROXY

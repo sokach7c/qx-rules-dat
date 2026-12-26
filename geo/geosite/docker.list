@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/docker.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,compose-spec.io,PROXY
+HOST-SUFFIX,docker.com,PROXY
+HOST-SUFFIX,docker.io,PROXY
+HOST-SUFFIX,dockerstatic.com,PROXY
+HOST,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,PROXY
+HOST,docker-pinata-support.s3.amazonaws.com,PROXY

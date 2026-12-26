@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xhamster.list
+# Rules: 18 (input=19, pruned=1)
+HOST-SUFFIX,freexh.blog,PROXY
+HOST-SUFFIX,freexh.live,PROXY
+HOST-SUFFIX,netxh.blog,PROXY
+HOST-SUFFIX,xhamster.com,PROXY
+HOST-SUFFIX,xhamster.desi,PROXY
+HOST-SUFFIX,xhamster.xxx,PROXY
+HOST-SUFFIX,xhamster18.com,PROXY
+HOST-SUFFIX,xhamster18.desi,PROXY
+HOST-SUFFIX,xhamster19.com,PROXY
+HOST-SUFFIX,xhamster2.com,PROXY
+HOST-SUFFIX,xhamster3.com,PROXY
+HOST-SUFFIX,xhamsterlive.com,PROXY
+HOST-SUFFIX,xhapp.live,PROXY
+HOST-SUFFIX,xhcdn.com,PROXY
+HOST-SUFFIX,xhnews.live,PROXY
+HOST-SUFFIX,xhpingcdn.com,PROXY
+HOST-SUFFIX,xhreal5.com,PROXY
+HOST,widgets.stripst.com,PROXY

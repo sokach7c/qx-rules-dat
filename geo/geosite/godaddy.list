@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/godaddy.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,godaddy,PROXY
+HOST-SUFFIX,godaddy.com,PROXY
+HOST-SUFFIX,godaddy.net,PROXY
+HOST-SUFFIX,wsimg.com,PROXY
+HOST-SUFFIX,x.co,PROXY

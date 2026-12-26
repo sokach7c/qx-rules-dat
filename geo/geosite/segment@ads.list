@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/segment@ads.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,segment.com,PROXY
+HOST-SUFFIX,segment.io,PROXY
+HOST-SUFFIX,segmenthub.com,PROXY
+HOST-SUFFIX,segmentify.com,PROXY

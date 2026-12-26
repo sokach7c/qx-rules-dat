@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/baidu@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,fclog.baidu.com,PROXY
+HOST-SUFFIX,pimlog.baidu.com,PROXY

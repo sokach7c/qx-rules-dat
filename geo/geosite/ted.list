@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ted.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,ted.com,PROXY
+HOST-SUFFIX,tedcdn.com,PROXY

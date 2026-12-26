@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bethesda.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,beth.games,PROXY
+HOST-SUFFIX,bethesda.net,PROXY
+HOST-SUFFIX,bethesdagamestudios.com,PROXY
+HOST-SUFFIX,bethsoft.com,PROXY
+HOST-SUFFIX,doom.com,PROXY
+HOST-SUFFIX,elderscrolls.com,PROXY

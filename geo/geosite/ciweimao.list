@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ciweimao.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ciweimao.com,PROXY
+HOST-SUFFIX,hbooker.com,PROXY
+HOST-SUFFIX,kuangxiangit.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinaunicom@!cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,chinaunicom.com.hk,PROXY
+HOST-SUFFIX,chinaunicomglobal.com,PROXY
+HOST-SUFFIX,cuguplus.com,PROXY
+HOST-SUFFIX,cuniq.com,PROXY
+HOST-SUFFIX,cuniq.sg,PROXY

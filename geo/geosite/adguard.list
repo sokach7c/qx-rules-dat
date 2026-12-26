@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/adguard.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,adguard-dns.com,PROXY
+HOST-SUFFIX,adguard-dns.io,PROXY
+HOST-SUFFIX,adguard-mail.com,PROXY
+HOST-SUFFIX,adguard-vpn.com,PROXY
+HOST-SUFFIX,adguard-vpn.online,PROXY
+HOST-SUFFIX,adguard.app,PROXY
+HOST-SUFFIX,adguard.com,PROXY
+HOST-SUFFIX,adguard.info,PROXY
+HOST-SUFFIX,adguard.io,PROXY
+HOST-SUFFIX,adguard.org,PROXY
+HOST-SUFFIX,adguardaccount.com,PROXY
+HOST-SUFFIX,adguardaccount.net,PROXY
+HOST-SUFFIX,adguardcdn.com,PROXY
+HOST-SUFFIX,adguardvpn.com,PROXY
+HOST-SUFFIX,adtidy.net,PROXY
+HOST-SUFFIX,adtidy.org,PROXY
+HOST-SUFFIX,agrd.eu,PROXY
+HOST-SUFFIX,agrd.io,PROXY
+HOST-SUFFIX,mask.me,PROXY

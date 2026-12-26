@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/embl.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,ebi.ac.uk,PROXY
+HOST-SUFFIX,embl-hamburg.de,PROXY
+HOST-SUFFIX,embl.de,PROXY
+HOST-SUFFIX,embl.fr,PROXY
+HOST-SUFFIX,embl.it,PROXY
+HOST-SUFFIX,embl.org,PROXY
+HOST-SUFFIX,emblstatic.net,PROXY

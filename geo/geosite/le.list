@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/le.list
+# Rules: 9 (input=13, pruned=4)
+HOST-SUFFIX,le.com,PROXY
+HOST-SUFFIX,leautolink.com,PROXY
+HOST-SUFFIX,lecloud.com,PROXY
+HOST-SUFFIX,lecloudapi.com,PROXY
+HOST-SUFFIX,lemall.com,PROXY
+HOST-SUFFIX,leso.cn,PROXY
+HOST-SUFFIX,letv.com,PROXY
+HOST-SUFFIX,letvcdn.com,PROXY
+HOST-SUFFIX,letvimg.com,PROXY

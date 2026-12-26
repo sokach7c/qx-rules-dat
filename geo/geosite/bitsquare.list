@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bitsquare.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bisq.io,PROXY
+HOST-SUFFIX,bisq.network,PROXY
+HOST-SUFFIX,bitsquare.io,PROXY

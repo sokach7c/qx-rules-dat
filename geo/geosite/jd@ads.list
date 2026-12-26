@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jd@ads.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,ads-union.jd.com,PROXY
+HOST-SUFFIX,ads.union.jd.com,PROXY
+HOST-SUFFIX,c-nfa.jd.com,PROXY
+HOST-SUFFIX,cps.360buy.com,PROXY
+HOST-SUFFIX,gia.jd.com,PROXY
+HOST-SUFFIX,img-x.jd.com,PROXY
+HOST-SUFFIX,jzt.jd.com,PROXY
+HOST-SUFFIX,stat.m.jd.com,PROXY

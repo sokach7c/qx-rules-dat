@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/amap@ads.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,adashx.ut.amap.com,PROXY
+HOST-SUFFIX,dualstack-logs.amap.com,PROXY
+HOST-SUFFIX,logs.amap.com,PROXY
+HOST-SUFFIX,optimus-ads.amap.com,PROXY
+HOST-SUFFIX,v6-adashx.ut.amap.com,PROXY

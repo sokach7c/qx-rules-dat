@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/appledaily.list
+# Rules: 32 (input=32, pruned=0)
+HOST-SUFFIX,appledaily.com,PROXY
+HOST-SUFFIX,appledaily.com.hk,PROXY
+HOST-SUFFIX,appledaily.com.tw,PROXY
+HOST-SUFFIX,appledaily.hk,PROXY
+HOST-SUFFIX,applefruity.com,PROXY
+HOST-SUFFIX,applehealth.com.hk,PROXY
+HOST-SUFFIX,atnext.com,PROXY
+HOST-SUFFIX,bestmallawards.com,PROXY
+HOST-SUFFIX,deluxe.com.hk,PROXY
+HOST-SUFFIX,eracom.com.tw,PROXY
+HOST-SUFFIX,next.hk,PROXY
+HOST-SUFFIX,nextdigital.com.hk,PROXY
+HOST-SUFFIX,nextdigital.com.tw,PROXY
+HOST-SUFFIX,nextfilm.com.hk,PROXY
+HOST-SUFFIX,nextmag.com.tw,PROXY
+HOST-SUFFIX,nextmedia.com,PROXY
+HOST-SUFFIX,nextmedia.com.tw,PROXY
+HOST-SUFFIX,nextmgz.com,PROXY
+HOST-SUFFIX,nextplus.com.hk,PROXY
+HOST-SUFFIX,nexttv.com.tw,PROXY
+HOST-SUFFIX,nextwork.com.hk,PROXY
+HOST-SUFFIX,nextwork.com.tw,PROXY
+HOST-SUFFIX,nextwork.hk,PROXY
+HOST-SUFFIX,nextwork.tw,PROXY
+HOST-SUFFIX,nxtdig.com.hk,PROXY
+HOST-SUFFIX,nxtdig.com.tw,PROXY
+HOST-SUFFIX,omoplanet.com,PROXY
+HOST-SUFFIX,privilege.hk,PROXY
+HOST-SUFFIX,privilege.tw,PROXY
+HOST-SUFFIX,sharpdaily.tw,PROXY
+HOST-SUFFIX,tomonews.net,PROXY
+HOST-SUFFIX,twnextdigital.com,PROXY

@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unionpay.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,95516.com,PROXY
+HOST-SUFFIX,95516.net,PROXY
+HOST-SUFFIX,chinapay.com,PROXY
+HOST-SUFFIX,chinaums.com,PROXY
+HOST-SUFFIX,chinaunionpay.com,PROXY
+HOST-SUFFIX,chinaunionpay.com.cn,PROXY
+HOST-SUFFIX,chinaunionpay.net,PROXY
+HOST-SUFFIX,cup.com.cn,PROXY
+HOST-SUFFIX,cup62.cn,PROXY
+HOST-SUFFIX,unionpay.com,PROXY
+HOST-SUFFIX,unionpay.net,PROXY
+HOST-SUFFIX,unionpayintl.cn,PROXY
+HOST-SUFFIX,unionpayintl.com,PROXY
+HOST-SUFFIX,unionpaysecure.com,PROXY

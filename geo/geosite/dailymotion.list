@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dailymotion.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,dailymotion.com,PROXY
+HOST-SUFFIX,dm-event.net,PROXY
+HOST-SUFFIX,dmcdn.net,PROXY

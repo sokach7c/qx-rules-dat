@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bitwarden.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,bitwarden.com,PROXY
+HOST-SUFFIX,bitwarden.eu,PROXY
+HOST-SUFFIX,bitwarden.net,PROXY
+HOST-SUFFIX,btwrdn.co,PROXY
+HOST-SUFFIX,btwrdn.com,PROXY

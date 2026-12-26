@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nike@cn.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,just-do-it.cn,PROXY
+HOST-SUFFIX,nike-shox.cn,PROXY
+HOST-SUFFIX,nike.cn,PROXY
+HOST-SUFFIX,nikebetterworld.cn,PROXY
+HOST-SUFFIX,nikebetterworld.com.cn,PROXY
+HOST-SUFFIX,nikechina.cn,PROXY
+HOST-SUFFIX,nikegolf.cn,PROXY
+HOST-SUFFIX,nikeid.cn,PROXY
+HOST-SUFFIX,nikeid.com.cn,PROXY
+HOST-SUFFIX,nikeinc.com.cn,PROXY
+HOST-SUFFIX,nikelab.cn,PROXY
+HOST-SUFFIX,nikelab.com.cn,PROXY
+HOST-SUFFIX,nikeliuxiang.cn,PROXY
+HOST-SUFFIX,nikeliuxiang.com.cn,PROXY
+HOST-SUFFIX,nikemall.cn,PROXY
+HOST-SUFFIX,nikemall.com.cn,PROXY
+HOST-SUFFIX,nikerunclub.cn,PROXY
+HOST-SUFFIX,nikerunclub.com.cn,PROXY
+HOST-SUFFIX,nikerunning.com.cn,PROXY
+HOST-SUFFIX,nikestore.cn,PROXY

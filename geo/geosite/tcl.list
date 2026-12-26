@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tcl.list
+# Rules: 6 (input=25, pruned=19)
+HOST-SUFFIX,leiniao.com,PROXY
+HOST-SUFFIX,my7v.com,PROXY
+HOST-SUFFIX,tcl.com,PROXY
+HOST-SUFFIX,tcl.com.cn,PROXY
+HOST-SUFFIX,tclai.top,PROXY
+HOST-SUFFIX,tcltech.com,PROXY

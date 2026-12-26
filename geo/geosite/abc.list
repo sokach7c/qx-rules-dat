@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/abc.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,abc-studios.com,PROXY
+HOST-SUFFIX,abc.com,PROXY
+HOST-SUFFIX,abcnews.com,PROXY
+HOST-SUFFIX,edgedatg.com,PROXY

@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/synology.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,diskstation.me,PROXY
+HOST-SUFFIX,dscloud.biz,PROXY
+HOST-SUFFIX,dscloud.me,PROXY
+HOST-SUFFIX,dscloud.mobi,PROXY
+HOST-SUFFIX,dsmynas.com,PROXY
+HOST-SUFFIX,dsmynas.net,PROXY
+HOST-SUFFIX,dsmynas.org,PROXY
+HOST-SUFFIX,familyds.com,PROXY
+HOST-SUFFIX,familyds.net,PROXY
+HOST-SUFFIX,familyds.org,PROXY
+HOST-SUFFIX,gofile.me,PROXY
+HOST-SUFFIX,i234.me,PROXY
+HOST-SUFFIX,myds.me,PROXY
+HOST-SUFFIX,quickconnect.cn,PROXY
+HOST-SUFFIX,quickconnect.to,PROXY
+HOST-SUFFIX,synology.cn,PROXY
+HOST-SUFFIX,synology.com,PROXY
+HOST-SUFFIX,synology.me,PROXY
+HOST-SUFFIX,synologydownload.com,PROXY
+HOST-SUFFIX,synologyupdate.com,PROXY

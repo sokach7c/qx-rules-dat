@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/boslife.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,boslife.biz,PROXY
+HOST-SUFFIX,boslife.net,PROXY

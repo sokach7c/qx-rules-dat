@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cnn.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,cnn.com,PROXY
+HOST-SUFFIX,cnn.io,PROXY
+HOST-SUFFIX,cnn.it,PROXY
+HOST-SUFFIX,cnnarabic.com,PROXY
+HOST-SUFFIX,cnnlabs.com,PROXY
+HOST-SUFFIX,cnnmoney.ch,PROXY
+HOST-SUFFIX,cnnmoney.com,PROXY
+HOST-SUFFIX,cnnmoneystream.com,PROXY
+HOST-SUFFIX,cnnpolitics.com,PROXY

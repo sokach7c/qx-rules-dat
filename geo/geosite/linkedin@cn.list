@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/linkedin@cn.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,licdn.cn,PROXY
+HOST-SUFFIX,linkedin.cn,PROXY

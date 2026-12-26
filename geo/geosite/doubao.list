@@ -1,0 +1,35 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/doubao.list
+# Rules: 33 (input=33, pruned=0)
+HOST-SUFFIX,api-building.fun,PROXY
+HOST-SUFFIX,building.fun,PROXY
+HOST-SUFFIX,butterfly-static.cn,PROXY
+HOST-SUFFIX,butterflyai.cn,PROXY
+HOST-SUFFIX,coze-dns-01.com,PROXY
+HOST-SUFFIX,coze.cn,PROXY
+HOST-SUFFIX,coze.email,PROXY
+HOST-SUFFIX,coze.site,PROXY
+HOST-SUFFIX,cozeapp.net,PROXY
+HOST-SUFFIX,cozebaas.cn,PROXY
+HOST-SUFFIX,cozebuild.com,PROXY
+HOST-SUFFIX,cozecdn.com,PROXY
+HOST-SUFFIX,cozedeploy.com,PROXY
+HOST-SUFFIX,cozefn.cn,PROXY
+HOST-SUFFIX,cozeide.cn,PROXY
+HOST-SUFFIX,cozesdk.com,PROXY
+HOST-SUFFIX,cozetest.cn,PROXY
+HOST-SUFFIX,cozetest2.cn,PROXY
+HOST-SUFFIX,cozetest3.cn,PROXY
+HOST-SUFFIX,dbbuilding.fun,PROXY
+HOST-SUFFIX,doubao-dev.com,PROXY
+HOST-SUFFIX,doubao.com,PROXY
+HOST-SUFFIX,doubaoapps.com,PROXY
+HOST-SUFFIX,doubaocdn.com,PROXY
+HOST-SUFFIX,hi-butterfly.cn,PROXY
+HOST-SUFFIX,instreet.com,PROXY
+HOST-SUFFIX,maoxiangai.com,PROXY
+HOST-SUFFIX,myparallelstory.com,PROXY
+HOST-SUFFIX,obriccloud.com,PROXY
+HOST-SUFFIX,obricclouddw.com,PROXY
+HOST-SUFFIX,oceancloudapi.com,PROXY
+HOST-SUFFIX,picpic-ai.cn,PROXY
+HOST-SUFFIX,pixeldance.com,PROXY

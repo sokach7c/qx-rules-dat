@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bjyouth.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,bjyouth.gov.cn,PROXY
+HOST-SUFFIX,bjyouth.net,PROXY
+HOST-SUFFIX,sqqnh.cn,PROXY
+HOST-SUFFIX,sqqnh.org,PROXY

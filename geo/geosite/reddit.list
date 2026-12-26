@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/reddit.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,redd.it,PROXY
+HOST-SUFFIX,reddit.app.link,PROXY
+HOST-SUFFIX,reddit.com,PROXY
+HOST-SUFFIX,reddit.map.fastly.net,PROXY
+HOST-SUFFIX,redditblog.com,PROXY
+HOST-SUFFIX,reddithelp.com,PROXY
+HOST-SUFFIX,redditinc.com,PROXY
+HOST-SUFFIX,redditmail.com,PROXY
+HOST-SUFFIX,redditmedia.com,PROXY
+HOST-SUFFIX,redditspace.com,PROXY
+HOST-SUFFIX,redditstatic.com,PROXY
+HOST-SUFFIX,redditstatus.com,PROXY
+HOST-SUFFIX,reddituploads.com,PROXY

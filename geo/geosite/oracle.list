@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oracle.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,addthis.com,PROXY
+HOST-SUFFIX,addthiscdn.com,PROXY
+HOST-SUFFIX,addthisedge.com,PROXY
+HOST-SUFFIX,ateam-oracle.com,PROXY
+HOST-SUFFIX,bronto.com,PROXY
+HOST-SUFFIX,covid19-rx.org,PROXY
+HOST-SUFFIX,covid19rx.org,PROXY
+HOST-SUFFIX,custhelp.com,PROXY
+HOST-SUFFIX,java,PROXY
+HOST-SUFFIX,java.com,PROXY
+HOST-SUFFIX,java.net,PROXY
+HOST-SUFFIX,oracle,PROXY
+HOST-SUFFIX,oracle.com,PROXY
+HOST-SUFFIX,oraclecloud.com,PROXY
+HOST-SUFFIX,oraclefoundation.org,PROXY
+HOST-SUFFIX,oracleimg.com,PROXY
+HOST-SUFFIX,oracleinfinity.io,PROXY
+HOST-SUFFIX,sun.com,PROXY
+HOST-SUFFIX,virtualbox.org,PROXY

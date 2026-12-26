@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zoom.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,zoom.com,PROXY
+HOST-SUFFIX,zoom.com.cn,PROXY
+HOST-SUFFIX,zoom.us,PROXY

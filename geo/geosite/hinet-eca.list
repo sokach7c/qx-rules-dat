@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hinet-eca.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,eca.hinet.net,PROXY
+HOST-SUFFIX,gtlsca.nat.gov.tw,PROXY
+HOST-SUFFIX,pki.hinet.net,PROXY
+HOST-SUFFIX,publicca.hinet.net,PROXY
+HOST-SUFFIX,tls.hinet.net,PROXY

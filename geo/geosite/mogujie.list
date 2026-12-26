@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mogujie.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,mogu.com,PROXY
+HOST-SUFFIX,mogucdn.com,PROXY
+HOST-SUFFIX,mogujie.com,PROXY

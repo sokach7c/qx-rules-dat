@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/whatsapp.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,wa.me,PROXY
+HOST-SUFFIX,whatsapp-plus.info,PROXY
+HOST-SUFFIX,whatsapp-plus.me,PROXY
+HOST-SUFFIX,whatsapp-plus.net,PROXY
+HOST-SUFFIX,whatsapp.cc,PROXY
+HOST-SUFFIX,whatsapp.com,PROXY
+HOST-SUFFIX,whatsapp.info,PROXY
+HOST-SUFFIX,whatsapp.net,PROXY
+HOST-SUFFIX,whatsapp.org,PROXY
+HOST-SUFFIX,whatsapp.tv,PROXY
+HOST-SUFFIX,whatsappbrand.com,PROXY

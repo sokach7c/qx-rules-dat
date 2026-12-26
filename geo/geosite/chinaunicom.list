@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinaunicom.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,10010.com,PROXY
+HOST-SUFFIX,10010.com.cn,PROXY
+HOST-SUFFIX,10155.com,PROXY
+HOST-SUFFIX,114menhu.com,PROXY
+HOST-SUFFIX,169ol.com,PROXY
+HOST-SUFFIX,chinaunicom.cn,PROXY
+HOST-SUFFIX,chinaunicom.com,PROXY
+HOST-SUFFIX,chinaunicom.com.cn,PROXY
+HOST-SUFFIX,chinaunicom.com.hk,PROXY
+HOST-SUFFIX,chinaunicomglobal.com,PROXY
+HOST-SUFFIX,cuguplus.com,PROXY
+HOST-SUFFIX,cuniq.com,PROXY
+HOST-SUFFIX,cuniq.sg,PROXY
+HOST-SUFFIX,mychinaunicom.com,PROXY
+HOST-SUFFIX,smartont.net,PROXY
+HOST-SUFFIX,unicom,PROXY
+HOST-SUFFIX,unicompayment.com,PROXY
+HOST-SUFFIX,wo-adv.cn,PROXY
+HOST-SUFFIX,wo.cn,PROXY
+HOST-SUFFIX,wo.com.cn,PROXY
+HOST-SUFFIX,wo116114.com,PROXY
+HOST-SUFFIX,wocloud.com.cn,PROXY
+HOST-SUFFIX,woread.com.cn,PROXY
+HOST-SUFFIX,wosms.cn,PROXY
+HOST-SUFFIX,xn--8y0a063a,PROXY

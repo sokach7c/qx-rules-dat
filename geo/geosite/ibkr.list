@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ibkr.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,ibkr.ca,PROXY
+HOST-SUFFIX,ibkr.co.in,PROXY
+HOST-SUFFIX,ibkr.co.uk,PROXY
+HOST-SUFFIX,ibkr.com,PROXY
+HOST-SUFFIX,ibkr.com.au,PROXY
+HOST-SUFFIX,ibkr.com.hk,PROXY
+HOST-SUFFIX,ibkr.com.sg,PROXY
+HOST-SUFFIX,ibkr.eu,PROXY
+HOST-SUFFIX,ibkr.ie,PROXY
+HOST-SUFFIX,ibkrguides.com,PROXY
+HOST-SUFFIX,ibllc.com,PROXY
+HOST-SUFFIX,interactivebrokers.ca,PROXY
+HOST-SUFFIX,interactivebrokers.co.in,PROXY
+HOST-SUFFIX,interactivebrokers.co.jp,PROXY
+HOST-SUFFIX,interactivebrokers.co.uk,PROXY
+HOST-SUFFIX,interactivebrokers.com,PROXY
+HOST-SUFFIX,interactivebrokers.com.au,PROXY
+HOST-SUFFIX,interactivebrokers.com.hk,PROXY
+HOST-SUFFIX,interactivebrokers.com.sg,PROXY
+HOST-SUFFIX,interactivebrokers.eu,PROXY
+HOST-SUFFIX,interactivebrokers.ie,PROXY

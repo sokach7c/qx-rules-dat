@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/avito.list
+# Rules: 4 (input=5, pruned=1)
+HOST-SUFFIX,avito.com,PROXY
+HOST-SUFFIX,avito.ru,PROXY
+HOST-SUFFIX,avito.st,PROXY
+HOST-SUFFIX,avito.tech,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sinopec.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,sinopec-usa.com,PROXY
+HOST-SUFFIX,sinopec.com,PROXY
+HOST-SUFFIX,sinopecgroup.com,PROXY
+HOST-SUFFIX,sinopecnews.com.cn,PROXY
+HOST-SUFFIX,sinopecsales.com,PROXY

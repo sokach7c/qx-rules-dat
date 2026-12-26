@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jiemian.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,cailianpress.com,PROXY
+HOST-SUFFIX,chinastarmarket.cn,PROXY
+HOST-SUFFIX,cls.cn,PROXY
+HOST-SUFFIX,jiemian.com,PROXY
+HOST-SUFFIX,jiemian.com.cn,PROXY
+HOST-SUFFIX,jingpt.com,PROXY
+HOST-SUFFIX,lanjinger.com,PROXY
+HOST-SUFFIX,moer.cn,PROXY

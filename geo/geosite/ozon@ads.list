@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ozon@ads.list
+# Rules: 18 (input=18, pruned=0)
+HOST,ad.ozone.ru,PROXY
+HOST,adv.ozon.ru,PROXY
+HOST,agency-adv.ozon.ru,PROXY
+HOST,analytics-adv.ozon.ru,PROXY
+HOST,beginners-adv.ozon.ru,PROXY
+HOST,google-analytics-suite.ozon.ru,PROXY
+HOST,loyalnost-adv.ozon.ru,PROXY
+HOST,new-adv.ozon.ru,PROXY
+HOST,prodvizhenie-adv.ozon.ru,PROXY
+HOST,questions-adv.ozon.ru,PROXY
+HOST,sentry.ozon.ru,PROXY
+HOST,xapi.ozon.by,PROXY
+HOST,xapi.ozon.com,PROXY
+HOST,xapi.ozon.com.by,PROXY
+HOST,xapi.ozon.com.kz,PROXY
+HOST,xapi.ozon.kz,PROXY
+HOST,xapi.ozon.ru,PROXY
+HOST,xapi.ozonru.me,PROXY

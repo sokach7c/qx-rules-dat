@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tld-ru.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,moscow,PROXY
+HOST-SUFFIX,ru,PROXY
+HOST-SUFFIX,su,PROXY
+HOST-SUFFIX,tatar,PROXY
+HOST-SUFFIX,xn--80adxhks,PROXY
+HOST-SUFFIX,xn--80asehdb,PROXY
+HOST-SUFFIX,xn--80aswg,PROXY
+HOST-SUFFIX,xn--c1avg,PROXY
+HOST-SUFFIX,xn--d1acj3b,PROXY
+HOST-SUFFIX,xn--p1acf,PROXY
+HOST-SUFFIX,xn--p1ai,PROXY

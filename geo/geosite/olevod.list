@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/olevod.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,haiwaikan.com,PROXY
+HOST-SUFFIX,iole.tv,PROXY
+HOST-SUFFIX,olehd.com,PROXY
+HOST-SUFFIX,olelive.com,PROXY
+HOST-SUFFIX,olemovienews.com,PROXY
+HOST-SUFFIX,olevod.com,PROXY
+HOST-SUFFIX,olevod.io,PROXY
+HOST-SUFFIX,olevod.tv,PROXY
+HOST-SUFFIX,olevodtv.com,PROXY

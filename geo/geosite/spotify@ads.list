@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST,adeventtracker.spotify.com,PROXY
+HOST,adstudio-assets.scdn.co,PROXY
+HOST,bloodhound.spotify.com,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yuanfudao.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,banmaaike.com,PROXY
+HOST-SUFFIX,fbstatic.cn,PROXY
+HOST-SUFFIX,fenbi.com,PROXY
+HOST-SUFFIX,fenbike.cn,PROXY
+HOST-SUFFIX,fenbike.com,PROXY
+HOST-SUFFIX,fenbilantian.cn,PROXY
+HOST-SUFFIX,fenbilantian.com,PROXY
+HOST-SUFFIX,xiaoyuankousuan.com,PROXY
+HOST-SUFFIX,ybccode.com,PROXY
+HOST-SUFFIX,yuanfudao.com,PROXY
+HOST-SUFFIX,yuansouti.com,PROXY
+HOST-SUFFIX,yuantiku.com,PROXY

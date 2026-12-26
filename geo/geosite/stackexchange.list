@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/stackexchange.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,askubuntu.com,PROXY
+HOST-SUFFIX,blogoverflow.com,PROXY
+HOST-SUFFIX,codeforaliving.io,PROXY
+HOST-SUFFIX,mathoverflow.net,PROXY
+HOST-SUFFIX,serverfault.com,PROXY
+HOST-SUFFIX,sstatic.net,PROXY
+HOST-SUFFIX,stackapps.com,PROXY
+HOST-SUFFIX,stackauth.com,PROXY
+HOST-SUFFIX,stackexchange.com,PROXY
+HOST-SUFFIX,stackmod.blog,PROXY
+HOST-SUFFIX,stackoverflow.blog,PROXY
+HOST-SUFFIX,stackoverflow.co,PROXY
+HOST-SUFFIX,stackoverflow.com,PROXY
+HOST-SUFFIX,stackoverflow.email,PROXY
+HOST-SUFFIX,stackoverflow.help,PROXY
+HOST-SUFFIX,stackoverflow.net,PROXY
+HOST-SUFFIX,stackoverflowbusiness.com,PROXY
+HOST-SUFFIX,stackoverflowcareers.com,PROXY
+HOST-SUFFIX,stackoverflowjobs.com,PROXY
+HOST-SUFFIX,stackoverflowsolutions.com,PROXY
+HOST-SUFFIX,stackoverflowteams.com,PROXY
+HOST-SUFFIX,stacksnippets.net,PROXY
+HOST-SUFFIX,superuser.com,PROXY
+HOST-SUFFIX,tex-talk.net,PROXY
+HOST-SUFFIX,thesffblog.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mafengwo.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,mafengwo.cn,PROXY
+HOST-SUFFIX,mafengwo.com,PROXY
+HOST-SUFFIX,mafengwo.net,PROXY

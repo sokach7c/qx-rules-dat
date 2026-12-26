@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lisiku.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,lisiku.com,PROXY
+HOST-SUFFIX,lisiku1.com,PROXY

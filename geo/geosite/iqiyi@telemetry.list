@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/iqiyi@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,ifacelog.iqiyi.com,PROXY
+HOST-SUFFIX,mbdlog.iqiyi.com,PROXY

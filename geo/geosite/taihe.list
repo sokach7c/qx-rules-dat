@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/taihe.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,91q.com,PROXY
+HOST-SUFFIX,dmhmusic.com,PROXY
+HOST-SUFFIX,showstart.com,PROXY
+HOST-SUFFIX,taihe.com,PROXY
+HOST-SUFFIX,taihemusic.cn,PROXY
+HOST-SUFFIX,th-music.com,PROXY

@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/suning.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,cnsuning.com,PROXY
+HOST-SUFFIX,suning.cn,PROXY
+HOST-SUFFIX,suning.com,PROXY
+HOST-SUFFIX,suningcloud.com,PROXY
+HOST-SUFFIX,suningestate.com,PROXY
+HOST-SUFFIX,suningholdings.com,PROXY

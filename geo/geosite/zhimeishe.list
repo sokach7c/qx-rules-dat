@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zhimeishe.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,168sex.top,PROXY
+HOST-SUFFIX,a7sex.com,PROXY
+HOST-SUFFIX,ctotires.com,PROXY
+HOST-SUFFIX,ferryclean.com,PROXY
+HOST-SUFFIX,zhimeishe888.com,PROXY

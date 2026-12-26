@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/asahi.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,aiasahi.jp,PROXY
+HOST-SUFFIX,asagaku.com,PROXY
+HOST-SUFFIX,asahi.com,PROXY
+HOST-SUFFIX,asahicom.jp,PROXY
+HOST-SUFFIX,asakonet.co.jp,PROXY
+HOST-SUFFIX,nikkansports.com,PROXY
+HOST,asahishimbun.sc.omtrdc.net,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gamesplanet.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,gamesplanet.com,PROXY
+HOST-SUFFIX,gametap.com,PROXY
+HOST-SUFFIX,gpstatic.com,PROXY

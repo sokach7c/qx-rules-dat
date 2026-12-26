@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent-games@!cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,levelinfinite.com,PROXY
+HOST-SUFFIX,nikke-en.com,PROXY
+HOST-SUFFIX,tencentgames.com,PROXY

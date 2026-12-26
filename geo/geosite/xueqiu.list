@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xueqiu.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,aiganggu.com,PROXY
+HOST-SUFFIX,danjuanfunds.com,PROXY
+HOST-SUFFIX,imedao.com,PROXY
+HOST-SUFFIX,snowballsecurities.com,PROXY
+HOST-SUFFIX,xueqiu.com,PROXY

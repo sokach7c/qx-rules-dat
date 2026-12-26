@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/trustasia.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,51ssl.cn,PROXY
+HOST-SUFFIX,51ssl.com,PROXY
+HOST-SUFFIX,geossl.cn,PROXY
+HOST-SUFFIX,litessl.cn,PROXY
+HOST-SUFFIX,litessl.com,PROXY
+HOST-SUFFIX,myssl-uri.com,PROXY
+HOST-SUFFIX,myssl.com,PROXY
+HOST-SUFFIX,trustasia.cn,PROXY
+HOST-SUFFIX,trustasia.com,PROXY
+HOST-SUFFIX,trustasia.com.cn,PROXY
+HOST-SUFFIX,trustasia.net,PROXY

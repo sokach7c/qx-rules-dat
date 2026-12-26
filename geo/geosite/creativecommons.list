@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/creativecommons.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ccstatic.org,PROXY
+HOST-SUFFIX,creativecommons.engineering,PROXY
+HOST-SUFFIX,creativecommons.org,PROXY
+HOST-SUFFIX,licensebuttons.net,PROXY

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tmtpost.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,72whys.com,PROXY
+HOST-SUFFIX,chaindd.com,PROXY
+HOST-SUFFIX,checkzeit.com,PROXY
+HOST-SUFFIX,tigeek.net.cn,PROXY
+HOST-SUFFIX,tivitv.com,PROXY
+HOST-SUFFIX,tmtpost.com,PROXY
+HOST-SUFFIX,tmtsmartlife.com,PROXY
+HOST-SUFFIX,tmtsmartrun.com,PROXY

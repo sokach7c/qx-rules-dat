@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bilibili2.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bili2.cc,PROXY
+HOST-SUFFIX,bili888.com,PROXY
+HOST-SUFFIX,bili999.com,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/freebuff.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,codebuff.com,PROXY
+HOST-SUFFIX,freebuff.com,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/justav.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,hkporn.net,PROXY
+HOST-SUFFIX,justav.net,PROXY
+HOST-SUFFIX,twporn.net,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wistia.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,embedwistia-a.akamaihd.net,PROXY
+HOST-SUFFIX,wistia.com,PROXY
+HOST-SUFFIX,wistia.net,PROXY

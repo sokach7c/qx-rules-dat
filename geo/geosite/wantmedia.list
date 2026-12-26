@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wantmedia.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,benliton.com,PROXY
+HOST-SUFFIX,chinatimes.com,PROXY
+HOST-SUFFIX,chinatimes.com.tw,PROXY
+HOST-SUFFIX,ctee.com.tw,PROXY
+HOST-SUFFIX,ctitv.com.tw,PROXY
+HOST-SUFFIX,ctv.com.tw,PROXY
+HOST-SUFFIX,ctwant.com,PROXY
+HOST-SUFFIX,infotimes.com.tw,PROXY
+HOST-SUFFIX,lecoin.cc,PROXY
+HOST-SUFFIX,loveparents.org,PROXY
+HOST-SUFFIX,superstation.com.tw,PROXY
+HOST-SUFFIX,want-media.com,PROXY
+HOST-SUFFIX,wantblogger.com,PROXY
+HOST-SUFFIX,zwtvusa.com,PROXY

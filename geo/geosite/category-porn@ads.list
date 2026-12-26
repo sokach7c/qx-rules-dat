@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-porn@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,collector.xhamster.com,PROXY
+HOST,ad-channel.diwodiwo.xyz,PROXY
+HOST,ad-display.diwodiwo.xyz,PROXY
