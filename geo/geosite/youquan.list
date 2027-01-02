@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youquan.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,aitcfw.com,PROXY
+HOST-SUFFIX,aizgtc.com,PROXY
+HOST-SUFFIX,hangzhouyq.cn,PROXY
+HOST-SUFFIX,hangzhouyq.com,PROXY
+HOST-SUFFIX,zgxytc.com,PROXY
+HOST-SUFFIX,zgzsa.com,PROXY
+HOST-SUFFIX,zhonshian.cn,PROXY
+HOST-SUFFIX,zhonshian.com,PROXY
+HOST-SUFFIX,zhonshian.com.cn,PROXY
+HOST-SUFFIX,zjzsa.com,PROXY

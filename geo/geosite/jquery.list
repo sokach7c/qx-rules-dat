@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jquery.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,jquery.com,PROXY
+HOST-SUFFIX,jquerymobile.com,PROXY
+HOST-SUFFIX,jqueryui.com,PROXY

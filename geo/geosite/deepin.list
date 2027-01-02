@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/deepin.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,51changxie.com,PROXY
+HOST-SUFFIX,51jianxie.cn,PROXY
+HOST-SUFFIX,91changxie.com,PROXY
+HOST-SUFFIX,changxie.com,PROXY
+HOST-SUFFIX,chinauos.com,PROXY
+HOST-SUFFIX,deepin.cn,PROXY
+HOST-SUFFIX,deepin.com,PROXY
+HOST-SUFFIX,deepin.io,PROXY
+HOST-SUFFIX,deepin.org,PROXY
+HOST-SUFFIX,deepin.org.cn,PROXY
+HOST-SUFFIX,linglong.space,PROXY
+HOST-SUFFIX,linyaps.org.cn,PROXY
+HOST-SUFFIX,sndu.cn,PROXY
+HOST-SUFFIX,uniontech.cn,PROXY
+HOST-SUFFIX,uniontech.com,PROXY

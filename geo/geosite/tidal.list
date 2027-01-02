@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tidal.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,tidal.com,PROXY
+HOST-SUFFIX,tidalhifi.com,PROXY
+HOST-SUFFIX,wimpmusic.com,PROXY

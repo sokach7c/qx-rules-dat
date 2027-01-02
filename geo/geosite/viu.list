@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/viu.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,viu.com,PROXY
+HOST-SUFFIX,viu.tv,PROXY
+HOST,api.viu.now.com,PROXY
+HOST,d1k2us671qcoau.cloudfront.net,PROXY
+HOST,d2anahhhmp1ffz.cloudfront.net,PROXY
+HOST,dfp6rglgjqszk.cloudfront.net,PROXY

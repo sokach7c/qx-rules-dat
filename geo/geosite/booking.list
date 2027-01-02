@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/booking.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,booking.cn,PROXY
+HOST-SUFFIX,booking.com,PROXY
+HOST-SUFFIX,bstatic.com,PROXY

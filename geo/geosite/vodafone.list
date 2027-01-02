@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vodafone.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,myvodafone.com.au,PROXY
+HOST-SUFFIX,myvodafone.com.ws,PROXY
+HOST-SUFFIX,vodafone.co.uk,PROXY
+HOST-SUFFIX,vodafone.com,PROXY
+HOST-SUFFIX,vodafone.com.au,PROXY
+HOST-SUFFIX,vodafone.com.tr,PROXY
+HOST-SUFFIX,vodafone.de,PROXY
+HOST-SUFFIX,vodafone.it,PROXY
+HOST-SUFFIX,vodafone.nl,PROXY
+HOST-SUFFIX,vodafoneziggo.nl,PROXY
+HOST-SUFFIX,ziggo.nl,PROXY

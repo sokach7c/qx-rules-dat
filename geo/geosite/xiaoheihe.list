@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaoheihe.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,1xhh.cn,PROXY
+HOST-SUFFIX,accxiaoheihe.com,PROXY
+HOST-SUFFIX,chat.top,PROXY
+HOST-SUFFIX,debugmode.cn,PROXY
+HOST-SUFFIX,max-c.com,PROXY
+HOST-SUFFIX,maxadmin.cn,PROXY
+HOST-SUFFIX,maxjia.com,PROXY
+HOST-SUFFIX,xiaoheihe.cn,PROXY

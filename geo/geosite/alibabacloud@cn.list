@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/alibabacloud@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST,account-cn.alibabacloud.com,PROXY
+HOST,api.alibabacloud.com,PROXY
+HOST,cn.alibabacloud.com,PROXY
+HOST,status.alibabacloud.com,PROXY

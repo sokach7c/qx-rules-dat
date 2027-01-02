@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/espn.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,dtci.co,PROXY
+HOST-SUFFIX,dtci.technology,PROXY
+HOST-SUFFIX,espn.co.uk,PROXY
+HOST-SUFFIX,espn.com,PROXY
+HOST-SUFFIX,espn.net,PROXY
+HOST-SUFFIX,espncdn.com,PROXY
+HOST-SUFFIX,espnqa.com,PROXY
+HOST-SUFFIX,watchespn.com,PROXY
+HOST,espn.api.edge.bamgrid.com,PROXY
+HOST,espn.hb.omtrdc.net,PROXY
+HOST,espndotcom.tt.omtrdc.net,PROXY

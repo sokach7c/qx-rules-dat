@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaomi-ai.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,miaibox.com,PROXY
+HOST-SUFFIX,mimo.mi.com,PROXY
+HOST-SUFFIX,mimo.xiaomi.com,PROXY
+HOST-SUFFIX,xiaoaiassist.com,PROXY
+HOST-SUFFIX,xiaomimimo.com,PROXY

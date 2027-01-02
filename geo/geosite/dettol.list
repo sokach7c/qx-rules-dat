@@ -1,0 +1,37 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dettol.list
+# Rules: 35 (input=35, pruned=0)
+HOST-SUFFIX,dettol-prize.com,PROXY
+HOST-SUFFIX,dettol.at,PROXY
+HOST-SUFFIX,dettol.be,PROXY
+HOST-SUFFIX,dettol.ch,PROXY
+HOST-SUFFIX,dettol.cl,PROXY
+HOST-SUFFIX,dettol.co.id,PROXY
+HOST-SUFFIX,dettol.co.in,PROXY
+HOST-SUFFIX,dettol.co.ke,PROXY
+HOST-SUFFIX,dettol.co.nz,PROXY
+HOST-SUFFIX,dettol.co.uk,PROXY
+HOST-SUFFIX,dettol.com,PROXY
+HOST-SUFFIX,dettol.com.au,PROXY
+HOST-SUFFIX,dettol.com.bd,PROXY
+HOST-SUFFIX,dettol.com.br,PROXY
+HOST-SUFFIX,dettol.com.cn,PROXY
+HOST-SUFFIX,dettol.com.eg,PROXY
+HOST-SUFFIX,dettol.com.hk,PROXY
+HOST-SUFFIX,dettol.com.my,PROXY
+HOST-SUFFIX,dettol.com.ng,PROXY
+HOST-SUFFIX,dettol.com.sg,PROXY
+HOST-SUFFIX,dettol.cz,PROXY
+HOST-SUFFIX,dettol.fr,PROXY
+HOST-SUFFIX,dettol.hu,PROXY
+HOST-SUFFIX,dettol.ie,PROXY
+HOST-SUFFIX,dettol.net,PROXY
+HOST-SUFFIX,dettol.nl,PROXY
+HOST-SUFFIX,dettol.pk,PROXY
+HOST-SUFFIX,dettol.pl,PROXY
+HOST-SUFFIX,dettol.pt,PROXY
+HOST-SUFFIX,dettol.ru,PROXY
+HOST-SUFFIX,dettolarabia.com,PROXY
+HOST-SUFFIX,dettolcleannaija.com,PROXY
+HOST-SUFFIX,dettolsitishield.co.in,PROXY
+HOST-SUFFIX,dettolthailand.com,PROXY
+HOST-SUFFIX,espadoldettol.com.ar,PROXY

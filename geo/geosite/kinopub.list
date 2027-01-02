@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kinopub.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,ahc.ovh,PROXY
+HOST-SUFFIX,api.alador.space,PROXY
+HOST-SUFFIX,cdn-service.space,PROXY
+HOST-SUFFIX,cdn2cdn.com,PROXY
+HOST-SUFFIX,cdn2site.com,PROXY
+HOST-SUFFIX,gfw.ovh,PROXY
+HOST-SUFFIX,kino.pub,PROXY
+HOST-SUFFIX,kino.watch,PROXY
+HOST-SUFFIX,kinopub.online,PROXY
+HOST-SUFFIX,kpdl.link,PROXY
+HOST-SUFFIX,m.alador.space,PROXY
+HOST-SUFFIX,mos-gorsud.co,PROXY
+HOST-SUFFIX,pushbr.com,PROXY
+HOST-SUFFIX,smarttvcdn.online,PROXY
+HOST-SUFFIX,srvkp.com,PROXY
+HOST-SUFFIX,support-kp.com,PROXY
+HOST-SUFFIX,teleos.club,PROXY
+HOST-SUFFIX,tsx.ovh,PROXY

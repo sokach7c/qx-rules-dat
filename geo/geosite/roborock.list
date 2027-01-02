@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/roborock.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,roborock.cn,PROXY
+HOST-SUFFIX,roborock.com,PROXY
+HOST-SUFFIX,roborock.com.ru,PROXY
+HOST-SUFFIX,roborock.com.tw,PROXY
+HOST-SUFFIX,roborock.com.ua,PROXY
+HOST-SUFFIX,roborock.jp,PROXY
+HOST-SUFFIX,roborock.sg,PROXY
+HOST-SUFFIX,roborock.tw,PROXY
+HOST-SUFFIX,rockrobo.cn,PROXY
+HOST-SUFFIX,rockrobo.com,PROXY
+HOST-SUFFIX,rockrobo.net,PROXY

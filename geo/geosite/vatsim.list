@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vatsim.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,vat-apac.com,PROXY
+HOST-SUFFIX,vatca.org,PROXY
+HOST-SUFFIX,vatcan.ca,PROXY
+HOST-SUFFIX,vatcar.net,PROXY
+HOST-SUFFIX,vateud.net,PROXY
+HOST-SUFFIX,vathk.com,PROXY
+HOST-SUFFIX,vatil.org.il,PROXY
+HOST-SUFFIX,vatjpn.org,PROXY
+HOST-SUFFIX,vatkor.net,PROXY
+HOST-SUFFIX,vatmex.com.mx,PROXY
+HOST-SUFFIX,vatnz.net,PROXY
+HOST-SUFFIX,vatpac.org,PROXY
+HOST-SUFFIX,vatprc.net,PROXY
+HOST-SUFFIX,vatroc.net,PROXY
+HOST-SUFFIX,vats.im,PROXY
+HOST-SUFFIX,vatsea.org,PROXY
+HOST-SUFFIX,vatsim.com.br,PROXY
+HOST-SUFFIX,vatsim.dev,PROXY
+HOST-SUFFIX,vatsim.me,PROXY
+HOST-SUFFIX,vatsim.net,PROXY
+HOST-SUFFIX,vatsim.uk,PROXY
+HOST-SUFFIX,vatssa.com,PROXY
+HOST-SUFFIX,vatsur.org,PROXY
+HOST-SUFFIX,vatusa.net,PROXY
+HOST-SUFFIX,vatwa.net,PROXY

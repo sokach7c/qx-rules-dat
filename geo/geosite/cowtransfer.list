@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cowtransfer.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,c-t.work,PROXY
+HOST-SUFFIX,cowcs.com,PROXY
+HOST-SUFFIX,cowtransfer.com,PROXY

@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wix.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,editorx.com,PROXY
+HOST-SUFFIX,parastorage.com,PROXY
+HOST-SUFFIX,wix-code.com,PROXY
+HOST-SUFFIX,wix.com,PROXY
+HOST-SUFFIX,wixanswers.com,PROXY
+HOST-SUFFIX,wixapps.net,PROXY
+HOST-SUFFIX,wixmp.com,PROXY
+HOST-SUFFIX,wixsite.com,PROXY
+HOST-SUFFIX,wixstatic.com,PROXY

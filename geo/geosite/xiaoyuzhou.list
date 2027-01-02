@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaoyuzhou.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,podcast.xyz,PROXY
+HOST-SUFFIX,xiaoyuzhoufm.com,PROXY
+HOST-SUFFIX,xyzcdn.net,PROXY
+HOST-SUFFIX,xyzfm.link,PROXY
+HOST-SUFFIX,xyzfm.space,PROXY

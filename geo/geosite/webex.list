@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/webex.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,webex.ca,PROXY
+HOST-SUFFIX,webex.co.in,PROXY
+HOST-SUFFIX,webex.co.it,PROXY
+HOST-SUFFIX,webex.co.jp,PROXY
+HOST-SUFFIX,webex.co.kr,PROXY
+HOST-SUFFIX,webex.co.nz,PROXY
+HOST-SUFFIX,webex.co.uk,PROXY
+HOST-SUFFIX,webex.com,PROXY
+HOST-SUFFIX,webex.com.au,PROXY
+HOST-SUFFIX,webex.com.br,PROXY
+HOST-SUFFIX,webex.com.cn,PROXY
+HOST-SUFFIX,webex.com.hk,PROXY
+HOST-SUFFIX,webex.com.mx,PROXY
+HOST-SUFFIX,webex.de,PROXY
+HOST-SUFFIX,webex.es,PROXY
+HOST-SUFFIX,webex.fr,PROXY

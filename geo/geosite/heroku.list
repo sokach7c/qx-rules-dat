@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/heroku.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,codei.sh,PROXY
+HOST-SUFFIX,codeish.co,PROXY
+HOST-SUFFIX,codeish.io,PROXY
+HOST-SUFFIX,heroku-app.com,PROXY
+HOST-SUFFIX,heroku-charge.com,PROXY
+HOST-SUFFIX,heroku.co,PROXY
+HOST-SUFFIX,heroku.com,PROXY
+HOST-SUFFIX,heroku.me,PROXY
+HOST-SUFFIX,herokuapp.com,PROXY
+HOST-SUFFIX,herokucdn.com,PROXY
+HOST-SUFFIX,herokucharge.com,PROXY
+HOST-SUFFIX,herokussl.com,PROXY

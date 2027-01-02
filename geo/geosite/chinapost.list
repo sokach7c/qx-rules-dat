@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinapost.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,11183.com.cn,PROXY
+HOST-SUFFIX,11185.cn,PROXY
+HOST-SUFFIX,chinapost-life.com,PROXY
+HOST-SUFFIX,chinapost.cn,PROXY
+HOST-SUFFIX,chinapost.com.cn,PROXY
+HOST-SUFFIX,chinapostdaily.com.cn,PROXY
+HOST-SUFFIX,chinapostnews.cn,PROXY
+HOST-SUFFIX,chinapostnews.com.cn,PROXY
+HOST-SUFFIX,chnppmuseum.com,PROXY
+HOST-SUFFIX,cnpsec.com,PROXY
+HOST-SUFFIX,cptu.cn,PROXY
+HOST-SUFFIX,cptu.org.cn,PROXY
+HOST-SUFFIX,ctvpost.com,PROXY
+HOST-SUFFIX,ems.com.cn,PROXY
+HOST-SUFFIX,postmail.cn,PROXY
+HOST-SUFFIX,postoa.com.cn,PROXY
+HOST-SUFFIX,psbc.com,PROXY
+HOST-SUFFIX,ule.com,PROXY
+HOST-SUFFIX,ulecdn.com,PROXY
+HOST-SUFFIX,youcash.com,PROXY

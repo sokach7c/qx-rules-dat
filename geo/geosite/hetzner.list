@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hetzner.list
+# Rules: 14 (input=15, pruned=1)
+HOST-SUFFIX,first-ns.de,PROXY
+HOST-SUFFIX,hetzner-cloud.de,PROXY
+HOST-SUFFIX,hetzner.cloud,PROXY
+HOST-SUFFIX,hetzner.com,PROXY
+HOST-SUFFIX,hetzner.company,PROXY
+HOST-SUFFIX,hetzner.de,PROXY
+HOST-SUFFIX,hetzner.social,PROXY
+HOST-SUFFIX,htznr.li,PROXY
+HOST-SUFFIX,second-ns.com,PROXY
+HOST-SUFFIX,second-ns.de,PROXY
+HOST-SUFFIX,your-objectstorage.com,PROXY
+HOST-SUFFIX,your-server.de,PROXY
+HOST-SUFFIX,your-storagebox.de,PROXY
+HOST-SUFFIX,your-storageshare.de,PROXY

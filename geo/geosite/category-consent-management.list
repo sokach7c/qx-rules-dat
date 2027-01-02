@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-consent-management.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,appconsent.io,PROXY
+HOST-SUFFIX,axept.io,PROXY
+HOST-SUFFIX,cdn-cookieyes.com,PROXY
+HOST-SUFFIX,consentmanager.net,PROXY
+HOST-SUFFIX,consentpro.com,PROXY
+HOST-SUFFIX,cookiebot.com,PROXY
+HOST-SUFFIX,cookielaw.org,PROXY
+HOST-SUFFIX,cookiepro.com,PROXY
+HOST-SUFFIX,cookieyes.com,PROXY
+HOST-SUFFIX,onetrust.com,PROXY
+HOST-SUFFIX,osano.com,PROXY
+HOST-SUFFIX,termly.io,PROXY
+HOST-SUFFIX,trustarc.com,PROXY
+HOST-SUFFIX,usercentrics.eu,PROXY

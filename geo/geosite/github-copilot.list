@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/github-copilot.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,githubcopilot.com,PROXY
+HOST,copilot-proxy.githubusercontent.com,PROXY
+HOST,copilot-telemetry-service.githubusercontent.com,PROXY
+HOST,copilot-telemetry.githubusercontent.com,PROXY
+HOST,copilot-workspace.githubnext.com,PROXY
+HOST,copilotprodattachments.blob.core.windows.net,PROXY
+HOST,production-copilot-host-westus.webpubsub.azure.com,PROXY

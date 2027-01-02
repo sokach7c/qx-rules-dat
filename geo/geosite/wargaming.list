@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wargaming.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,masteroforion.com,PROXY
+HOST-SUFFIX,wargaming.com,PROXY
+HOST-SUFFIX,wargaming.net,PROXY
+HOST-SUFFIX,wgcdn.co,PROXY
+HOST-SUFFIX,wgcrowd.io,PROXY
+HOST-SUFFIX,worldoftanks.com,PROXY
+HOST-SUFFIX,worldoftanks.eu,PROXY
+HOST-SUFFIX,worldofwarplanes.com,PROXY
+HOST-SUFFIX,worldofwarships.asia,PROXY
+HOST-SUFFIX,worldofwarships.com,PROXY
+HOST-SUFFIX,wotblitz.com,PROXY
+HOST-SUFFIX,wowsblitz.com,PROXY

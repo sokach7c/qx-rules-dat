@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gree.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,gree.cn,PROXY
+HOST-SUFFIX,gree.com,PROXY
+HOST-SUFFIX,gree.com.cn,PROXY
+HOST-SUFFIX,greeyun.com,PROXY
+HOST-SUFFIX,kinghomechina.com,PROXY
+HOST-SUFFIX,tosot.com.cn,PROXY
+HOST-SUFFIX,zhlyen.com,PROXY

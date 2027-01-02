@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/51job.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,51job.com,PROXY
+HOST-SUFFIX,51jobcdn.com,PROXY
+HOST-SUFFIX,yingjiesheng.com,PROXY
+HOST-SUFFIX,yingjiesheng.net,PROXY
+HOST-SUFFIX,zhiding.com.cn,PROXY

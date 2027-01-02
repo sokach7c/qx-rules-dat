@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinanews.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,chinanews.com,PROXY
+HOST-SUFFIX,chinanews.com.cn,PROXY
+HOST-SUFFIX,chinaqw.com,PROXY
+HOST-SUFFIX,cns.com.cn,PROXY
+HOST-SUFFIX,cnsimg.net,PROXY
+HOST-SUFFIX,ecns.cn,PROXY
+HOST-SUFFIX,inewsweek.cn,PROXY
+HOST-SUFFIX,jwview.com,PROXY
+HOST-SUFFIX,xinmeng.info,PROXY

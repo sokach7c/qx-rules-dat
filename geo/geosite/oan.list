@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oan.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,aweencore.com,PROXY
+HOST-SUFFIX,awetv.com,PROXY
+HOST-SUFFIX,herringnetwork.com,PROXY
+HOST-SUFFIX,oanencore.com,PROXY
+HOST-SUFFIX,oann.com,PROXY

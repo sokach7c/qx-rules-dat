@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cmb.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,8008205555.cn,PROXY
+HOST-SUFFIX,8008205555.com,PROXY
+HOST-SUFFIX,cignacmb-ipmi.com,PROXY
+HOST-SUFFIX,cignacmb.com,PROXY
+HOST-SUFFIX,cignacmbamc.com,PROXY
+HOST-SUFFIX,cmb-leasing.com,PROXY
+HOST-SUFFIX,cmbchina.biz,PROXY
+HOST-SUFFIX,cmbchina.cn,PROXY
+HOST-SUFFIX,cmbchina.com,PROXY
+HOST-SUFFIX,cmbi.com.hk,PROXY
+HOST-SUFFIX,cmbimg.cn,PROXY
+HOST-SUFFIX,cmbimg.com,PROXY
+HOST-SUFFIX,cmbt.cn,PROXY
+HOST-SUFFIX,cmbuat.com,PROXY
+HOST-SUFFIX,cmburl.cn,PROXY
+HOST-SUFFIX,cmbwinglungbank.com,PROXY
+HOST-SUFFIX,cmf.biz,PROXY
+HOST-SUFFIX,cmf.ltd,PROXY
+HOST-SUFFIX,cmfchina.com,PROXY
+HOST-SUFFIX,cmfunds.cn,PROXY
+HOST-SUFFIX,joying.com,PROXY
+HOST-SUFFIX,test-cignacmb.com,PROXY

@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/auxgroup.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,aufit-air.com,PROXY
+HOST-SUFFIX,aux-global.com,PROXY
+HOST-SUFFIX,aux-home.com,PROXY
+HOST-SUFFIX,auxair.com,PROXY
+HOST-SUFFIX,auxauto.com.cn,PROXY
+HOST-SUFFIX,auxcac.cn,PROXY
+HOST-SUFFIX,auxcss.com,PROXY
+HOST-SUFFIX,auxgroup.com,PROXY
+HOST-SUFFIX,auxshop.cn,PROXY
+HOST-SUFFIX,auxshop.com,PROXY
+HOST-SUFFIX,auxsmart.com,PROXY
+HOST-SUFFIX,auxsmart.com.cn,PROXY
+HOST-SUFFIX,auxsol.com,PROXY
+HOST-SUFFIX,auxsolar.com.cn,PROXY
+HOST-SUFFIX,auxsolcloud.com,PROXY
+HOST-SUFFIX,auxtelecom.com,PROXY
+HOST-SUFFIX,auxwy.com,PROXY
+HOST-SUFFIX,auxyl.com,PROXY
+HOST-SUFFIX,mzgjbj.com,PROXY
+HOST-SUFFIX,mzyyfck.com,PROXY
+HOST-SUFFIX,mzyygb.com,PROXY
+HOST-SUFFIX,mzyygk.com,PROXY
+HOST-SUFFIX,mzyyzl.com,PROXY
+HOST-SUFFIX,nbmzyl.com,PROXY
+HOST-SUFFIX,nbmzyy.com,PROXY
+HOST-SUFFIX,nbyzfeyy.com,PROXY
+HOST-SUFFIX,sanxing.com,PROXY
+HOST-SUFFIX,sanxingelectric.com,PROXY
+HOST-SUFFIX,shinflow.com,PROXY
+HOST-SUFFIX,shuyifuwu.com.cn,PROXY
+HOST-SUFFIX,solarcloud.top,PROXY

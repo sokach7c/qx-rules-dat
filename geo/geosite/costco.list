@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/costco.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,costco-static.com,PROXY
+HOST-SUFFIX,costco.com,PROXY
+HOST-SUFFIX,costcobusinessdelivery.com,PROXY

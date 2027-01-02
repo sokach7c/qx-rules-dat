@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/standardchartered.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,sc.com,PROXY
+HOST-SUFFIX,standardchartered.com,PROXY
+HOST,standchartbank.sc.omtrdc.net,PROXY
+HOST,standchartbank.tt.omtrdc.net,PROXY

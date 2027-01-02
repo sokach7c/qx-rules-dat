@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dongchedi.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,dcarapi.com,PROXY
+HOST-SUFFIX,dcarimg.com,PROXY
+HOST-SUFFIX,dcarlive.com,PROXY
+HOST-SUFFIX,dcarstatic.com,PROXY
+HOST-SUFFIX,dcarvod.com,PROXY
+HOST-SUFFIX,dcdapp.com,PROXY
+HOST-SUFFIX,dongchedi.com,PROXY
+HOST-SUFFIX,dongchediapp.com,PROXY

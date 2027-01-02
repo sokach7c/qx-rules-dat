@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wordpress@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST,stats.wordpress.com,PROXY
+HOST,stats.wp.com,PROXY

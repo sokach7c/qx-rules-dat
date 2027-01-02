@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rthk.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,etvonline.hk,PROXY
+HOST-SUFFIX,rthk.hk,PROXY

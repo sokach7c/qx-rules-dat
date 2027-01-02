@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dowjones.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,djreprints.com,PROXY
+HOST-SUFFIX,dowjones.com,PROXY
+HOST-SUFFIX,dowjones.io,PROXY
+HOST-SUFFIX,dowjoneson.com,PROXY

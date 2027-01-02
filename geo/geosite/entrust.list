@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/entrust.list
+# Rules: 9 (input=10, pruned=1)
+HOST-SUFFIX,affirmtrust.com,PROXY
+HOST-SUFFIX,atos.net,PROXY
+HOST-SUFFIX,certificat2.com,PROXY
+HOST-SUFFIX,entrust.cn,PROXY
+HOST-SUFFIX,entrust.com,PROXY
+HOST-SUFFIX,entrust.net,PROXY
+HOST-SUFFIX,entrustdatacard.com,PROXY
+HOST-SUFFIX,myatos.net,PROXY
+HOST-SUFFIX,trendmicro.com,PROXY

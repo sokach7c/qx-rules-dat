@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/skyworth.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,coocaa.com,PROXY
+HOST-SUFFIX,coocaatv.com,PROXY
+HOST-SUFFIX,skyworth.com,PROXY
+HOST-SUFFIX,skyworthbox.com,PROXY
+HOST-SUFFIX,skyworthdigital.com,PROXY
+HOST-SUFFIX,skyworthiot.com,PROXY
+HOST-SUFFIX,xiaopaitech.com,PROXY

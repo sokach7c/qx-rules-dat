@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/matters.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,matters.news,PROXY
+HOST-SUFFIX,matters.one,PROXY
+HOST-SUFFIX,matters.town,PROXY
+HOST-SUFFIX,mattersprotocol.io,PROXY

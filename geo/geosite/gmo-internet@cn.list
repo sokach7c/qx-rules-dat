@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gmo-internet@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,alphassl.com,PROXY
+HOST-SUFFIX,easy-signing.com,PROXY
+HOST-SUFFIX,globalsign.cn,PROXY
+HOST-SUFFIX,globalsign.com,PROXY
+HOST-SUFFIX,globalsigncdn.com,PROXY
+HOST,cdn.globalsigncdn.com.cdn.cloudflare.net,PROXY
+HOST,crl.globalsign.net,PROXY

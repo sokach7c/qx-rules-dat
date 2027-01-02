@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bilibili-game.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,bilibiligame.cn,PROXY
+HOST-SUFFIX,bilibiligame.co,PROXY
+HOST-SUFFIX,bilibiligame.net,PROXY
+HOST-SUFFIX,biligame.co,PROXY
+HOST-SUFFIX,biligame.com,PROXY
+HOST-SUFFIX,biligame.net,PROXY

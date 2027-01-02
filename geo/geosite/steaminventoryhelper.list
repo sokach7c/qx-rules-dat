@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/steaminventoryhelper.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,sih-db.com,PROXY
+HOST-SUFFIX,sih.app,PROXY
+HOST-SUFFIX,steaminventoryhelper.com,PROXY

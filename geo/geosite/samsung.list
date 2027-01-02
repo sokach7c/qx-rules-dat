@@ -1,0 +1,29 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/samsung.list
+# Rules: 27 (input=27, pruned=0)
+HOST-SUFFIX,galaxyappstore.com,PROXY
+HOST-SUFFIX,galaxymobile.jp,PROXY
+HOST-SUFFIX,game-platform.net,PROXY
+HOST-SUFFIX,knoxemm.com,PROXY
+HOST-SUFFIX,ospserver.net,PROXY
+HOST-SUFFIX,samsung,PROXY
+HOST-SUFFIX,samsung.com,PROXY
+HOST-SUFFIX,samsung.com.cn,PROXY
+HOST-SUFFIX,samsungadhub.com,PROXY
+HOST-SUFFIX,samsungads.com,PROXY
+HOST-SUFFIX,samsungapps.com,PROXY
+HOST-SUFFIX,samsungcloud.com,PROXY
+HOST-SUFFIX,samsungcloudcn.com,PROXY
+HOST-SUFFIX,samsungconsent.com,PROXY
+HOST-SUFFIX,samsungdm.com,PROXY
+HOST-SUFFIX,samsungeshop.com.cn,PROXY
+HOST-SUFFIX,samsunggalaxyfriends.com,PROXY
+HOST-SUFFIX,samsunghealth.com,PROXY
+HOST-SUFFIX,samsunghealthcn.com,PROXY
+HOST-SUFFIX,samsungiotcloud.com,PROXY
+HOST-SUFFIX,samsungiots.com,PROXY
+HOST-SUFFIX,samsungknox.com,PROXY
+HOST-SUFFIX,samsungosp.com,PROXY
+HOST-SUFFIX,samsungqbe.com,PROXY
+HOST-SUFFIX,samsungrs.com,PROXY
+HOST-SUFFIX,smartthings.com,PROXY
+HOST-SUFFIX,xn--cg4bki,PROXY

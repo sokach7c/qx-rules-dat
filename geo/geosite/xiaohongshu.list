@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xiaohongshu.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,askdiandian.com,PROXY
+HOST-SUFFIX,diandianlife.top,PROXY
+HOST-SUFFIX,redelight.cn,PROXY
+HOST-SUFFIX,rednote.com,PROXY
+HOST-SUFFIX,rednote.com.my,PROXY
+HOST-SUFFIX,rednotecdn.com,PROXY
+HOST-SUFFIX,rnote.com,PROXY
+HOST-SUFFIX,xhscdn.com,PROXY
+HOST-SUFFIX,xhscdn.net,PROXY
+HOST-SUFFIX,xhslink.com,PROXY
+HOST-SUFFIX,xhsrcdn.com,PROXY
+HOST-SUFFIX,xiaohongshu.com,PROXY

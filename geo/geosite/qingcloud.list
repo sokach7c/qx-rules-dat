@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qingcloud.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,frontwize.com,PROXY
+HOST-SUFFIX,qingcache.com,PROXY
+HOST-SUFFIX,qingcloud.com,PROXY
+HOST-SUFFIX,qingstor.com,PROXY
+HOST-SUFFIX,routewize.com,PROXY
+HOST-SUFFIX,yunify.com,PROXY

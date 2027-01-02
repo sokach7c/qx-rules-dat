@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cas@cn.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,alphassl.com,PROXY
+HOST-SUFFIX,dcocsp.cn,PROXY
+HOST-SUFFIX,digicert.cn,PROXY
+HOST-SUFFIX,easy-signing.com,PROXY
+HOST-SUFFIX,globalsign.cn,PROXY
+HOST-SUFFIX,globalsign.com,PROXY
+HOST-SUFFIX,globalsigncdn.com,PROXY
+HOST-SUFFIX,oemssl.cn,PROXY
+HOST-SUFFIX,oemssl.cn.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,sectigochina.com,PROXY
+HOST-SUFFIX,sectigochina.com.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,sslcom.cn,PROXY
+HOST-SUFFIX,trust-provider.cn,PROXY
+HOST,c.pki.goog,PROXY
+HOST,cdn.globalsigncdn.com.cdn.cloudflare.net,PROXY
+HOST,certs-lb.apple.com.akadns.net,PROXY
+HOST,certs.apple.com,PROXY
+HOST,crl-lb.apple.com.akadns.net,PROXY
+HOST,crl.apple.com,PROXY
+HOST,crl.globalsign.net,PROXY
+HOST,crl.pki.goog,PROXY
+HOST,crls.pki.goog,PROXY
+HOST,i.pki.goog,PROXY
+HOST,o.pki.goog,PROXY
+HOST,ocsp.apple.com,PROXY
+HOST,ocsp.pki.goog,PROXY
+HOST,ocsp2.apple.com,PROXY
+HOST,pki-goog.l.google.com,PROXY
+HOST,valid.apple.com,PROXY
+HOST,valid.origin-apple.com.akadns.net,PROXY
+HOST,www.entrust.cn,PROXY

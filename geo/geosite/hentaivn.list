@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hentaivn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,hentaivn.de,PROXY
+HOST-SUFFIX,hentaivn.la,PROXY
+HOST-SUFFIX,hentaivn.net,PROXY
+HOST-SUFFIX,htvncdn.net,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-travel-ir.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,alibaba.ir,PROXY
+HOST-SUFFIX,flightio.com,PROXY
+HOST-SUFFIX,mrbilit.com,PROXY
+HOST-SUFFIX,tap30.services,PROXY
+HOST-SUFFIX,tap33.me,PROXY
+HOST-SUFFIX,tapsi.cab,PROXY
+HOST-SUFFIX,tapsi.ir,PROXY

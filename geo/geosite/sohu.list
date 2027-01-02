@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sohu.list
+# Rules: 18 (input=34, pruned=16)
+HOST-SUFFIX,17173.com,PROXY
+HOST-SUFFIX,17173cdn.com,PROXY
+HOST-SUFFIX,1y.com,PROXY
+HOST-SUFFIX,1ycdn.com,PROXY
+HOST-SUFFIX,56.com,PROXY
+HOST-SUFFIX,56img.com,PROXY
+HOST-SUFFIX,changyou.com,PROXY
+HOST-SUFFIX,cy.com,PROXY
+HOST-SUFFIX,focus-img.cn,PROXY
+HOST-SUFFIX,focus.cn,PROXY
+HOST-SUFFIX,itc.cn,PROXY
+HOST-SUFFIX,kuaizhan.com,PROXY
+HOST-SUFFIX,playcool.com,PROXY
+HOST-SUFFIX,sohu,PROXY
+HOST-SUFFIX,sohu.com,PROXY
+HOST-SUFFIX,sohucs.com,PROXY
+HOST-SUFFIX,yeyou.com,PROXY
+HOST-SUFFIX,yeyoucdn.com,PROXY

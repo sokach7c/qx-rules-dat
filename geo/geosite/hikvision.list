@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hikvision.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,eziot.com,PROXY
+HOST-SUFFIX,ezviz.com,PROXY
+HOST-SUFFIX,hik-cloud.com,PROXY
+HOST-SUFFIX,hik-express.com,PROXY
+HOST-SUFFIX,hikiot.com,PROXY
+HOST-SUFFIX,hikmall.com,PROXY
+HOST-SUFFIX,hikvision.com,PROXY
+HOST-SUFFIX,ys7.com,PROXY

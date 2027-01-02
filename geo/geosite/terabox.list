@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/terabox.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,1024terabox.com,PROXY
+HOST-SUFFIX,bestclouddrive.com,PROXY
+HOST-SUFFIX,freeterabox.com,PROXY
+HOST-SUFFIX,nephobox.com,PROXY
+HOST-SUFFIX,terabox.com,PROXY
+HOST-SUFFIX,terabox1024.com,PROXY
+HOST-SUFFIX,teraboxcdn.com,PROXY

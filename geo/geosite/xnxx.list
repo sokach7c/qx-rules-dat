@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xnxx.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,xnxx-cdn.com,PROXY
+HOST-SUFFIX,xnxx.com,PROXY
+HOST-SUFFIX,xnxx.net,PROXY
+HOST-SUFFIX,xnxx.tv,PROXY
+HOST-SUFFIX,xnxx3.com,PROXY

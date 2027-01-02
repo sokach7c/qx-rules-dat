@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-blog-cn.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,114blog.com,PROXY
+HOST-SUFFIX,4thworkshop.cn,PROXY
+HOST-SUFFIX,4thworkshop.com,PROXY
+HOST-SUFFIX,aloys233.top,PROXY
+HOST-SUFFIX,fanmingming.com,PROXY
+HOST-SUFFIX,gmya.net,PROXY
+HOST-SUFFIX,huangyuhui.net,PROXY
+HOST-SUFFIX,lg3000.top,PROXY
+HOST-SUFFIX,lovestu.com,PROXY
+HOST-SUFFIX,misaka-net.top,PROXY
+HOST-SUFFIX,moliranran.com,PROXY
+HOST-SUFFIX,mryys.cn,PROXY
+HOST-SUFFIX,mryys.com,PROXY
+HOST-SUFFIX,mysqil.com,PROXY
+HOST-SUFFIX,mystery0.vip,PROXY
+HOST-SUFFIX,pljzy.top,PROXY
+HOST-SUFFIX,runningcheese.com,PROXY
+HOST-SUFFIX,skywt.cn,PROXY
+HOST-SUFFIX,soulteary.com,PROXY
+HOST-SUFFIX,tai3.cn,PROXY
+HOST-SUFFIX,tianhw.top,PROXY
+HOST-SUFFIX,topwd.top,PROXY
+HOST-SUFFIX,vtdd.vip,PROXY
+HOST-SUFFIX,xrbk.cn,PROXY
+HOST-SUFFIX,zway.top,PROXY

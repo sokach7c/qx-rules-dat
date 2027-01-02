@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wps.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,51dzt.com,PROXY
+HOST-SUFFIX,docer.com,PROXY
+HOST-SUFFIX,iciba.com,PROXY
+HOST-SUFFIX,kdocs.cn,PROXY
+HOST-SUFFIX,kimxz.com,PROXY
+HOST-SUFFIX,papocket.com,PROXY
+HOST-SUFFIX,qwps.cn,PROXY
+HOST-SUFFIX,wps.cn,PROXY
+HOST-SUFFIX,wps.com,PROXY
+HOST-SUFFIX,wpscdn.cn,PROXY
+HOST-SUFFIX,wpscdn.com,PROXY
+HOST-SUFFIX,wpsmail.net,PROXY
+HOST-SUFFIX,wpspdf.cn,PROXY

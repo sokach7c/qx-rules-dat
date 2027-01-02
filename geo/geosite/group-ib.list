@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/group-ib.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,antiphishing.nl,PROXY
+HOST-SUFFIX,antiphishing.ru,PROXY
+HOST-SUFFIX,cert-gib.com,PROXY
+HOST-SUFFIX,cert-gib.ru,PROXY
+HOST-SUFFIX,cybercrimecon.com,PROXY
+HOST-SUFFIX,f6.dev,PROXY
+HOST-SUFFIX,f6.ru,PROXY
+HOST-SUFFIX,f6.security,PROXY
+HOST-SUFFIX,facct.email,PROXY
+HOST-SUFFIX,facct.ru,PROXY
+HOST-SUFFIX,future-cs.ru,PROXY
+HOST-SUFFIX,g-ib.ae,PROXY
+HOST-SUFFIX,g-ib.ru,PROXY
+HOST-SUFFIX,g-ib.sg,PROXY
+HOST-SUFFIX,g-ib.us,PROXY
+HOST-SUFFIX,gib-global.com,PROXY
+HOST-SUFFIX,gib.sg,PROXY
+HOST-SUFFIX,gibdev.net,PROXY
+HOST-SUFFIX,gibtds.ru,PROXY
+HOST-SUFFIX,group-ib.ae,PROXY
+HOST-SUFFIX,group-ib.co.uk,PROXY
+HOST-SUFFIX,group-ib.com,PROXY
+HOST-SUFFIX,group-ib.de,PROXY
+HOST-SUFFIX,group-ib.eu,PROXY
+HOST-SUFFIX,group-ib.ru,PROXY
+HOST-SUFFIX,group-ib.sg,PROXY
+HOST-SUFFIX,group-ib.us,PROXY
+HOST-SUFFIX,groupib.ae,PROXY
+HOST-SUFFIX,groupib.sg,PROXY
+HOST-SUFFIX,groupib.us,PROXY

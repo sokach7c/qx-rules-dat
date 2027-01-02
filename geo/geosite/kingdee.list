@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kingdee.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,apusic.com,PROXY
+HOST-SUFFIX,bigdataxy.com,PROXY
+HOST-SUFFIX,cargeer.com,PROXY
+HOST-SUFFIX,guanyiyun.com,PROXY
+HOST-SUFFIX,jdy.com,PROXY
+HOST-SUFFIX,kdfpy.com,PROXY
+HOST-SUFFIX,kdzwy.com,PROXY
+HOST-SUFFIX,kingdee.com,PROXY
+HOST-SUFFIX,kingdeect.com,PROXY
+HOST-SUFFIX,kingdeepay.com,PROXY
+HOST-SUFFIX,wojiacloud.com,PROXY
+HOST-SUFFIX,yundeeiot.com,PROXY
+HOST-SUFFIX,yunzhijia.com,PROXY
+HOST-SUFFIX,zhihuiji.cn,PROXY

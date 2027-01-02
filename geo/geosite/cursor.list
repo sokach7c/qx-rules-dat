@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cursor.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cursor-cdn.com,PROXY
+HOST-SUFFIX,cursor.com,PROXY
+HOST-SUFFIX,cursor.sh,PROXY
+HOST-SUFFIX,cursorapi.com,PROXY
+HOST-SUFFIX,cursorvm.com,PROXY

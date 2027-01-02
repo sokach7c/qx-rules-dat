@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/redotpay.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,pod-15-sunco-ws.zendesk.com,PROXY
+HOST-SUFFIX,redotpay.com,PROXY
+HOST-SUFFIX,redotpay.zendesk.com,PROXY
+HOST-SUFFIX,rp-static-apne1.s3.ap-northeast-1.amazonaws.com,PROXY
+HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,PROXY

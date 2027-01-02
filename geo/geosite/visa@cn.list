@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/visa@cn.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,financialsoccer.com.cn,PROXY
+HOST-SUFFIX,practicalmoneyskills.cn,PROXY
+HOST-SUFFIX,practicalmoneyskills.com.cn,PROXY
+HOST-SUFFIX,visa.cn,PROXY
+HOST-SUFFIX,visa.com.cn,PROXY
+HOST-SUFFIX,visainfinite.cn,PROXY
+HOST-SUFFIX,visapay.cn,PROXY
+HOST-SUFFIX,visaplatinum.cn,PROXY
+HOST-SUFFIX,visaplatinum.com.cn,PROXY

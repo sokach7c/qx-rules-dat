@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oskelly.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,oskelly.co,PROXY
+HOST-SUFFIX,oskelly.ru,PROXY

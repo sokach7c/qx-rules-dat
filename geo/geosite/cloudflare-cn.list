@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cloudflare-cn.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,cf-china.info,PROXY
+HOST-SUFFIX,cf-ns.com,PROXY
+HOST-SUFFIX,cf-ns.net,PROXY
+HOST-SUFFIX,cf-ns.site,PROXY
+HOST-SUFFIX,cf-ns.tech,PROXY
+HOST-SUFFIX,cftest5.cn,PROXY
+HOST-SUFFIX,cftest6.cn,PROXY
+HOST-SUFFIX,cftest7.com,PROXY
+HOST-SUFFIX,cftest8.com,PROXY
+HOST-SUFFIX,cloudflare-cn.com,PROXY
+HOST-SUFFIX,cloudflareanycast.net,PROXY
+HOST-SUFFIX,cloudflarechina.cn,PROXY
+HOST-SUFFIX,cloudflarecn.net,PROXY
+HOST-SUFFIX,cloudflareglobal.net,PROXY
+HOST-SUFFIX,cloudflareinsights-cn.com,PROXY
+HOST-SUFFIX,cloudflareperf.com,PROXY
+HOST-SUFFIX,cloudflareprod.com,PROXY
+HOST-SUFFIX,cloudflarestaging.com,PROXY
+HOST-SUFFIX,cloudflarestoragegw.com,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sky.list
+# Rules: 12 (input=13, pruned=1)
+HOST-SUFFIX,sky,PROXY
+HOST-SUFFIX,sky.com,PROXY
+HOST-SUFFIX,skyassets.com,PROXY
+HOST-SUFFIX,skymansion.net,PROXY
+HOST-SUFFIX,skyoceanrescue.com,PROXY
+HOST-SUFFIX,skyoceanrescue.de,PROXY
+HOST-SUFFIX,skyoceanrescue.it,PROXY
+HOST-SUFFIX,skysports.com,PROXY
+HOST-SUFFIX,skysports.fr,PROXY
+HOST-SUFFIX,skysports.ie,PROXY
+HOST-SUFFIX,skysportsonline.com,PROXY
+HOST-SUFFIX,skysportsracing.com,PROXY

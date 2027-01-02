@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ads@!cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,ads-api.tiktok.com,PROXY
+HOST-SUFFIX,ads-sg.tiktok.com,PROXY
+HOST-SUFFIX,ads.tiktok.com,PROXY
+HOST-SUFFIX,dt.dbankcloud.ru,PROXY
+HOST-SUFFIX,htrace.wetvinfo.com,PROXY

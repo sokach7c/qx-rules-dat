@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lumion.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,lumion-la.com,PROXY
+HOST-SUFFIX,lumion.com,PROXY
+HOST-SUFFIX,lumion3d.com.my,PROXY
+HOST-SUFFIX,lumion3d.net,PROXY
+HOST-SUFFIX,lumiontech.net,PROXY
+HOST-SUFFIX,mylumion.com,PROXY

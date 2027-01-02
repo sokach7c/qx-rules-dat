@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/embark.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,arcraiders.com,PROXY
+HOST-SUFFIX,embark-studios.com,PROXY
+HOST-SUFFIX,embark.games,PROXY
+HOST-SUFFIX,reachthefinals.com,PROXY

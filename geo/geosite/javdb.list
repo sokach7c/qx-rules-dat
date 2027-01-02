@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/javdb.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,jav.app,PROXY
+HOST-SUFFIX,javdb.com,PROXY
+HOST-SUFFIX,jdbimgs.com,PROXY
+HOST-SUFFIX,jdbstatic.com,PROXY

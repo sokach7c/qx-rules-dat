@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yundaex.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,udalogistic.cn,PROXY
+HOST-SUFFIX,udalogistic.com,PROXY
+HOST-SUFFIX,ydsys.cn,PROXY
+HOST-SUFFIX,yunda56.com,PROXY
+HOST-SUFFIX,yundaex.cn,PROXY
+HOST-SUFFIX,yundaex.com,PROXY
+HOST-SUFFIX,yundalog.com,PROXY
+HOST-SUFFIX,yundaltl.com,PROXY
+HOST-SUFFIX,yundasys.com,PROXY

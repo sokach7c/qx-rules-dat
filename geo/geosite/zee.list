@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zee.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,bgr.in,PROXY
+HOST-SUFFIX,bollywoodlife.com,PROXY
+HOST-SUFFIX,careerfundas.com,PROXY
+HOST-SUFFIX,cricketcountry.com,PROXY
+HOST-SUFFIX,dnai.in,PROXY
+HOST-SUFFIX,dnaindia.com,PROXY
+HOST-SUFFIX,earngeek.com,PROXY
+HOST-SUFFIX,ekhindi.com,PROXY
+HOST-SUFFIX,ind.sh,PROXY
+HOST-SUFFIX,india.com,PROXY
+HOST-SUFFIX,indiancolleges.com,PROXY
+HOST-SUFFIX,itripto.com,PROXY
+HOST-SUFFIX,oncars.in,PROXY
+HOST-SUFFIX,prepsure.com,PROXY
+HOST-SUFFIX,thehealthsite.com,PROXY
+HOST-SUFFIX,wionews.com,PROXY
+HOST-SUFFIX,yo1health.com,PROXY
+HOST-SUFFIX,zee.com,PROXY
+HOST-SUFFIX,zeebiz.com,PROXY
+HOST-SUFFIX,zeeentertainment.com,PROXY
+HOST-SUFFIX,zeenews.com,PROXY
+HOST,zeenews-fonts.s3.amazonaws.com,PROXY

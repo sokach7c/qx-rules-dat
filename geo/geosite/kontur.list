@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kontur.list
+# Rules: 5 (input=7, pruned=2)
+HOST-SUFFIX,kontur-inc.com,PROXY
+HOST-SUFFIX,kontur.host,PROXY
+HOST-SUFFIX,kontur.ru,PROXY
+HOST-SUFFIX,ktalk.host,PROXY
+HOST-SUFFIX,ktalk.ru,PROXY

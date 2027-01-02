@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/haitang.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,haitangbook.com,PROXY
+HOST-SUFFIX,haitbook.com,PROXY
+HOST-SUFFIX,htlvbooks.com,PROXY
+HOST-SUFFIX,htnewbooks.com,PROXY
+HOST-SUFFIX,htwhbook.com,PROXY
+HOST-SUFFIX,lmbooks.com,PROXY
+HOST-SUFFIX,lmebooks.com,PROXY
+HOST-SUFFIX,longmabook.com,PROXY
+HOST-SUFFIX,longmabookcn.com,PROXY
+HOST-SUFFIX,lovehtbooks.com,PROXY
+HOST-SUFFIX,lvhtebook.com,PROXY
+HOST-SUFFIX,mybookinlm.com,PROXY
+HOST-SUFFIX,myhtebook.com,PROXY
+HOST-SUFFIX,myhtebooks.com,PROXY
+HOST-SUFFIX,myhtlmebook.com,PROXY
+HOST-SUFFIX,newhtbook.com,PROXY
+HOST-SUFFIX,urhtbooks.com,PROXY

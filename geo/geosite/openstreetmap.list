@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openstreetmap.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,openmaps.org,PROXY
+HOST-SUFFIX,openstreetmap.com,PROXY
+HOST-SUFFIX,openstreetmap.net,PROXY
+HOST-SUFFIX,openstreetmap.org,PROXY
+HOST-SUFFIX,openstreetmaps.org,PROXY
+HOST-SUFFIX,osm.org,PROXY
+HOST-SUFFIX,osmfoundation.org,PROXY
+HOST-SUFFIX,stateofthemap.com,PROXY
+HOST-SUFFIX,stateofthemap.org,PROXY

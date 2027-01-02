@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sonypictures.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,imageworks.com,PROXY
+HOST-SUFFIX,motionpictureser.com,PROXY
+HOST-SUFFIX,playshow.io,PROXY
+HOST-SUFFIX,playshowtv.com,PROXY
+HOST-SUFFIX,sonyclassics.com,PROXY
+HOST-SUFFIX,sonypictures.com,PROXY
+HOST-SUFFIX,sonypicturesanimation.com,PROXY
+HOST-SUFFIX,sonypicturesmuseum.com,PROXY
+HOST-SUFFIX,sonypicturesstudios.com,PROXY
+HOST-SUFFIX,sonypicturestelevision.com,PROXY
+HOST-SUFFIX,sonypicturestelevisiongames.com,PROXY
+HOST-SUFFIX,wheelpop.com,PROXY
+HOST-SUFFIX,wwtbam.com,PROXY
+HOST-SUFFIX,yourfantasybeginsnow.com,PROXY

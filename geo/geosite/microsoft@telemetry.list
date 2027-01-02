@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/microsoft@telemetry.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,applicationinsights.azure.com,PROXY
+HOST-SUFFIX,applicationinsights.io,PROXY
+HOST-SUFFIX,applicationinsights.net,PROXY
+HOST-SUFFIX,aria.ms,PROXY
+HOST-SUFFIX,browser.events.data.msn.cn,PROXY
+HOST-SUFFIX,browser.events.data.msn.com,PROXY
+HOST-SUFFIX,cafe.github.com,PROXY
+HOST-SUFFIX,collector.github.com,PROXY
+HOST-SUFFIX,data.microsoft.com,PROXY
+HOST-SUFFIX,nelreports.net,PROXY
+HOST-SUFFIX,telemetry.microsoft.com,PROXY
+HOST,copilot-telemetry-service.githubusercontent.com,PROXY
+HOST,copilot-telemetry.githubusercontent.com,PROXY
+HOST,dc.services.visualstudio.com,PROXY
+HOST,rt.services.visualstudio.com,PROXY

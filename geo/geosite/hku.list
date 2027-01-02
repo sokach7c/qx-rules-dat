@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hku.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,hku.edu.hk,PROXY
+HOST-SUFFIX,hku.hk,PROXY
+HOST-SUFFIX,xn--pssu7cv61af44b.hk,PROXY
+HOST-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g,PROXY

@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rossiyasegodnya.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,1prime.ru,PROXY
+HOST-SUFFIX,arctic.ru,PROXY
+HOST-SUFFIX,baltnews.com,PROXY
+HOST-SUFFIX,baltnews.lt,PROXY
+HOST-SUFFIX,inosmi.ru,PROXY
+HOST-SUFFIX,jinrieluosi.cn,PROXY
+HOST-SUFFIX,pressria.ru,PROXY
+HOST-SUFFIX,radiosputnik.ru,PROXY
+HOST-SUFFIX,ria.ru,PROXY
+HOST-SUFFIX,rossiyasegodnya.com,PROXY
+HOST-SUFFIX,sputnikglobe.com,PROXY
+HOST-SUFFIX,sputnikimages.com,PROXY
+HOST-SUFFIX,sputnikmediabank.com,PROXY
+HOST-SUFFIX,sputniknews.com,PROXY
+HOST-SUFFIX,tok.media,PROXY
+HOST-SUFFIX,ukraina.ru,PROXY
+HOST-SUFFIX,xn--c1acbl2abdlkab1og.xn--p1ai,PROXY

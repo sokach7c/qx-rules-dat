@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aparat.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,aparat.com,PROXY
+HOST-SUFFIX,aparatkids.com,PROXY
+HOST-SUFFIX,aparatsport.com,PROXY

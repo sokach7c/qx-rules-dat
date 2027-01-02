@@ -1,0 +1,36 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ecommerce-ru@ads.list
+# Rules: 34 (input=34, pruned=0)
+HOST,ad.ozone.ru,PROXY
+HOST,ads-gate.wildberries.ru,PROXY
+HOST,ads-media.wildberries.ru,PROXY
+HOST,ads.wildberries.ru,PROXY
+HOST,adv.ozon.ru,PROXY
+HOST,advert-api-sandbox.wb.ru,PROXY
+HOST,advert-api-sandbox.wildberries.ru,PROXY
+HOST,advert-api.wb.ru,PROXY
+HOST,advert-api.wildberries.ru,PROXY
+HOST,advert-media-api.wb.ru,PROXY
+HOST,advert-media-api.wildberries.ru,PROXY
+HOST,agency-adv.ozon.ru,PROXY
+HOST,analytics-adv.ozon.ru,PROXY
+HOST,analytics-stage.wildberries.ru,PROXY
+HOST,analytics.wildberries.ru,PROXY
+HOST,beginners-adv.ozon.ru,PROXY
+HOST,google-analytics-suite.ozon.ru,PROXY
+HOST,loyalnost-adv.ozon.ru,PROXY
+HOST,marketing-info.wildberries.ru,PROXY
+HOST,marketplace-sentry.wb.ru,PROXY
+HOST,new-adv.ozon.ru,PROXY
+HOST,prodvizhenie-adv.ozon.ru,PROXY
+HOST,questions-adv.ozon.ru,PROXY
+HOST,sentry.ozon.ru,PROXY
+HOST,sentry.wb.ru,PROXY
+HOST,stats.avito.ru,PROXY
+HOST,web-analytics.wildberries.ru,PROXY
+HOST,xapi.ozon.by,PROXY
+HOST,xapi.ozon.com,PROXY
+HOST,xapi.ozon.com.by,PROXY
+HOST,xapi.ozon.com.kz,PROXY
+HOST,xapi.ozon.kz,PROXY
+HOST,xapi.ozon.ru,PROXY
+HOST,xapi.ozonru.me,PROXY

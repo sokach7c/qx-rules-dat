@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/iqiyi.list
+# Rules: 10 (input=20, pruned=10)
+HOST-SUFFIX,71.am,PROXY
+HOST-SUFFIX,71edge.com,PROXY
+HOST-SUFFIX,iq.com,PROXY
+HOST-SUFFIX,iqiyi.com,PROXY
+HOST-SUFFIX,iqiyipic.com,PROXY
+HOST-SUFFIX,pps.tv,PROXY
+HOST-SUFFIX,ppsimg.com,PROXY
+HOST-SUFFIX,qiyi.com,PROXY
+HOST-SUFFIX,qiyipic.com,PROXY
+HOST-SUFFIX,qy.net,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vrcdn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,vrcdn.cloud,PROXY
+HOST-SUFFIX,vrcdn.live,PROXY
+HOST-SUFFIX,vrcdn.video,PROXY

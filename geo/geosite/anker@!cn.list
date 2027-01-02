@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anker@!cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,anker-in.com,PROXY
+HOST-SUFFIX,anker.com,PROXY
+HOST-SUFFIX,ankersolix.com,PROXY
+HOST-SUFFIX,eufy.com,PROXY
+HOST-SUFFIX,eufylife.com,PROXY
+HOST-SUFFIX,eufymake.com,PROXY
+HOST-SUFFIX,soundcore.com,PROXY

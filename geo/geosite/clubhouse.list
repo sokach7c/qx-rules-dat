@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/clubhouse.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,clubhouse.com,PROXY
+HOST-SUFFIX,clubhouseapi.com,PROXY
+HOST-SUFFIX,joinclubhouse.com,PROXY

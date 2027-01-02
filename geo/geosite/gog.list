@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gog.list
+# Rules: 7 (input=8, pruned=1)
+HOST-SUFFIX,gog-services.com,PROXY
+HOST-SUFFIX,gog-statics.com,PROXY
+HOST-SUFFIX,gog.com,PROXY
+HOST-SUFFIX,gogalaxy.com,PROXY
+HOST,gog-cdn-lumen.secure2.footprint.net,PROXY
+HOST,gog-cdn.akamaized.net,PROXY
+HOST,gog.qtlglb.com,PROXY

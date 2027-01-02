@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/winline.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,win-line.ru,PROXY
+HOST-SUFFIX,winline.ru,PROXY
+HOST-SUFFIX,winlinebet.ru,PROXY

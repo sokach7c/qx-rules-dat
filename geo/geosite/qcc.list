@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qcc.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,qcc.com,PROXY
+HOST-SUFFIX,qichacha.com,PROXY

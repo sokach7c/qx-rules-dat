@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hentaichen.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,h-chan.me,PROXY
+HOST-SUFFIX,hentai-chan.com,PROXY
+HOST-SUFFIX,hentai-chan.live,PROXY
+HOST-SUFFIX,hentaichan.live,PROXY
+HOST-SUFFIX,hentaichan.me,PROXY
+HOST-SUFFIX,imgschan.xyz,PROXY

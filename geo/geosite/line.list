@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/line.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,gcld-line.com,PROXY
+HOST-SUFFIX,lin.ee,PROXY
+HOST-SUFFIX,line-apps-beta.com,PROXY
+HOST-SUFFIX,line-apps-rc.com,PROXY
+HOST-SUFFIX,line-apps.com,PROXY
+HOST-SUFFIX,line-beta.me,PROXY
+HOST-SUFFIX,line-cdn.net,PROXY
+HOST-SUFFIX,line-scdn.net,PROXY
+HOST-SUFFIX,line.biz,PROXY
+HOST-SUFFIX,line.me,PROXY
+HOST-SUFFIX,line.naver.jp,PROXY
+HOST-SUFFIX,linecorp.com,PROXY
+HOST-SUFFIX,linefriends.com,PROXY
+HOST-SUFFIX,linefriends.com.tw,PROXY
+HOST-SUFFIX,linegame.jp,PROXY
+HOST-SUFFIX,linemobile.com,PROXY
+HOST-SUFFIX,linemyshop.com,PROXY
+HOST-SUFFIX,lineshoppingseller.com,PROXY
+HOST-SUFFIX,linetv.tw,PROXY
+HOST-SUFFIX,nhncorp.jp,PROXY

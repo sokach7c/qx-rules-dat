@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/shopify.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,myshopify.com,PROXY
+HOST-SUFFIX,shop.app,PROXY
+HOST-SUFFIX,shopify.com,PROXY
+HOST-SUFFIX,shopify.dev,PROXY
+HOST-SUFFIX,shopifycdn.com,PROXY
+HOST-SUFFIX,shopifycloud.com,PROXY
+HOST-SUFFIX,shopifystatus.com,PROXY
+HOST-SUFFIX,shopifysvc.com,PROXY

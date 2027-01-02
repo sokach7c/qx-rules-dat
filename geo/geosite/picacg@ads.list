@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/picacg@ads.list
+# Rules: 2 (input=2, pruned=0)
+HOST,ad-channel.diwodiwo.xyz,PROXY
+HOST,ad-display.diwodiwo.xyz,PROXY

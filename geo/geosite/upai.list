@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/upai.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,aicdn.com,PROXY
+HOST-SUFFIX,oncdp.com,PROXY
+HOST-SUFFIX,upai.com,PROXY
+HOST-SUFFIX,upaiyun.com,PROXY
+HOST-SUFFIX,upcdn.net,PROXY
+HOST-SUFFIX,upyun.com,PROXY

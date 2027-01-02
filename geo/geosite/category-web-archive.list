@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-web-archive.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,4pcdn.org,PROXY
+HOST-SUFFIX,4plebs.org,PROXY
+HOST-SUFFIX,archive-it.org,PROXY
+HOST-SUFFIX,archive.fo,PROXY
+HOST-SUFFIX,archive.is,PROXY
+HOST-SUFFIX,archive.li,PROXY
+HOST-SUFFIX,archive.md,PROXY
+HOST-SUFFIX,archive.org,PROXY
+HOST-SUFFIX,archive.ph,PROXY
+HOST-SUFFIX,archive.today,PROXY
+HOST-SUFFIX,archive.vn,PROXY
+HOST-SUFFIX,eotarchive.org,PROXY
+HOST-SUFFIX,ghostarchive.org,PROXY
+HOST-SUFFIX,megalodon.jp,PROXY
+HOST-SUFFIX,mementoweb.org,PROXY
+HOST-SUFFIX,openlibrary.org,PROXY
+HOST-SUFFIX,perma.cc,PROXY
+HOST-SUFFIX,webcitation.org,PROXY

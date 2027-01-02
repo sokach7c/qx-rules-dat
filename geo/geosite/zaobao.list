@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zaobao.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,zaobao.com,PROXY
+HOST-SUFFIX,zaobao.com.sg,PROXY
+HOST-SUFFIX,zaobao.sg,PROXY

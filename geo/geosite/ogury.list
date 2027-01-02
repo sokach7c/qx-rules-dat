@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ogury.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ogury.co,PROXY
+HOST-SUFFIX,ogury.com,PROXY
+HOST-SUFFIX,presage.io,PROXY

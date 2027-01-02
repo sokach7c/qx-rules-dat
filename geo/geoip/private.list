@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geoip/private.list
+# Rules: 28 (input=28, pruned=0)
+IP-CIDR,0.0.0.0/8,PROXY,no-resolve
+IP-CIDR,10.0.0.0/8,PROXY,no-resolve
+IP-CIDR,100.64.0.0/10,PROXY,no-resolve
+IP-CIDR,127.0.0.0/8,PROXY,no-resolve
+IP-CIDR,169.254.0.0/16,PROXY,no-resolve
+IP-CIDR,172.16.0.0/12,PROXY,no-resolve
+IP-CIDR,192.0.0.0/24,PROXY,no-resolve
+IP-CIDR,192.0.2.0/24,PROXY,no-resolve
+IP-CIDR,192.31.196.0/24,PROXY,no-resolve
+IP-CIDR,192.52.193.0/24,PROXY,no-resolve
+IP-CIDR,192.88.99.0/24,PROXY,no-resolve
+IP-CIDR,192.168.0.0/16,PROXY,no-resolve
+IP-CIDR,198.18.0.0/15,PROXY,no-resolve
+IP-CIDR,198.51.100.0/24,PROXY,no-resolve
+IP-CIDR,203.0.113.0/24,PROXY,no-resolve
+IP-CIDR,224.0.0.0/3,PROXY,no-resolve
+IP6-CIDR,::/127,PROXY,no-resolve
+IP6-CIDR,64:ff9b::/96,PROXY,no-resolve
+IP6-CIDR,64:ff9b:1::/48,PROXY,no-resolve
+IP6-CIDR,100::/64,PROXY,no-resolve
+IP6-CIDR,2001::/23,PROXY,no-resolve
+IP6-CIDR,2001:db8::/32,PROXY,no-resolve
+IP6-CIDR,2620:4f:8000::/48,PROXY,no-resolve
+IP6-CIDR,3fff::/20,PROXY,no-resolve
+IP6-CIDR,5f00::/16,PROXY,no-resolve
+IP6-CIDR,fc00::/7,PROXY,no-resolve
+IP6-CIDR,fe80::/10,PROXY,no-resolve
+IP6-CIDR,ff00::/8,PROXY,no-resolve

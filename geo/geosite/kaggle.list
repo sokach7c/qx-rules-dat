@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kaggle.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,kaggle.com,PROXY
+HOST-SUFFIX,kaggle.io,PROXY
+HOST-SUFFIX,kaggle.net,PROXY
+HOST-SUFFIX,kaggleusercontent.com,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/taikang.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,taikang.com,PROXY
+HOST-SUFFIX,taikanglife.com,PROXY
+HOST-SUFFIX,taikangzhijia.com,PROXY
+HOST-SUFFIX,tkhealthcare.com,PROXY

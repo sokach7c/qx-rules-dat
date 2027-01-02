@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hongkongpost.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,ecert.gov.hk,PROXY
+HOST-SUFFIX,hongkongpost.gov.hk,PROXY

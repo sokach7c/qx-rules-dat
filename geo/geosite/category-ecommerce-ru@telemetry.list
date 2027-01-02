@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-ecommerce-ru@telemetry.list
+# Rules: 7 (input=7, pruned=0)
+HOST,analytics-stage.wildberries.ru,PROXY
+HOST,analytics.wildberries.ru,PROXY
+HOST,marketplace-sentry.wb.ru,PROXY
+HOST,sentry.ozon.ru,PROXY
+HOST,sentry.wb.ru,PROXY
+HOST,stats.avito.ru,PROXY
+HOST,web-analytics.wildberries.ru,PROXY

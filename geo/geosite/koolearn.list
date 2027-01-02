@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/koolearn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,koocdn.com,PROXY
+HOST-SUFFIX,koolearn.com,PROXY
+HOST-SUFFIX,koopass.com,PROXY

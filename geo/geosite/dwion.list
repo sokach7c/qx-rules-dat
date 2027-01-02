@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dwion.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,acadn.cn,PROXY
+HOST-SUFFIX,acadn.com,PROXY
+HOST-SUFFIX,bbbcdns.com,PROXY
+HOST-SUFFIX,dlgslb.cn,PROXY
+HOST-SUFFIX,dlgslb.net,PROXY
+HOST-SUFFIX,dwion.com,PROXY
+HOST-SUFFIX,fastcdn.com,PROXY
+HOST-SUFFIX,fastcdn.com.cn,PROXY
+HOST-SUFFIX,flxdns.cn,PROXY
+HOST-SUFFIX,flxdns.com,PROXY
+HOST-SUFFIX,globalcdn.cn,PROXY
+HOST-SUFFIX,mcadn.cn,PROXY
+HOST-SUFFIX,tlgslb.cn,PROXY
+HOST-SUFFIX,tlgslb.com,PROXY

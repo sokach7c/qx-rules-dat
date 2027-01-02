@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/miniso@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,miniso.cn,PROXY
+HOST-SUFFIX,minisohome.cn,PROXY
+HOST-SUFFIX,minsio.cn,PROXY

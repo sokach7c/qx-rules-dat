@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/soundofhope.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,bayvoice.net,PROXY
+HOST-SUFFIX,ozvoice.org,PROXY
+HOST-SUFFIX,sohcradio.com,PROXY
+HOST-SUFFIX,sohfrance.org,PROXY
+HOST-SUFFIX,soundofhope.eu,PROXY
+HOST-SUFFIX,soundofhope.kr,PROXY
+HOST-SUFFIX,soundofhope.org,PROXY
+HOST-SUFFIX,wanokokorosoh.com,PROXY

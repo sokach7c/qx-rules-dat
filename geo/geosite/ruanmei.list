@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ruanmei.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,6655.com,PROXY
+HOST-SUFFIX,cooldock.com,PROXY
+HOST-SUFFIX,ithome.com,PROXY
+HOST-SUFFIX,lapin365.com,PROXY
+HOST-SUFFIX,ruanmei.com,PROXY
+HOST-SUFFIX,saayaa.com,PROXY
+HOST-SUFFIX,win7china.com,PROXY
+HOST-SUFFIX,win8china.com,PROXY
+HOST-SUFFIX,zuihuimai.com,PROXY

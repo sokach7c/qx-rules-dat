@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/abema.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,abema-tv.com,PROXY
+HOST-SUFFIX,abema.io,PROXY
+HOST-SUFFIX,abema.tv,PROXY
+HOST-SUFFIX,abematv.co.jp,PROXY
+HOST-SUFFIX,adx.promo,PROXY
+HOST-SUFFIX,ameba.jp,PROXY
+HOST-SUFFIX,amebame.com,PROXY
+HOST-SUFFIX,amebaownd.com,PROXY
+HOST-SUFFIX,amebaowndme.com,PROXY
+HOST-SUFFIX,ameblo.jp,PROXY
+HOST-SUFFIX,bucketeer.jp,PROXY
+HOST-SUFFIX,dokusho-ojikan.jp,PROXY
+HOST-SUFFIX,hayabusa.dev,PROXY
+HOST-SUFFIX,hayabusa.io,PROXY
+HOST-SUFFIX,hayabusa.media,PROXY
+HOST-SUFFIX,winticket.jp,PROXY
+HOST,abematv.akamaized.net,PROXY
+HOST,ds-linear-abematv.akamaized.net,PROXY
+HOST,ds-vod-abematv.akamaized.net,PROXY
+HOST,linear-abematv.akamaized.net,PROXY
+HOST,vod-abematv.akamaized.net,PROXY

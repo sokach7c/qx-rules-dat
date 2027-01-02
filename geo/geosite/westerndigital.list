@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/westerndigital.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,g-technology.com,PROXY
+HOST-SUFFIX,sandisk.ae,PROXY
+HOST-SUFFIX,sandisk.cn,PROXY
+HOST-SUFFIX,sandisk.co.jp,PROXY
+HOST-SUFFIX,sandisk.co.kr,PROXY
+HOST-SUFFIX,sandisk.co.uk,PROXY
+HOST-SUFFIX,sandisk.com,PROXY
+HOST-SUFFIX,sandisk.com.au,PROXY
+HOST-SUFFIX,sandisk.com.br,PROXY
+HOST-SUFFIX,sandisk.com.tr,PROXY
+HOST-SUFFIX,sandisk.com.tw,PROXY
+HOST-SUFFIX,sandisk.de,PROXY
+HOST-SUFFIX,sandisk.es,PROXY
+HOST-SUFFIX,sandisk.fr,PROXY
+HOST-SUFFIX,sandisk.hk,PROXY
+HOST-SUFFIX,sandisk.id,PROXY
+HOST-SUFFIX,sandisk.in,PROXY
+HOST-SUFFIX,sandisk.it,PROXY
+HOST-SUFFIX,sandisk.nl,PROXY
+HOST-SUFFIX,sandisk.sg,PROXY
+HOST-SUFFIX,wd.com,PROXY
+HOST-SUFFIX,wdc.com,PROXY
+HOST-SUFFIX,westerndigital.com,PROXY

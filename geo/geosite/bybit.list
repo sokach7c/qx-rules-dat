@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bybit.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,byabcde.com,PROXY
+HOST-SUFFIX,byapis.com,PROXY
+HOST-SUFFIX,byapps.net,PROXY
+HOST-SUFFIX,bybdc6.com,PROXY
+HOST-SUFFIX,bybit-global.com,PROXY
+HOST-SUFFIX,bybit.biz,PROXY
+HOST-SUFFIX,bybit.cloud,PROXY
+HOST-SUFFIX,bybit.com,PROXY
+HOST-SUFFIX,bybit.eu,PROXY
+HOST-SUFFIX,bybit.kz,PROXY
+HOST-SUFFIX,bybit.org,PROXY
+HOST-SUFFIX,bybitglobal.com,PROXY
+HOST-SUFFIX,bycbe.com,PROXY
+HOST-SUFFIX,bycsi.com,PROXY
+HOST-SUFFIX,byd3c3.com,PROXY
+HOST-SUFFIX,bymj.io,PROXY
+HOST-SUFFIX,bytick.com,PROXY
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY
+HOST-SUFFIX,wsot2022.com,PROXY
+HOST,bybit-exchange.github.io,PROXY
+HOST,bybit.ada.support,PROXY

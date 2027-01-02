@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wangsu.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,51cdn.com,PROXY
+HOST-SUFFIX,8686c.com,PROXY
+HOST-SUFFIX,cdn20.com,PROXY
+HOST-SUFFIX,cdn30.org,PROXY
+HOST-SUFFIX,cdnmg.com,PROXY
+HOST-SUFFIX,chinanetcenter.com,PROXY
+HOST-SUFFIX,lxdns.cn,PROXY
+HOST-SUFFIX,lxdns.com,PROXY
+HOST-SUFFIX,lxdns.info,PROXY
+HOST-SUFFIX,lxdns.net,PROXY
+HOST-SUFFIX,lxdns.org,PROXY
+HOST-SUFFIX,mwcdns.com,PROXY
+HOST-SUFFIX,mwcloudcdn.com,PROXY
+HOST-SUFFIX,npsv6.com,PROXY
+HOST-SUFFIX,ourdvsss.com,PROXY
+HOST-SUFFIX,qtlcdn.cn,PROXY
+HOST-SUFFIX,qtlcdn.com,PROXY
+HOST-SUFFIX,qtlcdn.net,PROXY
+HOST-SUFFIX,speedws.info,PROXY
+HOST-SUFFIX,speedws.org,PROXY
+HOST-SUFFIX,wangsu.com,PROXY
+HOST-SUFFIX,wscdns.com,PROXY
+HOST-SUFFIX,wscdns.info,PROXY
+HOST-SUFFIX,wscdns.org,PROXY
+HOST-SUFFIX,wsdvs.com,PROXY
+HOST-SUFFIX,wsglb.com,PROXY
+HOST-SUFFIX,wsglb.net,PROXY
+HOST-SUFFIX,wswebcdn.com,PROXY
+HOST-SUFFIX,wswebpic.com,PROXY

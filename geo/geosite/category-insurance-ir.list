@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-insurance-ir.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,alborzinsurance.ir,PROXY
+HOST-SUFFIX,bimeh.com,PROXY
+HOST-SUFFIX,bimehasia.com,PROXY
+HOST-SUFFIX,bimeonline.com,PROXY
+HOST-SUFFIX,dana-insurance.com,PROXY
+HOST-SUFFIX,dayins.com,PROXY
+HOST-SUFFIX,hafezinsurance.ir,PROXY
+HOST-SUFFIX,ihio.gov.ir,PROXY
+HOST-SUFFIX,iraninsurance.ir,PROXY
+HOST-SUFFIX,karafarin-insurance.ir,PROXY
+HOST-SUFFIX,mellatinsurance.com,PROXY
+HOST-SUFFIX,novininsurance.com,PROXY
+HOST-SUFFIX,omid-insurance.ir,PROXY
+HOST-SUFFIX,parsianinsurance.ir,PROXY
+HOST-SUFFIX,razi-insurance.ir,PROXY
+HOST-SUFFIX,risc.ir,PROXY
+HOST-SUFFIX,sinainsurance.com,PROXY
+HOST-SUFFIX,tamin.ir,PROXY
+HOST-SUFFIX,tins.ir,PROXY

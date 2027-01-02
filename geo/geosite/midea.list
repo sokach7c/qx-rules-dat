@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/midea.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,hualingdq.com.cn,PROXY
+HOST-SUFFIX,irsnp.com,PROXY
+HOST-SUFFIX,littleswan.com,PROXY
+HOST-SUFFIX,mdcdn.cn,PROXY
+HOST-SUFFIX,meizgd.com,PROXY
+HOST-SUFFIX,midea.cn,PROXY
+HOST-SUFFIX,midea.com,PROXY
+HOST-SUFFIX,midea.com.cn,PROXY
+HOST-SUFFIX,mideaepayuat.com,PROXY
+HOST-SUFFIX,msmartlife.cn,PROXY
+HOST-SUFFIX,msmartlife.com,PROXY
+HOST-SUFFIX,smartmidea.net,PROXY
+HOST-SUFFIX,xiaomaigui.com,PROXY

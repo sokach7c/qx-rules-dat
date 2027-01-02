@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/akamai@cn.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,accdn.com.cn,PROXY
+HOST-SUFFIX,akadns88.net,PROXY
+HOST-SUFFIX,akadns99.net,PROXY
+HOST-SUFFIX,akamai.com,PROXY
+HOST-SUFFIX,akcdn.com.cn,PROXY
+HOST-SUFFIX,aptdn.net,PROXY
+HOST-SUFFIX,edgekey88.net,PROXY
+HOST-SUFFIX,janrain.biz,PROXY
+HOST-SUFFIX,janrainservices.com,PROXY
+HOST-SUFFIX,skycdn.com.cn,PROXY
+HOST-SUFFIX,tl88.net,PROXY

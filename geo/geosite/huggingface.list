@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/huggingface.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,hf.co,PROXY
+HOST-SUFFIX,hf.space,PROXY
+HOST-SUFFIX,huggingface.co,PROXY

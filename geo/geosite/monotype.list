@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/monotype.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,bitstream.com,PROXY
+HOST-SUFFIX,fontbook.com,PROXY
+HOST-SUFFIX,fontexplorerx.com,PROXY
+HOST-SUFFIX,fonts.com,PROXY
+HOST-SUFFIX,fonts.net,PROXY
+HOST-SUFFIX,fontshop.com,PROXY
+HOST-SUFFIX,fstopimages.com,PROXY
+HOST-SUFFIX,itcfonts.com,PROXY
+HOST-SUFFIX,linotype.com,PROXY
+HOST-SUFFIX,monotype.com,PROXY
+HOST-SUFFIX,monotypeimaging.com,PROXY
+HOST-SUFFIX,myfonts.com,PROXY
+HOST-SUFFIX,myfonts.net,PROXY
+HOST,fontshop-prod-responsive-images.s3.amazonaws.com,PROXY

@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nixos.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,builtwithnix.org,PROXY
+HOST-SUFFIX,cachix.org,PROXY
+HOST-SUFFIX,mynixos.com,PROXY
+HOST-SUFFIX,nix-community.org,PROXY
+HOST-SUFFIX,nix.dev,PROXY
+HOST-SUFFIX,nix.store,PROXY
+HOST-SUFFIX,nixcon.org,PROXY
+HOST-SUFFIX,nixcon2017.org,PROXY
+HOST-SUFFIX,nixlang.com,PROXY
+HOST-SUFFIX,nixos.org,PROXY
+HOST-SUFFIX,nixos.wiki,PROXY
+HOST-SUFFIX,nixpkgs.org,PROXY
+HOST,nix-community.github.io,PROXY

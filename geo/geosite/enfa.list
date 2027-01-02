@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/enfa.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,bebepremium3.com.bo,PROXY
+HOST-SUFFIX,enfa.co.id,PROXY
+HOST-SUFFIX,enfa.com.vn,PROXY
+HOST-SUFFIX,enfaaplus.com,PROXY
+HOST-SUFFIX,enfababy.com,PROXY
+HOST-SUFFIX,enfabebe.com,PROXY
+HOST-SUFFIX,enfabebe.com.br,PROXY
+HOST-SUFFIX,enfabebe.com.co,PROXY
+HOST-SUFFIX,enfabebe.com.do,PROXY
+HOST-SUFFIX,enfabebe.com.ec,PROXY
+HOST-SUFFIX,enfabebe.com.mx,PROXY
+HOST-SUFFIX,enfabebe.com.pe,PROXY
+HOST-SUFFIX,enfabebe.com.ve,PROXY
+HOST-SUFFIX,enfabebe3.com.ar,PROXY
+HOST-SUFFIX,enfagrow.co.in,PROXY
+HOST-SUFFIX,enfagrow.com.bn,PROXY
+HOST-SUFFIX,enfagrow.com.my,PROXY
+HOST-SUFFIX,enfagrow.com.ph,PROXY
+HOST-SUFFIX,enfagrow.com.sg,PROXY
+HOST-SUFFIX,enfagrow4.com,PROXY
+HOST-SUFFIX,enfamama.com.ar,PROXY
+HOST-SUFFIX,enfamama.com.ph,PROXY
+HOST-SUFFIX,enfamil.ca,PROXY
+HOST-SUFFIX,enfamil.com,PROXY
+HOST-SUFFIX,enfamil.es,PROXY
+HOST-SUFFIX,enfamil.pl,PROXY
+HOST-SUFFIX,enfamil.pt,PROXY
+HOST-SUFFIX,enfasmart.com,PROXY
+HOST-SUFFIX,enspireformula.com,PROXY
+HOST-SUFFIX,nutramigen.net,PROXY
+HOST-SUFFIX,nutramigen.pl,PROXY

@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/osu.list
+# Rules: 9 (input=9, pruned=0)
+HOST,a.ppy.sh,PROXY
+HOST,assets.ppy.sh,PROXY
+HOST,c.ppy.sh,PROXY
+HOST,lazer.ppy.sh,PROXY
+HOST,m1.ppy.sh,PROXY
+HOST,notify.ppy.sh,PROXY
+HOST,osu.ppy.sh,PROXY
+HOST,sentry.ppy.sh,PROXY
+HOST,spectator.ppy.sh,PROXY

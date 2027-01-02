@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/lanzou.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,baidupan.com,PROXY
+HOST-SUFFIX,ilanzou.com,PROXY
+HOST-SUFFIX,lanosso.com,PROXY
+HOST-SUFFIX,lanrar.com,PROXY
+HOST-SUFFIX,lanzou.com,PROXY
+HOST-SUFFIX,lanzoub.com,PROXY
+HOST-SUFFIX,lanzouc.com,PROXY
+HOST-SUFFIX,lanzoue.com,PROXY
+HOST-SUFFIX,lanzouf.com,PROXY
+HOST-SUFFIX,lanzoug.com,PROXY
+HOST-SUFFIX,lanzouh.com,PROXY
+HOST-SUFFIX,lanzoui.com,PROXY
+HOST-SUFFIX,lanzouj.com,PROXY
+HOST-SUFFIX,lanzouk.com,PROXY
+HOST-SUFFIX,lanzoul.com,PROXY
+HOST-SUFFIX,lanzoum.com,PROXY
+HOST-SUFFIX,lanzouo.com,PROXY
+HOST-SUFFIX,lanzoup.com,PROXY
+HOST-SUFFIX,lanzouq.com,PROXY
+HOST-SUFFIX,lanzous.com,PROXY
+HOST-SUFFIX,lanzout.com,PROXY
+HOST-SUFFIX,lanzouu.com,PROXY
+HOST-SUFFIX,lanzouv.com,PROXY
+HOST-SUFFIX,lanzouw.com,PROXY
+HOST-SUFFIX,lanzoux.com,PROXY
+HOST-SUFFIX,lanzouy.com,PROXY
+HOST-SUFFIX,lanzov.com,PROXY
+HOST-SUFFIX,woozooo.com,PROXY

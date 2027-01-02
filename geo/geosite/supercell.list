@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/supercell.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,boombeach.com,PROXY
+HOST-SUFFIX,brawlstars.com,PROXY
+HOST-SUFFIX,brawlstarsgame.com,PROXY
+HOST-SUFFIX,clash.com,PROXY
+HOST-SUFFIX,clashmini.com,PROXY
+HOST-SUFFIX,clashofclans.com,PROXY
+HOST-SUFFIX,clashroyale.com,PROXY
+HOST-SUFFIX,clashroyaleapp.com,PROXY
+HOST-SUFFIX,gamesfirsthelsinki.com,PROXY
+HOST-SUFFIX,hayday.com,PROXY
+HOST-SUFFIX,haydaygame.com,PROXY
+HOST-SUFFIX,mo.co,PROXY
+HOST-SUFFIX,seeurlpcl.com,PROXY
+HOST-SUFFIX,squadbusters.com,PROXY
+HOST-SUFFIX,supercell.com,PROXY
+HOST-SUFFIX,supercell.net,PROXY
+HOST-SUFFIX,supercellcreators.com,PROXY
+HOST-SUFFIX,supercellgames.com,PROXY
+HOST-SUFFIX,supercellid.com,PROXY
+HOST-SUFFIX,supercellstore.com,PROXY
+HOST-SUFFIX,supr.cl,PROXY
+HOST,supercell.helpshift.com,PROXY
+HOST,supercell.zendesk.com,PROXY

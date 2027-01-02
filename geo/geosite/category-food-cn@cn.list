@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-food-cn@cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,4008-517-517.cn,PROXY
+HOST-SUFFIX,mcd.cn,PROXY
+HOST-SUFFIX,mcdchina.net,PROXY
+HOST-SUFFIX,mcdonalds.com.cn,PROXY
+HOST-SUFFIX,starbucks.com.cn,PROXY

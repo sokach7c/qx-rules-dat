@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/landian.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,lancdn.com,PROXY
+HOST-SUFFIX,landian.news,PROXY
+HOST-SUFFIX,landian.vip,PROXY
+HOST-SUFFIX,landian.xyz,PROXY
+HOST-SUFFIX,landiannews.com,PROXY
+HOST-SUFFIX,ourl.co,PROXY
+HOST-SUFFIX,wsoso.com,PROXY

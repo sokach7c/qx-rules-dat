@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mediascope-ru.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,mediascope.net,PROXY
+HOST-SUFFIX,tns-counter.ru,PROXY

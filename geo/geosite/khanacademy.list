@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/khanacademy.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,kastatic.org,PROXY
+HOST-SUFFIX,khanacademy.org,PROXY

@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/iflytek.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,aidaxue.com,PROXY
+HOST-SUFFIX,aifuwus.com,PROXY
+HOST-SUFFIX,changyan.com,PROXY
+HOST-SUFFIX,ets100.com,PROXY
+HOST-SUFFIX,iflydocs.com,PROXY
+HOST-SUFFIX,iflyhealth.com,PROXY
+HOST-SUFFIX,iflyink.com,PROXY
+HOST-SUFFIX,iflynote.com,PROXY
+HOST-SUFFIX,iflypix.com,PROXY
+HOST-SUFFIX,iflyrec.com,PROXY
+HOST-SUFFIX,iflyresearch.com,PROXY
+HOST-SUFFIX,iflysec.com,PROXY
+HOST-SUFFIX,iflytek.com,PROXY
+HOST-SUFFIX,openstorage.cn,PROXY
+HOST-SUFFIX,voicecloud.cn,PROXY
+HOST-SUFFIX,xf-yun.com,PROXY
+HOST-SUFFIX,xfinfr.com,PROXY
+HOST-SUFFIX,xfyousheng.com,PROXY
+HOST-SUFFIX,xfyun.cn,PROXY
+HOST-SUFFIX,xunfei.cn,PROXY
+HOST-SUFFIX,xunfeihealthcare.com,PROXY
+HOST-SUFFIX,xunfeixxj.com,PROXY
+HOST-SUFFIX,zhixue.com,PROXY

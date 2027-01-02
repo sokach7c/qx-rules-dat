@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/elevenlabs.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,elevenlabs.com,PROXY
+HOST-SUFFIX,elevenlabs.io,PROXY
+HOST-SUFFIX,elevenlabsusercontent.com,PROXY

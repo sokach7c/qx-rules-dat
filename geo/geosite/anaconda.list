@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anaconda.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,anaconda.cloud,PROXY
+HOST-SUFFIX,anaconda.com,PROXY
+HOST-SUFFIX,anaconda.org,PROXY
+HOST-SUFFIX,conda.io,PROXY

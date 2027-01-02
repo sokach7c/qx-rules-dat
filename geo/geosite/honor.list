@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/honor.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,hihonor.cn,PROXY
+HOST-SUFFIX,hihonor.com,PROXY
+HOST-SUFFIX,hihonorcdn.com,PROXY
+HOST-SUFFIX,hihonorcloud.com,PROXY
+HOST-SUFFIX,honor.cn,PROXY
+HOST-SUFFIX,honor.com,PROXY
+HOST-SUFFIX,honor.com.cn,PROXY
+HOST-SUFFIX,honorfile.com,PROXY

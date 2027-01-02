@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/firefox.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,extendfirefox.com,PROXY
+HOST-SUFFIX,firefox-portal-detection.com,PROXY
+HOST-SUFFIX,firefox.com,PROXY
+HOST-SUFFIX,firefox.hu,PROXY
+HOST-SUFFIX,firefoxtweetmachine.com,PROXY
+HOST-SUFFIX,firefoxusercontent.com,PROXY
+HOST,mozilla-ohttp.fastly-edge.com,PROXY
+HOST,mozilla.map.fastly.net,PROXY

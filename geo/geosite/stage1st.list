@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/stage1st.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,saraba1st.com,PROXY
+HOST-SUFFIX,stage1st.com,PROXY

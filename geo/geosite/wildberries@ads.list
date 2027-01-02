@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wildberries@ads.list
+# Rules: 15 (input=15, pruned=0)
+HOST,ads-gate.wildberries.ru,PROXY
+HOST,ads-media.wildberries.ru,PROXY
+HOST,ads.wildberries.ru,PROXY
+HOST,advert-api-sandbox.wb.ru,PROXY
+HOST,advert-api-sandbox.wildberries.ru,PROXY
+HOST,advert-api.wb.ru,PROXY
+HOST,advert-api.wildberries.ru,PROXY
+HOST,advert-media-api.wb.ru,PROXY
+HOST,advert-media-api.wildberries.ru,PROXY
+HOST,analytics-stage.wildberries.ru,PROXY
+HOST,analytics.wildberries.ru,PROXY
+HOST,marketing-info.wildberries.ru,PROXY
+HOST,marketplace-sentry.wb.ru,PROXY
+HOST,sentry.wb.ru,PROXY
+HOST,web-analytics.wildberries.ru,PROXY

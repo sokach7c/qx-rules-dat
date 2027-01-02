@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xd.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,ro.com,PROXY
+HOST-SUFFIX,tapapks.com,PROXY
+HOST-SUFFIX,tapimg.com,PROXY
+HOST-SUFFIX,tapimg.net,PROXY
+HOST-SUFFIX,taptap.cn,PROXY
+HOST-SUFFIX,taptap.com,PROXY
+HOST-SUFFIX,taptap.io,PROXY
+HOST-SUFFIX,taptapdada.com,PROXY
+HOST-SUFFIX,xd.cn,PROXY
+HOST-SUFFIX,xd.com,PROXY
+HOST-SUFFIX,xdcdn.net,PROXY
+HOST-SUFFIX,xindong.com,PROXY

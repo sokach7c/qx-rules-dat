@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yadro.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,yadro.com,PROXY
+HOST-SUFFIX,yadrocom.ru,PROXY

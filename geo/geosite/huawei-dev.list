@@ -1,0 +1,25 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/huawei-dev.list
+# Rules: 23 (input=23, pruned=0)
+HOST-SUFFIX,bisheng.cn,PROXY
+HOST-SUFFIX,bishengcompiler.cn,PROXY
+HOST-SUFFIX,devui.design,PROXY
+HOST-SUFFIX,gneec.com,PROXY
+HOST-SUFFIX,gneec.com.cn,PROXY
+HOST-SUFFIX,gneec3.com,PROXY
+HOST-SUFFIX,gneec4.com,PROXY
+HOST-SUFFIX,gneec7.com,PROXY
+HOST-SUFFIX,harmonyos.com,PROXY
+HOST-SUFFIX,hiascend.cn,PROXY
+HOST-SUFFIX,hiascend.com,PROXY
+HOST-SUFFIX,hiclc.com,PROXY
+HOST-SUFFIX,hikunpeng.cn,PROXY
+HOST-SUFFIX,hikunpeng.com,PROXY
+HOST-SUFFIX,hikunpeng.com.cn,PROXY
+HOST-SUFFIX,hikunpeng.net,PROXY
+HOST-SUFFIX,hisilicon.com,PROXY
+HOST-SUFFIX,hisilicon.com.cn,PROXY
+HOST-SUFFIX,huaweiapaas.com,PROXY
+HOST-SUFFIX,mindspore.cn,PROXY
+HOST-SUFFIX,owsgo.com,PROXY
+HOST-SUFFIX,saasops.tech,PROXY
+HOST-SUFFIX,teleows.com,PROXY

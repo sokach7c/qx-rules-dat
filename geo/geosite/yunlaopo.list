@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yunlaopo.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,doure.net,PROXY
+HOST-SUFFIX,kuaipa.net,PROXY
+HOST-SUFFIX,miaopa.net,PROXY
+HOST-SUFFIX,yunlaopo.cc,PROXY
+HOST-SUFFIX,yunlaopo.com,PROXY
+HOST-SUFFIX,yunlaopo.net,PROXY

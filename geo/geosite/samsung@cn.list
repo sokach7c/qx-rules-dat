@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/samsung@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,samsung.com.cn,PROXY
+HOST-SUFFIX,samsungcloudcn.com,PROXY
+HOST-SUFFIX,samsungeshop.com.cn,PROXY
+HOST-SUFFIX,samsunghealthcn.com,PROXY

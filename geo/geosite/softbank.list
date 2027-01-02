@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/softbank.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,sb-mobile.jp,PROXY
+HOST-SUFFIX,sb-telecom.net,PROXY
+HOST-SUFFIX,softbank,PROXY
+HOST-SUFFIX,softbank-ipo.com,PROXY
+HOST-SUFFIX,softbank-jp.com,PROXY
+HOST-SUFFIX,softbank-robotics.com,PROXY
+HOST-SUFFIX,softbank-telecom.com,PROXY
+HOST-SUFFIX,softbank-telecom.net,PROXY
+HOST-SUFFIX,softbank.jp,PROXY
+HOST-SUFFIX,softbank.tv,PROXY
+HOST-SUFFIX,softbankbb.com,PROXY
+HOST-SUFFIX,softbankbb.net,PROXY
+HOST-SUFFIX,softbankci.com,PROXY
+HOST-SUFFIX,softbankhawksstore.jp,PROXY
+HOST-SUFFIX,softbankmobile.net,PROXY
+HOST-SUFFIX,softbankrobotics.com,PROXY
+HOST-SUFFIX,softbanktelecom.com,PROXY
+HOST-SUFFIX,softbankusa.net,PROXY
+HOST-SUFFIX,softbankventuresasia.com,PROXY
+HOST-SUFFIX,softbankworld.com,PROXY

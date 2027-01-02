@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zhubajie.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,tianpeng.com,PROXY
+HOST-SUFFIX,zbj.com,PROXY
+HOST-SUFFIX,zbjdev.com,PROXY
+HOST-SUFFIX,zbjimg.com,PROXY
+HOST-SUFFIX,zhubajie.com,PROXY

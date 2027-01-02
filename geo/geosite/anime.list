@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anime.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,9anime.cz,PROXY
+HOST-SUFFIX,9anime.id,PROXY
+HOST-SUFFIX,9anime.to,PROXY
+HOST-SUFFIX,9anime.ws,PROXY
+HOST-SUFFIX,age.tv,PROXY
+HOST-SUFFIX,agedm.app,PROXY
+HOST-SUFFIX,agedm.org,PROXY
+HOST-SUFFIX,agedm.tv,PROXY
+HOST-SUFFIX,agefans.com,PROXY
+HOST-SUFFIX,agemys.org,PROXY
+HOST-SUFFIX,animedao-tv.com,PROXY
+HOST-SUFFIX,crunchyroll.com,PROXY
+HOST-SUFFIX,funimation.com,PROXY
+HOST-SUFFIX,gogo-load.com,PROXY
+HOST-SUFFIX,gogoanime.vc,PROXY
+HOST-SUFFIX,gogoanime.wiki,PROXY
+HOST-SUFFIX,gogoanime3.co,PROXY
+HOST-SUFFIX,gogocdn.net,PROXY
+HOST-SUFFIX,gogotaku.info,PROXY
+HOST-SUFFIX,hidive.com,PROXY
+HOST-SUFFIX,vrv.co,PROXY

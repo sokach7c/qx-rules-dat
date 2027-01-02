@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xinhua.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,cnfin.com,PROXY
+HOST-SUFFIX,mcndata.cn,PROXY
+HOST-SUFFIX,news.cn,PROXY
+HOST-SUFFIX,newscdn.cn,PROXY
+HOST-SUFFIX,newsimg.cn,PROXY
+HOST-SUFFIX,shuwen.com,PROXY
+HOST-SUFFIX,xinhuanet.com,PROXY
+HOST-SUFFIX,xinhuaxmt.com,PROXY
+HOST-SUFFIX,xinhuazhiyun.com,PROXY

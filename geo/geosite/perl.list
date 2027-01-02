@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/perl.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cpan.org,PROXY
+HOST-SUFFIX,metacpan.org,PROXY
+HOST-SUFFIX,modperl.pl,PROXY
+HOST-SUFFIX,perl.apache.org,PROXY
+HOST-SUFFIX,perl.org,PROXY

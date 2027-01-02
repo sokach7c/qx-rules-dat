@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hkbu.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,hkbu.edu.hk,PROXY
+HOST-SUFFIX,hkbu.hk,PROXY
+HOST-SUFFIX,xn--pssu7ci3q5oge0ai91q.xn--j6w193g,PROXY

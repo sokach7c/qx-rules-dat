@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cygames.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,cygames.co.jp,PROXY
+HOST-SUFFIX,cygames.com,PROXY
+HOST-SUFFIX,cygames.jp,PROXY
+HOST-SUFFIX,umamusume.akamaized.net,PROXY
+HOST-SUFFIX,worldflipper.akamaized.net,PROXY
+HOST-SUFFIX,worldflipper.jp,PROXY

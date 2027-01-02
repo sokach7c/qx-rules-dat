@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/golang.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,go-lang.com,PROXY
+HOST-SUFFIX,go-lang.net,PROXY
+HOST-SUFFIX,go-lang.org,PROXY
+HOST-SUFFIX,go.dev,PROXY
+HOST-SUFFIX,godoc.org,PROXY
+HOST-SUFFIX,golang.com,PROXY
+HOST-SUFFIX,golang.net,PROXY
+HOST-SUFFIX,golang.org,PROXY

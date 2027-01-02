@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tmdb.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,themoviedb.org,PROXY
+HOST-SUFFIX,tmdb.org,PROXY
+HOST,tmdb-image-prod.b-cdn.net,PROXY
+HOST,tmdb-web-image-prod.b-cdn.net,PROXY

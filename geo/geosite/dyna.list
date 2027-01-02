@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dyna.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,dynacw.co.jp,PROXY
+HOST-SUFFIX,dynacw.com,PROXY
+HOST-SUFFIX,dynacw.com.cn,PROXY
+HOST-SUFFIX,dynacw.com.hk,PROXY
+HOST-SUFFIX,dynacw.com.tw,PROXY

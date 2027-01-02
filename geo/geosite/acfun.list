@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/acfun.list
+# Rules: 7 (input=8, pruned=1)
+HOST-SUFFIX,ac.fun,PROXY
+HOST-SUFFIX,acfun.cn,PROXY
+HOST-SUFFIX,acfun.net,PROXY
+HOST-SUFFIX,acfunchina.cn,PROXY
+HOST-SUFFIX,acfunchina.com,PROXY
+HOST-SUFFIX,acfunchina.net,PROXY
+HOST-SUFFIX,aixifan.com,PROXY

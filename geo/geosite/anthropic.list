@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anthropic.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,ant.dev,PROXY
+HOST-SUFFIX,anthropic.com,PROXY
+HOST-SUFFIX,anthropic.team,PROXY
+HOST-SUFFIX,antspace.dev,PROXY
+HOST-SUFFIX,chatbotclaude.com,PROXY
+HOST-SUFFIX,clau.de,PROXY
+HOST-SUFFIX,claude.ai,PROXY
+HOST-SUFFIX,claude.app,PROXY
+HOST-SUFFIX,claude.com,PROXY
+HOST-SUFFIX,claude.dev,PROXY
+HOST-SUFFIX,claude.new,PROXY
+HOST-SUFFIX,claude.site,PROXY
+HOST-SUFFIX,claudeacademy.com,PROXY
+HOST-SUFFIX,claudemcpclient.com,PROXY
+HOST-SUFFIX,claudemcpcontent.com,PROXY
+HOST-SUFFIX,claudepages.dev,PROXY
+HOST-SUFFIX,claudestudio.com,PROXY
+HOST-SUFFIX,claudeusercontent.com,PROXY
+HOST,http-intake.logs.us5.datadoghq.com,PROXY
+HOST,o1158394.ingest.us.sentry.io,PROXY
+HOST,servd-anthropic-website.b-cdn.net,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/deribit.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,deribit.com,PROXY
+HOST,deribit.cdn.prismic.io,PROXY

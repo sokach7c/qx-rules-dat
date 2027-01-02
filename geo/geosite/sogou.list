@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sogou.list
+# Rules: 32 (input=40, pruned=8)
+HOST-SUFFIX,binglianhuajianzhan.com,PROXY
+HOST-SUFFIX,ggoplay.com,PROXY
+HOST-SUFFIX,ggowan.com,PROXY
+HOST-SUFFIX,go2map.com,PROXY
+HOST-SUFFIX,pinyin.cn,PROXY
+HOST-SUFFIX,qd.ink,PROXY
+HOST-SUFFIX,sg.cn,PROXY
+HOST-SUFFIX,sgtmos.com,PROXY
+HOST-SUFFIX,sgyeyou.com,PROXY
+HOST-SUFFIX,sgyouxi.com,PROXY
+HOST-SUFFIX,sogo.com,PROXY
+HOST-SUFFIX,sogou-inc.com,PROXY
+HOST-SUFFIX,sogou-op.org,PROXY
+HOST-SUFFIX,sogou.cn,PROXY
+HOST-SUFFIX,sogou.com,PROXY
+HOST-SUFFIX,sogou.com.cn,PROXY
+HOST-SUFFIX,sogou.net,PROXY
+HOST-SUFFIX,sogoucdn.com,PROXY
+HOST-SUFFIX,sogoucdndl.com,PROXY
+HOST-SUFFIX,sogouimecdn.com,PROXY
+HOST-SUFFIX,soso.com,PROXY
+HOST-SUFFIX,soso.com.cn,PROXY
+HOST-SUFFIX,sososnap.com,PROXY
+HOST-SUFFIX,teemo.cn,PROXY
+HOST-SUFFIX,wannianqingjianzhan.com,PROXY
+HOST-SUFFIX,xiangrikuijianzhan.com,PROXY
+HOST-SUFFIX,xiangrikuisite.com,PROXY
+HOST-SUFFIX,xinyan.cn,PROXY
+HOST-SUFFIX,yeyousg.com,PROXY
+HOST-SUFFIX,yidianliulan.cn,PROXY
+HOST-SUFFIX,yidianliulan.com,PROXY
+HOST-SUFFIX,yuweikuijianzhan.com,PROXY

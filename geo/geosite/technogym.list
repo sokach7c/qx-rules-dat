@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/technogym.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,letsmoveforabetterworld.com,PROXY
+HOST-SUFFIX,technogym.bg,PROXY
+HOST-SUFFIX,technogym.ch,PROXY
+HOST-SUFFIX,technogym.com,PROXY
+HOST-SUFFIX,technogym.com.br,PROXY
+HOST-SUFFIX,technogym.ru,PROXY
+HOST-SUFFIX,technogym.su,PROXY
+HOST-SUFFIX,wellnessinstitute.com,PROXY

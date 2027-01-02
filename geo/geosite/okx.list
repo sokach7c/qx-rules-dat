@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/okx.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,okex.com,PROXY
+HOST-SUFFIX,oklink.com,PROXY
+HOST-SUFFIX,okx-dns.com,PROXY
+HOST-SUFFIX,okx-dns1.com,PROXY
+HOST-SUFFIX,okx-dns2.com,PROXY
+HOST-SUFFIX,okx.ac,PROXY
+HOST-SUFFIX,okx.cab,PROXY
+HOST-SUFFIX,okx.com,PROXY
+HOST-SUFFIX,okx.com.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,xlayer.tech,PROXY

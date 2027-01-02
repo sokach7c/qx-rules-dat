@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/purikonejp.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,api-priconne-redive.cygames.jp,PROXY
+HOST-SUFFIX,omotenashi.cygames.jp,PROXY
+HOST-SUFFIX,priconne-redive.jp,PROXY
+HOST,prd-priconne-redive.akamaized.net,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/linkedin.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,bizographics.com,PROXY
+HOST-SUFFIX,l-0005.dc-msedge.net,PROXY
+HOST-SUFFIX,l-0005.l-msedge.net,PROXY
+HOST-SUFFIX,licdn.cn,PROXY
+HOST-SUFFIX,licdn.com,PROXY
+HOST-SUFFIX,linkedin.at,PROXY
+HOST-SUFFIX,linkedin.cn,PROXY
+HOST-SUFFIX,linkedin.com,PROXY
+HOST-SUFFIX,lnkd.in,PROXY
+HOST,e122475.dscg.akamaiedge.net,PROXY
+HOST,licdn.cn.cdn20.com,PROXY
+HOST,linkedin.sc.omtrdc.net,PROXY

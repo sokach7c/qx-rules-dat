@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mxroute.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,mxlogin.com,PROXY
+HOST-SUFFIX,mxroute.com,PROXY
+HOST-SUFFIX,mxroutedocs.com,PROXY
+HOST-SUFFIX,mxroutehelp.com,PROXY
+HOST-SUFFIX,mxrouting.net,PROXY

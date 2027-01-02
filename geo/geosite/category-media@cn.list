@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-media@cn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,cn-cdn1.skymansion.net,PROXY
+HOST-SUFFIX,etnet.com.cn,PROXY
+HOST-SUFFIX,etnetchina.com.cn,PROXY
+HOST-SUFFIX,thetype.cloud,PROXY
+HOST-SUFFIX,tvbc.com.cn,PROXY

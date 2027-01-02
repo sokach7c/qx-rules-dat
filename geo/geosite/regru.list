@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/regru.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,reg.cloud,PROXY
+HOST-SUFFIX,reg.com,PROXY
+HOST-SUFFIX,reg.ru,PROXY
+HOST-SUFFIX,regprivate.ru,PROXY

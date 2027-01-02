@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sina@!cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,hk.weibo.com,PROXY
+HOST-SUFFIX,my.weibo.com,PROXY
+HOST-SUFFIX,overseas.weibo.com,PROXY
+HOST-SUFFIX,sg.weibo.com,PROXY
+HOST-SUFFIX,th.weibo.com,PROXY
+HOST-SUFFIX,tw.weibo.com,PROXY
+HOST-SUFFIX,us.weibo.com,PROXY

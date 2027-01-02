@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sentry.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,getsentry.com,PROXY
+HOST-SUFFIX,sentry-cdn.com,PROXY
+HOST-SUFFIX,sentry.dev,PROXY
+HOST-SUFFIX,sentry.io,PROXY

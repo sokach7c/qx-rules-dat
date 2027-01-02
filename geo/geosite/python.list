@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/python.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,pycon.org,PROXY
+HOST-SUFFIX,pypa.io,PROXY
+HOST-SUFFIX,pypi.io,PROXY
+HOST-SUFFIX,pypi.org,PROXY
+HOST-SUFFIX,python.org,PROXY
+HOST-SUFFIX,pythonhosted.org,PROXY

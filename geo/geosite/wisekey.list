@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wisekey.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,wisecoin.com,PROXY
+HOST-SUFFIX,wiseid.com,PROXY
+HOST-SUFFIX,wisekey.com,PROXY
+HOST-SUFFIX,wisekey.com.hk,PROXY

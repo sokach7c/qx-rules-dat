@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/taylorfrancis.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,tandf.co.uk,PROXY
+HOST-SUFFIX,tandfonline.com,PROXY
+HOST-SUFFIX,taylorandfrancis.com,PROXY
+HOST-SUFFIX,taylorfrancis.com,PROXY

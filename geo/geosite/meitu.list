@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/meitu.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,designkit.cn,PROXY
+HOST-SUFFIX,kaipai.com,PROXY
+HOST-SUFFIX,meipai.com,PROXY
+HOST-SUFFIX,meitu.com,PROXY
+HOST-SUFFIX,meitudata.com,PROXY
+HOST-SUFFIX,meitustat.com,PROXY
+HOST-SUFFIX,meituxiuxiu.com,PROXY
+HOST-SUFFIX,meiyan.com,PROXY
+HOST-SUFFIX,miraclevision.com,PROXY
+HOST-SUFFIX,roboneo.com,PROXY
+HOST-SUFFIX,whee.com,PROXY
+HOST-SUFFIX,wink.cn,PROXY
+HOST-SUFFIX,zcool.com.cn,PROXY

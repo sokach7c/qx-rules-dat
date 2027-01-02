@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aisiku.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,1tyy.cn,PROXY
+HOST-SUFFIX,bbdc.cn,PROXY
+HOST-SUFFIX,beingfine.cn,PROXY
+HOST-SUFFIX,beingfine.com.cn,PROXY
+HOST-SUFFIX,bubei.com.cn,PROXY
+HOST-SUFFIX,coolab.top,PROXY
+HOST-SUFFIX,is-cool.cn,PROXY
+HOST-SUFFIX,is-cool.com.cn,PROXY
+HOST-SUFFIX,langeasy.cn,PROXY
+HOST-SUFFIX,langeasy.com.cn,PROXY
+HOST-SUFFIX,learnywhere.cn,PROXY
+HOST-SUFFIX,learnywhere.com.cn,PROXY
+HOST-SUFFIX,qlisten.cn,PROXY
+HOST-SUFFIX,qtyy.cn,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/keep.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,calorietech.com,PROXY
+HOST-SUFFIX,gotokeep.com,PROXY
+HOST-SUFFIX,keep.com,PROXY
+HOST-SUFFIX,keep.com.cn,PROXY
+HOST-SUFFIX,keepcdn.com,PROXY

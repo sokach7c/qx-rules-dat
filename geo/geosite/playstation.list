@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/playstation.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,playstation,PROXY
+HOST-SUFFIX,playstation.com,PROXY
+HOST-SUFFIX,playstation.net,PROXY
+HOST-SUFFIX,playstationnetwork.com,PROXY
+HOST-SUFFIX,sonyentertainmentnetwork.com,PROXY

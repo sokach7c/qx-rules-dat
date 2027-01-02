@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/volvo@cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,vfsco.com.cn,PROXY
+HOST-SUFFIX,volvo.cn,PROXY
+HOST-SUFFIX,volvo.com.cn,PROXY
+HOST-SUFFIX,volvogroup.cn,PROXY
+HOST-SUFFIX,volvogroup.com.cn,PROXY
+HOST-SUFFIX,volvotrucks.com.cn,PROXY

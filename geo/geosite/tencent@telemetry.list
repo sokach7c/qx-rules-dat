@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent@telemetry.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,badjs.weixinbridge.com,PROXY
+HOST-SUFFIX,beacon.cdn.qq.com,PROXY
+HOST-SUFFIX,beacon.qq.com,PROXY
+HOST-SUFFIX,beaconcdn.qq.com,PROXY
+HOST-SUFFIX,btrace.qq.com,PROXY
+HOST-SUFFIX,bugly.qq.com,PROXY
+HOST-SUFFIX,htrace.wetvinfo.com,PROXY
+HOST-SUFFIX,log.tbs.qq.com,PROXY
+HOST-SUFFIX,monitor.music.qq.com,PROXY
+HOST-SUFFIX,monitor.uu.qq.com,PROXY
+HOST-SUFFIX,mtrace.qq.com,PROXY
+HOST-SUFFIX,report.qqweb.qq.com,PROXY
+HOST-SUFFIX,report.tencentmusic.com,PROXY
+HOST-SUFFIX,rmonitor.qq.com,PROXY
+HOST-SUFFIX,sngmta.qq.com,PROXY
+HOST-SUFFIX,stat.y.qq.com,PROXY
+HOST-SUFFIX,tpstelemetry.tencent.com,PROXY
+HOST-SUFFIX,trace.qq.com,PROXY

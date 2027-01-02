@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ficbook.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,fanfictionero.com,PROXY
+HOST-SUFFIX,fic.fan,PROXY
+HOST-SUFFIX,ficador.com,PROXY
+HOST-SUFFIX,ficbook.net,PROXY
+HOST-SUFFIX,ficmania.com,PROXY
+HOST-SUFFIX,teinon.net,PROXY

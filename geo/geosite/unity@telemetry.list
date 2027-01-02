@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unity@telemetry.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,analytics.cloud.unity3d.com,PROXY
+HOST-SUFFIX,perf-events.cloud.unity3d.com,PROXY
+HOST-SUFFIX,perf.cloud.unity3d.com,PROXY

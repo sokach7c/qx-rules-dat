@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-scholar-ir.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,ac.ir,PROXY
+HOST-SUFFIX,edu.ir,PROXY
+HOST-SUFFIX,iranlms.ir,PROXY
+HOST-SUFFIX,jtt.ir,PROXY
+HOST-SUFFIX,sanjesh.org,PROXY
+HOST-SUFFIX,sharif.edu,PROXY
+HOST-SUFFIX,sharif.ir,PROXY
+HOST-SUFFIX,srttu.edu,PROXY

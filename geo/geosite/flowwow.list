@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/flowwow.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,flowwow-images.com,PROXY
+HOST-SUFFIX,flowwow.com,PROXY

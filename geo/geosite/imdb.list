@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/imdb.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,boxofficemojo.com,PROXY
+HOST-SUFFIX,imdb,PROXY
+HOST-SUFFIX,imdb.com,PROXY
+HOST-SUFFIX,imdb.to,PROXY
+HOST-SUFFIX,media-imdb.com,PROXY

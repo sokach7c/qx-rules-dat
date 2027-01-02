@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/csdn.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,atomgit.com,PROXY
+HOST-SUFFIX,codechina.net,PROXY
+HOST-SUFFIX,csdn.com,PROXY
+HOST-SUFFIX,csdn.net,PROXY
+HOST-SUFFIX,csdn.net.cn,PROXY
+HOST-SUFFIX,csdnimg.cn,PROXY
+HOST-SUFFIX,csto.com,PROXY
+HOST-SUFFIX,datasea.cn,PROXY
+HOST-SUFFIX,gitbook.cn,PROXY
+HOST-SUFFIX,gitchat.cn,PROXY
+HOST-SUFFIX,gitcode.com,PROXY
+HOST-SUFFIX,gitcode.net,PROXY
+HOST-SUFFIX,iteye.com,PROXY
+HOST-SUFFIX,kaifayun.com,PROXY
+HOST-SUFFIX,programmer.com.cn,PROXY
+HOST-SUFFIX,programmer.net.cn,PROXY

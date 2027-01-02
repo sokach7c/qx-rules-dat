@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/grapheneos.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,attestation.app,PROXY
+HOST-SUFFIX,grapheneos.app,PROXY
+HOST-SUFFIX,grapheneos.ca,PROXY
+HOST-SUFFIX,grapheneos.com,PROXY
+HOST-SUFFIX,grapheneos.dev,PROXY
+HOST-SUFFIX,grapheneos.foundation,PROXY
+HOST-SUFFIX,grapheneos.info,PROXY
+HOST-SUFFIX,grapheneos.net,PROXY
+HOST-SUFFIX,grapheneos.network,PROXY
+HOST-SUFFIX,grapheneos.online,PROXY
+HOST-SUFFIX,grapheneos.org,PROXY
+HOST-SUFFIX,grapheneos.ovh,PROXY
+HOST-SUFFIX,grapheneos.page,PROXY
+HOST-SUFFIX,grapheneos.social,PROXY
+HOST-SUFFIX,seamlessupdate.app,PROXY
+HOST-SUFFIX,vanadium.app,PROXY

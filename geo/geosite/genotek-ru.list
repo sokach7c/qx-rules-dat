@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/genotek-ru.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,eligens.cl,PROXY
+HOST-SUFFIX,eligens.com.br,PROXY
+HOST-SUFFIX,eligens.io,PROXY
+HOST-SUFFIX,genetic-technologies.am,PROXY
+HOST-SUFFIX,genotek.am,PROXY
+HOST-SUFFIX,genotek.es,PROXY
+HOST-SUFFIX,genotek.eu,PROXY
+HOST-SUFFIX,genotek.health,PROXY
+HOST-SUFFIX,genotek.ru,PROXY

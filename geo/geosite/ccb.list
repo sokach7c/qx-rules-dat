@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ccb.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,ccb-life.com.cn,PROXY
+HOST-SUFFIX,ccb.cn,PROXY
+HOST-SUFFIX,ccb.com,PROXY
+HOST-SUFFIX,ccb.com.cn,PROXY
+HOST-SUFFIX,ccbcos.com,PROXY
+HOST-SUFFIX,ccbfund.cn,PROXY
+HOST-SUFFIX,ccbfund.com,PROXY
+HOST-SUFFIX,ccbfund.com.cn,PROXY
+HOST-SUFFIX,ccbfutures.cn,PROXY
+HOST-SUFFIX,ccbfutures.com,PROXY
+HOST-SUFFIX,ccbintl.com.hk,PROXY
+HOST-SUFFIX,ccbleasing.com,PROXY
+HOST-SUFFIX,ccblife-test.com.cn,PROXY
+HOST-SUFFIX,ccbseoul.com,PROXY
+HOST-SUFFIX,ccbtrust.com.cn,PROXY
+HOST-SUFFIX,ccbxt.com,PROXY

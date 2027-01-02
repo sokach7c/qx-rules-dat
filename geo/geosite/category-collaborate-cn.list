@@ -1,0 +1,28 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-collaborate-cn.list
+# Rules: 26 (input=26, pruned=0)
+HOST-SUFFIX,asklink.com,PROXY
+HOST-SUFFIX,easytier.cn,PROXY
+HOST-SUFFIX,feihengip.com,PROXY
+HOST-SUFFIX,ganjiangvpn.com,PROXY
+HOST-SUFFIX,glxcc.net,PROXY
+HOST-SUFFIX,nlark.com,PROXY
+HOST-SUFFIX,oray.com,PROXY
+HOST-SUFFIX,oray.net,PROXY
+HOST-SUFFIX,orayer.com,PROXY
+HOST-SUFFIX,orayimg.com,PROXY
+HOST-SUFFIX,privateapi.xyz,PROXY
+HOST-SUFFIX,shimo.im,PROXY
+HOST-SUFFIX,shimonote.com,PROXY
+HOST-SUFFIX,smgv.cn,PROXY
+HOST-SUFFIX,sunlogin.net,PROXY
+HOST-SUFFIX,todesk.cn,PROXY
+HOST-SUFFIX,todesk.com,PROXY
+HOST-SUFFIX,tower.im,PROXY
+HOST-SUFFIX,tritoninfo.net,PROXY
+HOST-SUFFIX,woodo.cn,PROXY
+HOST-SUFFIX,worktile.com,PROXY
+HOST-SUFFIX,xedge.cc,PROXY
+HOST-SUFFIX,xiumi.us,PROXY
+HOST-SUFFIX,xiumius.com,PROXY
+HOST-SUFFIX,xn0.cc,PROXY
+HOST-SUFFIX,yuque.com,PROXY

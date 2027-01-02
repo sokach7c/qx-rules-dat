@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/coolapk.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,coolapk.com,PROXY
+HOST-SUFFIX,coolapkmarket.com,PROXY
+HOST-SUFFIX,coolapkmarket.net,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anthropic@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST,http-intake.logs.us5.datadoghq.com,PROXY
+HOST,o1158394.ingest.us.sentry.io,PROXY

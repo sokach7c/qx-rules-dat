@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/netflav.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,netflav.com,PROXY
+HOST-SUFFIX,netflav1.com,PROXY
+HOST-SUFFIX,netflav5.com,PROXY

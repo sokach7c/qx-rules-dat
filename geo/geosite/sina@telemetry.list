@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sina@telemetry.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,beacon.sina.com.cn,PROXY
+HOST-SUFFIX,log.sina.cn,PROXY
+HOST-SUFFIX,log2.sina.cn,PROXY
+HOST-SUFFIX,sbeacon.sina.com.cn,PROXY
+HOST-SUFFIX,slog.sina.cn,PROXY
+HOST-SUFFIX,slog.sina.com.cn,PROXY

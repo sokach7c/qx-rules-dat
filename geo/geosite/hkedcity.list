@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hkedcity.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,edcity.hk,PROXY
+HOST-SUFFIX,hkedcity.net,PROXY
+HOST-SUFFIX,hkreadingcity.net,PROXY

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/seasun.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,cbjq.com,PROXY
+HOST-SUFFIX,seasungames.cn,PROXY
+HOST-SUFFIX,seasungames.com,PROXY
+HOST-SUFFIX,seasunwbl.com,PROXY
+HOST-SUFFIX,testplus.cn,PROXY
+HOST-SUFFIX,xishanju.com,PROXY
+HOST-SUFFIX,xoyo.com,PROXY
+HOST-SUFFIX,xoyocdn.com,PROXY

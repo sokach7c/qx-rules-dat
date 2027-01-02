@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dnspod.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,dns.pub,PROXY
+HOST-SUFFIX,dnsapi.cn,PROXY
+HOST-SUFFIX,dnspod.cn,PROXY
+HOST-SUFFIX,dnspod.com,PROXY
+HOST-SUFFIX,dnspod.com.cn,PROXY
+HOST-SUFFIX,dnspod.mobi,PROXY
+HOST-SUFFIX,dnspod.net,PROXY
+HOST-SUFFIX,dnspod.org,PROXY
+HOST-SUFFIX,dnsv2.com,PROXY
+HOST-SUFFIX,dnsv3.com,PROXY
+HOST-SUFFIX,dnsv4.com,PROXY
+HOST-SUFFIX,dnsv5.com,PROXY
+HOST-SUFFIX,doh.pub,PROXY
+HOST-SUFFIX,dot.pub,PROXY

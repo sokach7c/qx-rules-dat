@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/facebook@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,analytics.facebook.com,PROXY
+HOST-SUFFIX,facebookads.com,PROXY
+HOST-SUFFIX,pixel.facebook.com,PROXY

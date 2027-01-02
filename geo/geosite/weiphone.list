@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/weiphone.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,feng.com,PROXY
+HOST-SUFFIX,fengimg.com,PROXY
+HOST-SUFFIX,weiphone.net,PROXY
+HOST-SUFFIX,wfdata.club,PROXY

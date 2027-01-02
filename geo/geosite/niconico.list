@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/niconico.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,nico,PROXY
+HOST-SUFFIX,nico.ms,PROXY
+HOST-SUFFIX,nicochannel.jp,PROXY
+HOST-SUFFIX,nicodic.jp,PROXY
+HOST-SUFFIX,nicomanga.jp,PROXY
+HOST-SUFFIX,niconico.com,PROXY
+HOST-SUFFIX,nicoseiga.jp,PROXY
+HOST-SUFFIX,nicovideo.jp,PROXY
+HOST-SUFFIX,nimg.jp,PROXY
+HOST-SUFFIX,simg.jp,PROXY

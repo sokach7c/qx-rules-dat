@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tubi.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,tubi.io,PROXY
+HOST-SUFFIX,tubi.tv,PROXY
+HOST-SUFFIX,tubi.video,PROXY
+HOST-SUFFIX,tubitv.com,PROXY

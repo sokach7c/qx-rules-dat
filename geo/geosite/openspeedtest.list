@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openspeedtest.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,open.cachefly.net,PROXY
+HOST-SUFFIX,openspeedtest.com,PROXY
+HOST-SUFFIX,openspeedtest.in,PROXY
+HOST-SUFFIX,openspeedtest.org,PROXY

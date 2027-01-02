@@ -1,0 +1,37 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/intuit.list
+# Rules: 35 (input=35, pruned=0)
+HOST-SUFFIX,creditkarma.com,PROXY
+HOST-SUFFIX,gopayment.com,PROXY
+HOST-SUFFIX,gopayments.com,PROXY
+HOST-SUFFIX,intuit,PROXY
+HOST-SUFFIX,intuit-gopayment.com,PROXY
+HOST-SUFFIX,intuit.ca,PROXY
+HOST-SUFFIX,intuit.co.uk,PROXY
+HOST-SUFFIX,intuit.com,PROXY
+HOST-SUFFIX,intuit.com.au,PROXY
+HOST-SUFFIX,intuit.fr,PROXY
+HOST-SUFFIX,intuitaffiliate.com,PROXY
+HOST-SUFFIX,intuitbenefits.com,PROXY
+HOST-SUFFIX,intuitcdn.net,PROXY
+HOST-SUFFIX,intuitfullservicepayroll.com,PROXY
+HOST-SUFFIX,intuitinnovationday.com,PROXY
+HOST-SUFFIX,intuitlabs.com,PROXY
+HOST-SUFFIX,intuitpayments.com,PROXY
+HOST-SUFFIX,mailchimp.com,PROXY
+HOST-SUFFIX,myproseries.com,PROXY
+HOST-SUFFIX,payroll.com,PROXY
+HOST-SUFFIX,proseries.com,PROXY
+HOST-SUFFIX,quickbook.com.br,PROXY
+HOST-SUFFIX,quickbooks.co.uk,PROXY
+HOST-SUFFIX,quickbooks.co.za,PROXY
+HOST-SUFFIX,quickbooks.com,PROXY
+HOST-SUFFIX,quickbooks.com.au,PROXY
+HOST-SUFFIX,quickbooks.com.br,PROXY
+HOST-SUFFIX,quickbooks.fr,PROXY
+HOST-SUFFIX,quickbooks.in,PROXY
+HOST-SUFFIX,quickbooks2000.com,PROXY
+HOST-SUFFIX,quickbooksenligne.ca,PROXY
+HOST-SUFFIX,quickbooksgetconnected.co.za,PROXY
+HOST-SUFFIX,quickbooksonline.com,PROXY
+HOST-SUFFIX,turbo.com,PROXY
+HOST-SUFFIX,turbotax.com,PROXY

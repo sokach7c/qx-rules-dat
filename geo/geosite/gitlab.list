@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gitlab.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,gitlab-static.net,PROXY
+HOST-SUFFIX,gitlab.com,PROXY
+HOST-SUFFIX,gitlab.io,PROXY
+HOST-SUFFIX,gitlab.net,PROXY
+HOST,gitlab-assets.oss-cn-hongkong.aliyuncs.com,PROXY

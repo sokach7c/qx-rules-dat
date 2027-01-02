@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cdprojekt.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,cdpred.services,PROXY
+HOST-SUFFIX,cdprojekt.com,PROXY
+HOST-SUFFIX,cdprojekt.red,PROXY
+HOST-SUFFIX,cdprojektred.com,PROXY
+HOST-SUFFIX,cyberpunk.net,PROXY
+HOST-SUFFIX,playgwent.com,PROXY
+HOST-SUFFIX,thewitcher.com,PROXY

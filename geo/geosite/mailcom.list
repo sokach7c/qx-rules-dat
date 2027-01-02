@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mailcom.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,mail.com,PROXY
+HOST-SUFFIX,ui-portal.de,PROXY
+HOST-SUFFIX,uicdn.com,PROXY
+HOST-SUFFIX,uimserv.net,PROXY

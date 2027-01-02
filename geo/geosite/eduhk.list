@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/eduhk.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,eduhk.edu.hk,PROXY
+HOST-SUFFIX,eduhk.hk,PROXY
+HOST-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g,PROXY

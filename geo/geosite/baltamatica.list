@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/baltamatica.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,baltamatica.cn,PROXY
+HOST-SUFFIX,baltamatica.com,PROXY
+HOST-SUFFIX,baltamatica.net,PROXY
+HOST-SUFFIX,baltamatica.org.cn,PROXY

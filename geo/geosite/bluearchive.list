@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bluearchive.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bluearchive-cn.com,PROXY
+HOST-SUFFIX,bluearchive.jp,PROXY
+HOST-SUFFIX,bluearchive.nexon.com,PROXY

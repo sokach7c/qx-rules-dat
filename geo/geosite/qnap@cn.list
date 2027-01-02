@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qnap@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,mycloudnas.com,PROXY
+HOST-SUFFIX,myqnapcloud.cn,PROXY
+HOST-SUFFIX,qlinkto.cn,PROXY
+HOST-SUFFIX,qnap.com.cn,PROXY

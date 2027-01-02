@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bestchange.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,bestchange.com,PROXY
+HOST-SUFFIX,bestchange.net,PROXY
+HOST-SUFFIX,bestchange.ru,PROXY

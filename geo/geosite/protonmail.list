@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/protonmail.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,pm.me,PROXY
+HOST-SUFFIX,proton.me,PROXY
+HOST-SUFFIX,protonmail.ch,PROXY
+HOST-SUFFIX,protonmail.com,PROXY
+HOST-SUFFIX,protonstatus.com,PROXY
+HOST-SUFFIX,protontech.ch,PROXY
+HOST-SUFFIX,protonvpn.ch,PROXY
+HOST-SUFFIX,protonvpn.com,PROXY
+HOST-SUFFIX,protonweb.com,PROXY

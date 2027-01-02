@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/netlify.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,bitballoon.com,PROXY
+HOST-SUFFIX,netlify.app,PROXY
+HOST-SUFFIX,netlify.com,PROXY
+HOST-SUFFIX,netlifydns.com,PROXY
+HOST-SUFFIX,netlifystatus.com,PROXY
+HOST-SUFFIX,netlifyusercontent.com,PROXY
+HOST-SUFFIX,ntl.fyi,PROXY
+HOST,acd89244c803f7181.awsglobalaccelerator.com,PROXY
+HOST,afa7f374f51cc8991.awsglobalaccelerator.com,PROXY
+HOST,d33wubrfki0l68.cloudfront.net,PROXY

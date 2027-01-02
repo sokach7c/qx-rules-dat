@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bestv.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,bbtv.cn,PROXY
+HOST-SUFFIX,bestv.com.cn,PROXY
+HOST-SUFFIX,bestvcdn.cn,PROXY
+HOST-SUFFIX,bestvcdn.com,PROXY
+HOST-SUFFIX,bestvcdn.com.cn,PROXY
+HOST-SUFFIX,bestvcdn.net,PROXY
+HOST-SUFFIX,smgbb.cn,PROXY

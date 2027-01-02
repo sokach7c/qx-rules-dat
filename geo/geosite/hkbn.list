@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hkbn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,csifund.org,PROXY
+HOST-SUFFIX,hkbn.com.hk,PROXY
+HOST-SUFFIX,hkbn.net,PROXY
+HOST-SUFFIX,hkbnes.net,PROXY
+HOST-SUFFIX,jos.com,PROXY
+HOST-SUFFIX,speedtest.com.hk,PROXY

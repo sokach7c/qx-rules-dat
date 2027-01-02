@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-dev-cn@ads.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,ads.unitychina.cn,PROXY
+HOST-SUFFIX,badjs.weixinbridge.com,PROXY
+HOST-SUFFIX,splash-ads.cdn.unity.cn,PROXY
+HOST-SUFFIX,splash-ads.unitychina.cn,PROXY
+HOST-SUFFIX,unityads.unity.cn,PROXY
+HOST-SUFFIX,unityads.unitychina.cn,PROXY

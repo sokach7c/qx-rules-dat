@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/amap.list
+# Rules: 11 (input=16, pruned=5)
+HOST-SUFFIX,a-map.cn,PROXY
+HOST-SUFFIX,a-map.co,PROXY
+HOST-SUFFIX,a-map.link,PROXY
+HOST-SUFFIX,a-map.vip,PROXY
+HOST-SUFFIX,acloudrender.com,PROXY
+HOST-SUFFIX,amap.com,PROXY
+HOST-SUFFIX,amap.net,PROXY
+HOST-SUFFIX,amapauto.com,PROXY
+HOST-SUFFIX,anav.com,PROXY
+HOST-SUFFIX,autonavi.com,PROXY
+HOST-SUFFIX,gaode.com,PROXY

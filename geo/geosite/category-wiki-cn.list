@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-wiki-cn.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,allhistory.com,PROXY
+HOST-SUFFIX,chaz.fun,PROXY
+HOST-SUFFIX,fgo.wiki,PROXY
+HOST-SUFFIX,huijistatic.com,PROXY
+HOST-SUFFIX,huijiwiki.com,PROXY
+HOST-SUFFIX,mbalib.com,PROXY
+HOST-SUFFIX,mcmod.cn,PROXY
+HOST-SUFFIX,pwsannong.com,PROXY
+HOST-SUFFIX,qiuwen.wiki,PROXY
+HOST-SUFFIX,qiuwenbaike.cn,PROXY
+HOST-SUFFIX,sec-wiki.com,PROXY
+HOST-SUFFIX,shidianbaike.com,PROXY
+HOST-SUFFIX,zdic.net,PROXY
+HOST,app.moegirl.org.cn,PROXY
+HOST,storage.moegirl.org.cn,PROXY

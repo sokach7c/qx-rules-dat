@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tcl@telemetry.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,base.api.my7v.com,PROXY
+HOST-SUFFIX,dc-conf-o.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-conf-t.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-o.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-t.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-uo.api.leiniao.com,PROXY
+HOST-SUFFIX,dc-ut.api.leiniao.com,PROXY
+HOST-SUFFIX,qms-report-o.api.leiniao.com,PROXY
+HOST-SUFFIX,qms-report-t.api.leiniao.com,PROXY

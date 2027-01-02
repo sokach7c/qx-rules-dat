@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nist.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,nist.gov,PROXY
+HOST-SUFFIX,time.gov,PROXY

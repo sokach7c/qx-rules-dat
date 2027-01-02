@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/calgoncarbon.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,calgon.at,PROXY
+HOST-SUFFIX,calgon.be,PROXY
+HOST-SUFFIX,calgon.ch,PROXY
+HOST-SUFFIX,calgon.cn,PROXY
+HOST-SUFFIX,calgon.co.uk,PROXY
+HOST-SUFFIX,calgon.com,PROXY
+HOST-SUFFIX,calgon.com.tr,PROXY
+HOST-SUFFIX,calgon.de,PROXY
+HOST-SUFFIX,calgon.es,PROXY
+HOST-SUFFIX,calgon.fr,PROXY
+HOST-SUFFIX,calgon.ie,PROXY
+HOST-SUFFIX,calgon.it,PROXY
+HOST-SUFFIX,calgon.nl,PROXY
+HOST-SUFFIX,calgon.pt,PROXY
+HOST-SUFFIX,calgon.ru,PROXY
+HOST-SUFFIX,calgon.tv,PROXY
+HOST-SUFFIX,calgoncarbon-china.com,PROXY
+HOST-SUFFIX,calgoncarbon.com,PROXY
+HOST-SUFFIX,calgonit.com,PROXY

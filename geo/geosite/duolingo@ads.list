@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/duolingo@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ads-api.duolingo.com,PROXY
+HOST-SUFFIX,analytics.vpc.duolingo.com,PROXY
+HOST-SUFFIX,metrics.duolingo.com,PROXY

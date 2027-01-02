@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/scenesource.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,predb.me,PROXY
+HOST-SUFFIX,scenesource.me,PROXY
+HOST-SUFFIX,scnsrc.me,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apifox.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,apifox.cn,PROXY
+HOST-SUFFIX,apifox.com,PROXY

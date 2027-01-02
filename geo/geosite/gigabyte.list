@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gigabyte.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,aorus.com,PROXY
+HOST-SUFFIX,aoruszone.cn,PROXY
+HOST-SUFFIX,gigabyte.cn,PROXY
+HOST-SUFFIX,gigabyte.com,PROXY
+HOST,gigabyte2.azureedge.net,PROXY
+HOST,sa78gs.wpc.edgecastcdn.net,PROXY
+HOST,sni1dcb6gl.wpc.edgecastcdn.net,PROXY

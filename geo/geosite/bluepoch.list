@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bluepoch.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,bluepoch.com,PROXY
+HOST-SUFFIX,sl916.com,PROXY

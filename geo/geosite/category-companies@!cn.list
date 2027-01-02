@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-companies@!cn.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,alibabacloud.co.in,PROXY
+HOST-SUFFIX,alibabacloud.com,PROXY
+HOST-SUFFIX,alibabacloud.com.au,PROXY
+HOST-SUFFIX,alibabacloud.com.hk,PROXY
+HOST-SUFFIX,alibabacloud.com.my,PROXY
+HOST-SUFFIX,alibabacloud.com.sg,PROXY
+HOST-SUFFIX,alibabacloud.com.tw,PROXY
+HOST-SUFFIX,alibabacloudsso.com,PROXY
+HOST-SUFFIX,alicloud.com,PROXY
+HOST,alt1-mtalk.google.com,PROXY
+HOST,alt2-mtalk.google.com,PROXY
+HOST,alt3-mtalk.google.com,PROXY
+HOST,alt4-mtalk.google.com,PROXY
+HOST,alt5-mtalk.google.com,PROXY
+HOST,alt6-mtalk.google.com,PROXY
+HOST,mtalk.google.com,PROXY

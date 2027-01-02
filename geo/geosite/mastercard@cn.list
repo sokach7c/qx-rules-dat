@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mastercard@cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,mastercard.cn,PROXY
+HOST-SUFFIX,mastercard.com.cn,PROXY
+HOST-SUFFIX,priceless.com.cn,PROXY
+HOST-SUFFIX,pricelessbeijing.cn,PROXY
+HOST-SUFFIX,pricelessbeijing.com.cn,PROXY
+HOST-SUFFIX,travelex.com.cn,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/paypal@cn.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,anfutong.cn,PROXY
+HOST-SUFFIX,anfutong.com.cn,PROXY
+HOST-SUFFIX,beibao.cn,PROXY
+HOST-SUFFIX,beibao.com.cn,PROXY
+HOST-SUFFIX,paypal.com.cn,PROXY
+HOST-SUFFIX,paypal.net.cn,PROXY
+HOST-SUFFIX,paypal.org.cn,PROXY
+HOST-SUFFIX,paypalcommunity.cn,PROXY
+HOST-SUFFIX,paypalhere.cn,PROXY
+HOST-SUFFIX,paypalhere.com.cn,PROXY
+HOST-SUFFIX,xn--bnq297cix3a.cn,PROXY
+HOST-SUFFIX,xoom.net.cn,PROXY

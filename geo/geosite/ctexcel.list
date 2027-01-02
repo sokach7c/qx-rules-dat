@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ctexcel.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,ctexcel.ca,PROXY
+HOST-SUFFIX,ctexcel.com,PROXY
+HOST-SUFFIX,ctexcel.com.hk,PROXY
+HOST-SUFFIX,ctexcel.fr,PROXY
+HOST-SUFFIX,ctexcel.us,PROXY

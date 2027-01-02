@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cisco@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,cisco.cn,PROXY
+HOST-SUFFIX,cisco.com.cn,PROXY
+HOST-SUFFIX,network-auth.cn,PROXY
+HOST-SUFFIX,webex.com.cn,PROXY

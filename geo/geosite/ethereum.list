@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ethereum.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,devcon.org,PROXY
+HOST-SUFFIX,ethereum.foundation,PROXY
+HOST-SUFFIX,ethereum.org,PROXY
+HOST-SUFFIX,etherscan.io,PROXY

@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hypergryph.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,arknights.com,PROXY
+HOST-SUFFIX,arknights.com.cn,PROXY
+HOST-SUFFIX,gryphline.cn,PROXY
+HOST-SUFFIX,gryphline.com,PROXY
+HOST-SUFFIX,gryphline.com.cn,PROXY
+HOST-SUFFIX,gryphline.net,PROXY
+HOST-SUFFIX,hg-cdn.com,PROXY
+HOST-SUFFIX,hgto.cc,PROXY
+HOST-SUFFIX,hycdn.cn,PROXY
+HOST-SUFFIX,hycdn.com,PROXY
+HOST-SUFFIX,hypergryph.cn,PROXY
+HOST-SUFFIX,hypergryph.com,PROXY
+HOST-SUFFIX,hypergryph.com.cn,PROXY
+HOST-SUFFIX,hypergryph.net,PROXY
+HOST-SUFFIX,octavedge.com,PROXY
+HOST-SUFFIX,skland.com,PROXY
+HOST-SUFFIX,skland.net,PROXY
+HOST-SUFFIX,skport.com,PROXY

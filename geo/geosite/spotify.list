@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.list
+# Rules: 25 (input=28, pruned=3)
+HOST-SUFFIX,byspotify.com,PROXY
+HOST-SUFFIX,lifeatspotify.com,PROXY
+HOST-SUFFIX,pscdn.co,PROXY
+HOST-SUFFIX,scdn.co,PROXY
+HOST-SUFFIX,spoti.fi,PROXY
+HOST-SUFFIX,spotify-everywhere.com,PROXY
+HOST-SUFFIX,spotify.com,PROXY
+HOST-SUFFIX,spotify.com.edgesuite.net,PROXY
+HOST-SUFFIX,spotify.design,PROXY
+HOST-SUFFIX,spotify.link,PROXY
+HOST-SUFFIX,spotifycdn.com,PROXY
+HOST-SUFFIX,spotifycdn.net,PROXY
+HOST-SUFFIX,spotifycharts.com,PROXY
+HOST-SUFFIX,spotifycodes.com,PROXY
+HOST-SUFFIX,spotifyforbrands.com,PROXY
+HOST-SUFFIX,spotifyforvendors.com,PROXY
+HOST-SUFFIX,spotifyjobs.com,PROXY
+HOST-SUFFIX,tospotify.com,PROXY
+HOST,audio-ak-spotify-com.akamaized.net,PROXY
+HOST,audio4-ak-spotify-com.akamaized.net,PROXY
+HOST,cdn-spotify-experiments.conductrics.com,PROXY
+HOST,heads-ak-spotify-com.akamaized.net,PROXY
+HOST,heads4-ak-spotify-com.akamaized.net,PROXY
+HOST,spotify.map.fastly.net,PROXY
+HOST,spotify.map.fastlylb.net,PROXY

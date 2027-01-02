@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ximalaya.list
+# Rules: 2 (input=5, pruned=3)
+HOST-SUFFIX,ximalaya.com,PROXY
+HOST-SUFFIX,xmcdn.com,PROXY

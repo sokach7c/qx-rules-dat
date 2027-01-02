@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qihoo360@ads.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,c.sayhi.360.cn,PROXY
+HOST-SUFFIX,fenxi.360.cn,PROXY
+HOST-SUFFIX,fenxi.com,PROXY
+HOST-SUFFIX,lianmeng.360.cn,PROXY
+HOST-SUFFIX,mediav.com,PROXY
+HOST-SUFFIX,mvad.com,PROXY
+HOST-SUFFIX,qhupdate.com,PROXY
+HOST-SUFFIX,s.360.cn,PROXY
+HOST-SUFFIX,s.so.360.cn,PROXY
+HOST-SUFFIX,s.union.360.cn,PROXY

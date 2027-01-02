@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xunlei.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,00cdn.com,PROXY
+HOST-SUFFIX,88cdn.com,PROXY
+HOST-SUFFIX,8uri.cn,PROXY
+HOST-SUFFIX,guangyacdn.com,PROXY
+HOST-SUFFIX,guangyapan.com,PROXY
+HOST-SUFFIX,kanimg.com,PROXY
+HOST-SUFFIX,p2cdn.com,PROXY
+HOST-SUFFIX,sandai.net,PROXY
+HOST-SUFFIX,thundercdn.com,PROXY
+HOST-SUFFIX,thunderurl.com,PROXY
+HOST-SUFFIX,xunlei.com,PROXY
+HOST-SUFFIX,xycdn.com,PROXY
+HOST-SUFFIX,xycloud.com,PROXY

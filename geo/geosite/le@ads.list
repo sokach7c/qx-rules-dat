@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/le@ads.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,apple.www.letv.com,PROXY
+HOST-SUFFIX,ark.letv.com,PROXY
+HOST-SUFFIX,dc.letv.com,PROXY
+HOST-SUFFIX,g3.letv.com,PROXY

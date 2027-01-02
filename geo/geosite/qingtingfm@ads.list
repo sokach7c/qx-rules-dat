@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qingtingfm@ads.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,ad-cdn.qingting.fm,PROXY
+HOST-SUFFIX,ad-cdn.qtfm.cn,PROXY
+HOST-SUFFIX,ad.qingting.fm,PROXY
+HOST-SUFFIX,ad.qtfm.cn,PROXY
+HOST-SUFFIX,adlaunch.qingting.fm,PROXY
+HOST-SUFFIX,adlaunch.qtfm.cn,PROXY

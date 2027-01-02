@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/transtelecom.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,baikal-ttk.ru,PROXY
+HOST-SUFFIX,kttk.ru,PROXY
+HOST-SUFFIX,myttk.ru,PROXY
+HOST-SUFFIX,sakhttk.ru,PROXY
+HOST-SUFFIX,ttc-net.ru,PROXY
+HOST-SUFFIX,ttk.ru,PROXY
+HOST-SUFFIX,ttkdv.ru,PROXY
+HOST-SUFFIX,zsttk.net,PROXY

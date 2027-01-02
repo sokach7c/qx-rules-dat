@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hoyoverse.list
+# Rules: 9 (input=10, pruned=1)
+HOST-SUFFIX,genshinimpact.com,PROXY
+HOST-SUFFIX,honkaiimpact3.com,PROXY
+HOST-SUFFIX,honkaistarrail.com,PROXY
+HOST-SUFFIX,hoyo.link,PROXY
+HOST-SUFFIX,hoyolab.com,PROXY
+HOST-SUFFIX,hoyoverse.com,PROXY
+HOST-SUFFIX,n0vadesktop.com,PROXY
+HOST-SUFFIX,starrails.com,PROXY
+HOST-SUFFIX,zenlesszonezero.com,PROXY

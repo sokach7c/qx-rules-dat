@@ -1,0 +1,3 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/steemit.list
+# Rules: 1 (input=1, pruned=0)
+HOST-SUFFIX,steemit.com,PROXY

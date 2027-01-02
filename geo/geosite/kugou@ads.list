@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kugou@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ads.service.kugou.com,PROXY
+HOST-SUFFIX,adserviceretry.kglink.cn,PROXY
+HOST-SUFFIX,adserviceretry.kugou.com,PROXY

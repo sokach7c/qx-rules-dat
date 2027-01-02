@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/contentful.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,contentful.com,PROXY
+HOST-SUFFIX,ctfassets.net,PROXY

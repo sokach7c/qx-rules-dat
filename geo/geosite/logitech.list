@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/logitech.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,logi.com,PROXY
+HOST-SUFFIX,logicool.co.jp,PROXY
+HOST-SUFFIX,logicoolg.com,PROXY
+HOST-SUFFIX,logitech.biz,PROXY
+HOST-SUFFIX,logitech.com,PROXY
+HOST-SUFFIX,logitech.com.cn,PROXY
+HOST-SUFFIX,logitech.fr,PROXY
+HOST-SUFFIX,logitech.io,PROXY
+HOST-SUFFIX,logitechg.com,PROXY
+HOST-SUFFIX,logitechg.com.cn,PROXY
+HOST-SUFFIX,logitechg.fr,PROXY
+HOST-SUFFIX,logitechio.com.cn,PROXY
+HOST-SUFFIX,worldsfastestgamer.net,PROXY

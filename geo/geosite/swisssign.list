@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/swisssign.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,digital-id.ch,PROXY
+HOST-SUFFIX,digitalid.ch,PROXY
+HOST-SUFFIX,managed-pki.ch,PROXY
+HOST-SUFFIX,managed-pki.de,PROXY
+HOST-SUFFIX,pki-post.ch,PROXY
+HOST-SUFFIX,pki-posta.ch,PROXY
+HOST-SUFFIX,pki-poste.ch,PROXY
+HOST-SUFFIX,root-signing.ch,PROXY
+HOST-SUFFIX,rootsigning.com,PROXY
+HOST-SUFFIX,ssl-certificate.ch,PROXY
+HOST-SUFFIX,swissid.ch,PROXY
+HOST-SUFFIX,swissign.com,PROXY
+HOST-SUFFIX,swissign.li,PROXY
+HOST-SUFFIX,swisssign-group.ch,PROXY
+HOST-SUFFIX,swisssign-group.com,PROXY
+HOST-SUFFIX,swisssign-group.li,PROXY
+HOST-SUFFIX,swisssign.ch,PROXY
+HOST-SUFFIX,swisssign.com,PROXY
+HOST-SUFFIX,swisssign.li,PROXY
+HOST-SUFFIX,swisssign.net,PROXY
+HOST-SUFFIX,swisssign.org,PROXY
+HOST-SUFFIX,swisssigner.ch,PROXY
+HOST-SUFFIX,swisssigner.com,PROXY
+HOST-SUFFIX,swisssigngroup.ch,PROXY
+HOST-SUFFIX,swisssigngroup.com,PROXY
+HOST-SUFFIX,swissstick.com,PROXY
+HOST-SUFFIX,swisstsa.ch,PROXY
+HOST-SUFFIX,swisstsa.li,PROXY
+HOST-SUFFIX,trustdoc.ch,PROXY
+HOST-SUFFIX,trustsign.ch,PROXY
+HOST-SUFFIX,zert.ch,PROXY

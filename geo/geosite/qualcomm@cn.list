@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qualcomm@cn.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,gpsonextra.net,PROXY
+HOST-SUFFIX,izatcloud.net,PROXY
+HOST-SUFFIX,qceventscenter.com.cn,PROXY
+HOST-SUFFIX,qualcomm.cn,PROXY
+HOST-SUFFIX,qualcomm.cn.cdn.cloudflare.net,PROXY
+HOST-SUFFIX,xtracloud.cn,PROXY

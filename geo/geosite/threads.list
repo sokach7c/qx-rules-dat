@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/threads.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,threads.com,PROXY
+HOST-SUFFIX,threads.net,PROXY

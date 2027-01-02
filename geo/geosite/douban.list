@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/douban.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,douban.com,PROXY
+HOST-SUFFIX,douban.fm,PROXY
+HOST-SUFFIX,doubanio.com,PROXY

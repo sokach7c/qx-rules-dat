@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/imperialcollege.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ic.ac.uk,PROXY
+HOST-SUFFIX,imperial.ac.uk,PROXY
+HOST-SUFFIX,imperialbusiness.school,PROXY
+HOST,imperial.insendi.com,PROXY

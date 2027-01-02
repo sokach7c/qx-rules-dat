@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youku.list
+# Rules: 10 (input=31, pruned=21)
+HOST-SUFFIX,9xsecndns.cn,PROXY
+HOST-SUFFIX,kumiao.com,PROXY
+HOST-SUFFIX,soku.com,PROXY
+HOST-SUFFIX,tudou.com,PROXY
+HOST-SUFFIX,ykimg.com,PROXY
+HOST-SUFFIX,youku.com,PROXY
+HOST-SUFFIX,youku.tv,PROXY
+HOST-SUFFIX,youkuhonor.com,PROXY
+HOST-SUFFIX,youkuplay.com,PROXY
+HOST,ykimg.alicdn.com,PROXY

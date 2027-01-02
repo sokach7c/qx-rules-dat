@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/skyperfect.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,hominis.media,PROXY
+HOST-SUFFIX,jsati.com,PROXY
+HOST-SUFFIX,jsatmobile.com,PROXY
+HOST-SUFFIX,skyperfectjsat.space,PROXY
+HOST-SUFFIX,skyperfectv.co.jp,PROXY
+HOST-SUFFIX,spcc-sp.com,PROXY
+HOST-SUFFIX,sptvbroadcast.com,PROXY

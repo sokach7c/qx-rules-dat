@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/intel-dev.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,01.org,PROXY
+HOST-SUFFIX,acpica.com,PROXY
+HOST-SUFFIX,clearlinux.org,PROXY
+HOST-SUFFIX,hyperscan.io,PROXY
+HOST-SUFFIX,intellinuxgraphics.com,PROXY
+HOST-SUFFIX,intellinuxgraphics.net,PROXY
+HOST-SUFFIX,oneapi.com,PROXY
+HOST-SUFFIX,oneapi.io,PROXY
+HOST-SUFFIX,opencas.io,PROXY
+HOST-SUFFIX,opendroneid.org,PROXY
+HOST-SUFFIX,openvino.ai,PROXY
+HOST-SUFFIX,openvinotoolkit.org,PROXY
+HOST-SUFFIX,ospray.net,PROXY
+HOST-SUFFIX,ospray.org,PROXY
+HOST-SUFFIX,renderingtoolkit.org,PROXY
+HOST-SUFFIX,snap-telemetry.io,PROXY
+HOST-SUFFIX,universalscalablefirmware.org,PROXY

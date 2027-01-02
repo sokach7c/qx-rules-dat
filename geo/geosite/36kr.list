@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/36kr.list
+# Rules: 5 (input=6, pruned=1)
+HOST-SUFFIX,36dianping.com,PROXY
+HOST-SUFFIX,36kr.com,PROXY
+HOST-SUFFIX,36krcdn.com,PROXY
+HOST-SUFFIX,36krcnd.com,PROXY
+HOST-SUFFIX,36linkr.com,PROXY

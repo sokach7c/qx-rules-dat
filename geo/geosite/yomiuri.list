@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yomiuri.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,chuokoron.jp,PROXY
+HOST-SUFFIX,fujinkoron.jp,PROXY
+HOST-SUFFIX,hochi.news,PROXY
+HOST-SUFFIX,ryokoyomiuri.co.jp,PROXY
+HOST-SUFFIX,the-japan-news.com,PROXY
+HOST-SUFFIX,ync.ne.jp,PROXY
+HOST-SUFFIX,yomikyo.or.jp,PROXY
+HOST-SUFFIX,yomilogi.com,PROXY
+HOST-SUFFIX,yomiuri-johkai.co.jp,PROXY
+HOST-SUFFIX,yomiuri-ryokou.co.jp,PROXY
+HOST-SUFFIX,yomiuri-shimbun.pressreader.com,PROXY
+HOST-SUFFIX,yomiuri-systec.co.jp,PROXY
+HOST-SUFFIX,yomiuri.co.jp,PROXY

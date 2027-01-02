@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/headhunter.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,hh.by,PROXY
+HOST-SUFFIX,hh.kz,PROXY
+HOST-SUFFIX,hh.ru,PROXY
+HOST-SUFFIX,hhcdn.ru,PROXY
+HOST-SUFFIX,rabota.by,PROXY
+HOST-SUFFIX,setka.ru,PROXY
+HOST-SUFFIX,talantix.ru,PROXY
+HOST-SUFFIX,zarplata.ru,PROXY

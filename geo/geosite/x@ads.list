@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/x@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ads-twitter.com,PROXY
+HOST,ads-api.twitter.com,PROXY
+HOST,o30969.ingest.us.sentry.io,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/archivetoday.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,archive.fo,PROXY
+HOST-SUFFIX,archive.is,PROXY
+HOST-SUFFIX,archive.li,PROXY
+HOST-SUFFIX,archive.md,PROXY
+HOST-SUFFIX,archive.ph,PROXY
+HOST-SUFFIX,archive.today,PROXY
+HOST-SUFFIX,archive.vn,PROXY

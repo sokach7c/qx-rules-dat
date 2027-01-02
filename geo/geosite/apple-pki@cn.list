@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-pki@cn.list
+# Rules: 8 (input=8, pruned=0)
+HOST,certs-lb.apple.com.akadns.net,PROXY
+HOST,certs.apple.com,PROXY
+HOST,crl-lb.apple.com.akadns.net,PROXY
+HOST,crl.apple.com,PROXY
+HOST,ocsp.apple.com,PROXY
+HOST,ocsp2.apple.com,PROXY
+HOST,valid.apple.com,PROXY
+HOST,valid.origin-apple.com.akadns.net,PROXY

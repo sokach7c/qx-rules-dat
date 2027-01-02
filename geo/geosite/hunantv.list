@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hunantv.list
+# Rules: 7 (input=13, pruned=6)
+HOST-SUFFIX,hifuntv.com,PROXY
+HOST-SUFFIX,hitv.com,PROXY
+HOST-SUFFIX,hnbntv.com,PROXY
+HOST-SUFFIX,hunaniptv.com,PROXY
+HOST-SUFFIX,hunantv.com,PROXY
+HOST-SUFFIX,imgo.tv,PROXY
+HOST-SUFFIX,mgtv.com,PROXY

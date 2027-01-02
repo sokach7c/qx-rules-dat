@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/segmentfault.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,segmentfault.com,PROXY
+HOST-SUFFIX,sifou.com,PROXY

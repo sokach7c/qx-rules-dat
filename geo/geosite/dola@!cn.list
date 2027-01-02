@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dola@!cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,cici.com,PROXY
+HOST-SUFFIX,ciciai.com,PROXY
+HOST-SUFFIX,ciciaicdn.com,PROXY
+HOST-SUFFIX,dola.com,PROXY

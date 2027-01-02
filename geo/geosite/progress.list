@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/progress.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,chef.io,PROXY
+HOST-SUFFIX,getfiddler.com,PROXY
+HOST-SUFFIX,kemptechnologies.com,PROXY
+HOST-SUFFIX,progress.com,PROXY
+HOST-SUFFIX,sharefile.com,PROXY
+HOST-SUFFIX,telerik.com,PROXY

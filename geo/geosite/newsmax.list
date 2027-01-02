@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/newsmax.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,andysparis.com,PROXY
+HOST-SUFFIX,newsmax.com,PROXY
+HOST-SUFFIX,newsmax.in,PROXY
+HOST-SUFFIX,newsmaxtv.com,PROXY

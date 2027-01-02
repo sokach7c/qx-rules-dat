@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/woolite.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,woolite.ca,PROXY
+HOST-SUFFIX,woolite.cn,PROXY
+HOST-SUFFIX,woolite.com,PROXY
+HOST-SUFFIX,woolite.com.cn,PROXY
+HOST-SUFFIX,woolite.pl,PROXY
+HOST-SUFFIX,woolite.us,PROXY
+HOST-SUFFIX,woolitecarpet.com,PROXY

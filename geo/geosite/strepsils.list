@@ -1,0 +1,35 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/strepsils.list
+# Rules: 33 (input=33, pruned=0)
+HOST-SUFFIX,cepacol.ca,PROXY
+HOST-SUFFIX,cepacol.com,PROXY
+HOST-SUFFIX,dobendan.de,PROXY
+HOST-SUFFIX,graneodin.com.mx,PROXY
+HOST-SUFFIX,repsils.no,PROXY
+HOST-SUFFIX,strepsils.at,PROXY
+HOST-SUFFIX,strepsils.ch,PROXY
+HOST-SUFFIX,strepsils.cn,PROXY
+HOST-SUFFIX,strepsils.co.kr,PROXY
+HOST-SUFFIX,strepsils.co.nz,PROXY
+HOST-SUFFIX,strepsils.co.za,PROXY
+HOST-SUFFIX,strepsils.com.ar,PROXY
+HOST-SUFFIX,strepsils.com.au,PROXY
+HOST-SUFFIX,strepsils.com.br,PROXY
+HOST-SUFFIX,strepsils.com.cn,PROXY
+HOST-SUFFIX,strepsils.com.co,PROXY
+HOST-SUFFIX,strepsils.com.hk,PROXY
+HOST-SUFFIX,strepsils.com.ph,PROXY
+HOST-SUFFIX,strepsils.com.tw,PROXY
+HOST-SUFFIX,strepsils.es,PROXY
+HOST-SUFFIX,strepsils.fi,PROXY
+HOST-SUFFIX,strepsils.fr,PROXY
+HOST-SUFFIX,strepsils.hr,PROXY
+HOST-SUFFIX,strepsils.hu,PROXY
+HOST-SUFFIX,strepsils.ie,PROXY
+HOST-SUFFIX,strepsils.net,PROXY
+HOST-SUFFIX,strepsils.pl,PROXY
+HOST-SUFFIX,strepsils.pt,PROXY
+HOST-SUFFIX,strepsils.ro,PROXY
+HOST-SUFFIX,strepsils.ru,PROXY
+HOST-SUFFIX,strepsils.si,PROXY
+HOST-SUFFIX,strepsils.us,PROXY
+HOST-SUFFIX,strepsilsarabia.com,PROXY

@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/stripe.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,link.com,PROXY
+HOST-SUFFIX,stripe-terminal-local-reader.net,PROXY
+HOST-SUFFIX,stripe.com,PROXY
+HOST-SUFFIX,stripe.dev,PROXY
+HOST-SUFFIX,stripe.events,PROXY
+HOST-SUFFIX,stripe.global,PROXY
+HOST-SUFFIX,stripe.network,PROXY
+HOST-SUFFIX,stripecdn.com,PROXY

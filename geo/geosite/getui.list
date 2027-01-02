@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/getui.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,gepush.com,PROXY
+HOST-SUFFIX,getui.cn,PROXY
+HOST-SUFFIX,getui.com,PROXY
+HOST-SUFFIX,getui.net,PROXY
+HOST-SUFFIX,igehuo.com,PROXY
+HOST-SUFFIX,igetui.com,PROXY
+HOST-SUFFIX,igexin.com,PROXY

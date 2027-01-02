@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tesla@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,tesla.cn,PROXY
+HOST-SUFFIX,tesla.com.cn,PROXY
+HOST-SUFFIX,teslamotors.cn,PROXY
+HOST-SUFFIX,teslamotors.com.cn,PROXY

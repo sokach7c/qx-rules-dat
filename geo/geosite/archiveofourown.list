@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/archiveofourown.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ao3.org,PROXY
+HOST-SUFFIX,archiveofourown.com,PROXY
+HOST-SUFFIX,archiveofourown.net,PROXY
+HOST-SUFFIX,archiveofourown.org,PROXY

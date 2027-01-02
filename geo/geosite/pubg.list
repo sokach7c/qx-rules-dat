@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pubg.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,kraftonde.com,PROXY
+HOST-SUFFIX,playbattlegrounds.com,PROXY
+HOST-SUFFIX,pubg.com,PROXY
+HOST,pubg1.battleye.com,PROXY

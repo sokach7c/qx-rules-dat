@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/udn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,udn.com,PROXY
+HOST-SUFFIX,udn.com.tw,PROXY
+HOST-SUFFIX,udndata.com,PROXY
+HOST-SUFFIX,udnfunlife.com,PROXY

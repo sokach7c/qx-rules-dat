@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/konami.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,573.jp,PROXY
+HOST-SUFFIX,kgisystems.com,PROXY
+HOST-SUFFIX,kiwi.jp,PROXY
+HOST-SUFFIX,konami-igaming.online,PROXY
+HOST-SUFFIX,konami.co.jp,PROXY
+HOST-SUFFIX,konami.com,PROXY
+HOST-SUFFIX,konami.net,PROXY
+HOST-SUFFIX,konami.org,PROXY
+HOST-SUFFIX,konamicrossmedia.com,PROXY
+HOST-SUFFIX,konamigaming.com,PROXY
+HOST-SUFFIX,konamigaming.net,PROXY
+HOST-SUFFIX,konamigaming.online,PROXY
+HOST-SUFFIX,konamionline.com,PROXY
+HOST-SUFFIX,konamiopen.jp,PROXY
+HOST-SUFFIX,konamisportsclub.jp,PROXY
+HOST-SUFFIX,konamistyle.jp,PROXY
+HOST-SUFFIX,resella.jp,PROXY
+HOST-SUFFIX,resellablue.com,PROXY
+HOST-SUFFIX,yugioh-card.com,PROXY

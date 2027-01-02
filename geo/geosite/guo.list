@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/guo.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,g-tvapp.com,PROXY
+HOST-SUFFIX,gclubs.com,PROXY
+HOST-SUFFIX,gettr.com,PROXY
+HOST-SUFFIX,gfashion.com,PROXY
+HOST-SUFFIX,gnews.org,PROXY
+HOST-SUFFIX,gtv.org,PROXY
+HOST-SUFFIX,gtv1.org,PROXY
+HOST-SUFFIX,gtvmediagroupfairfund.com,PROXY
+HOST-SUFFIX,guo.media,PROXY
+HOST-SUFFIX,gwiki.net,PROXY
+HOST-SUFFIX,gwins.org,PROXY
+HOST-SUFFIX,himalaya.exchange,PROXY
+HOST-SUFFIX,hpayshop.com,PROXY
+HOST-SUFFIX,nfsc.global,PROXY
+HOST-SUFFIX,nfscdict.com,PROXY
+HOST-SUFFIX,nfscofficial.com,PROXY
+HOST-SUFFIX,rexcha.com,PROXY
+HOST-SUFFIX,rolfoundation.org,PROXY
+HOST-SUFFIX,rolsociety.org,PROXY
+HOST-SUFFIX,yiqiedoushiganggangkaishi.org,PROXY
+HOST,himalaya-exchange.zendesk.com,PROXY

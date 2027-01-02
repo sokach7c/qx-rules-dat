@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pccw.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,1010.com.hk,PROXY
+HOST-SUFFIX,esmarthealth.com,PROXY
+HOST-SUFFIX,hkcsl.com,PROXY
+HOST-SUFFIX,hkt,PROXY
+HOST-SUFFIX,hkt-enterprise.com,PROXY
+HOST-SUFFIX,hkt-eye.com,PROXY
+HOST-SUFFIX,hkt.com,PROXY
+HOST-SUFFIX,hkteducation.com,PROXY
+HOST-SUFFIX,hktpremier.com,PROXY
+HOST-SUFFIX,hktshop.com,PROXY
+HOST-SUFFIX,moov.hk,PROXY
+HOST-SUFFIX,netvigator.com,PROXY
+HOST-SUFFIX,now-ashare.com,PROXY
+HOST-SUFFIX,now-tv.com,PROXY
+HOST-SUFFIX,now.com,PROXY
+HOST-SUFFIX,now.com.hk,PROXY
+HOST-SUFFIX,nowe.com,PROXY
+HOST-SUFFIX,nowe.hk,PROXY
+HOST-SUFFIX,pccw,PROXY
+HOST-SUFFIX,pccw.com,PROXY
+HOST-SUFFIX,pccwglobal.com,PROXY
+HOST-SUFFIX,pccwsolutions.com,PROXY
+HOST-SUFFIX,theclub.com.hk,PROXY
+HOST-SUFFIX,uhub.com,PROXY
+HOST-SUFFIX,viu.com,PROXY
+HOST-SUFFIX,viu.tv,PROXY
+HOST,d1k2us671qcoau.cloudfront.net,PROXY
+HOST,d2anahhhmp1ffz.cloudfront.net,PROXY
+HOST,dfp6rglgjqszk.cloudfront.net,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unitychina.list
+# Rules: 4 (input=9, pruned=5)
+HOST-SUFFIX,u3d.cn,PROXY
+HOST-SUFFIX,unity.cn,PROXY
+HOST-SUFFIX,unity3dcloud.cn,PROXY
+HOST-SUFFIX,unitychina.cn,PROXY

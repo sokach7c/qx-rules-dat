@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-olympiad-in-informatics.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,51nod.com,PROXY
+HOST-SUFFIX,acwing.com,PROXY
+HOST-SUFFIX,adacpp.com,PROXY
+HOST-SUFFIX,hihocoder.com,PROXY
+HOST-SUFFIX,jisuanke.com,PROXY
+HOST-SUFFIX,kidsccshow.com,PROXY
+HOST-SUFFIX,leetcode-cn.com,PROXY
+HOST-SUFFIX,leetcode.cn,PROXY
+HOST-SUFFIX,lingkou.cn,PROXY
+HOST-SUFFIX,lingkou.com,PROXY
+HOST-SUFFIX,lingkou.xyz,PROXY
+HOST-SUFFIX,luogu.com.cn,PROXY
+HOST-SUFFIX,oi-wiki.com,PROXY
+HOST-SUFFIX,openjudge.cn,PROXY
+HOST-SUFFIX,rqnoj.cn,PROXY
+HOST-SUFFIX,uoj.ac,PROXY
+HOST-SUFFIX,vijos.org,PROXY
+HOST-SUFFIX,xmoj.tech,PROXY
+HOST-SUFFIX,yundouxueyuan.com,PROXY

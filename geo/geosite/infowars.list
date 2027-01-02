@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/infowars.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,banned.video,PROXY
+HOST-SUFFIX,infowars.com,PROXY
+HOST-SUFFIX,infowarsmedia.com,PROXY

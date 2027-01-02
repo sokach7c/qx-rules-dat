@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qt.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,qt-project.org,PROXY
+HOST-SUFFIX,qt.io,PROXY

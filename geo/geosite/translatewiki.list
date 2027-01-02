@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/translatewiki.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,translatewiki.net,PROXY
+HOST-SUFFIX,translatewiki.org,PROXY

@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/uc.list
+# Rules: 7 (input=9, pruned=2)
+HOST-SUFFIX,open-uc.cn,PROXY
+HOST-SUFFIX,uc-engine.cn,PROXY
+HOST-SUFFIX,uc.cn,PROXY
+HOST-SUFFIX,uc123.com,PROXY
+HOST-SUFFIX,ucfly.com,PROXY
+HOST-SUFFIX,ucweb.com,PROXY
+HOST-SUFFIX,uczzd.cn,PROXY

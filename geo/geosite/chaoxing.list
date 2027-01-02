@@ -1,0 +1,37 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chaoxing.list
+# Rules: 35 (input=35, pruned=0)
+HOST-SUFFIX,16q.cn,PROXY
+HOST-SUFFIX,5read.com,PROXY
+HOST-SUFFIX,aichaoxing.com,PROXY
+HOST-SUFFIX,chaoxing.cc,PROXY
+HOST-SUFFIX,chaoxing.com,PROXY
+HOST-SUFFIX,chaoxingv.com,PROXY
+HOST-SUFFIX,cldisk.com,PROXY
+HOST-SUFFIX,cxbiji.com,PROXY
+HOST-SUFFIX,dayainfo.com,PROXY
+HOST-SUFFIX,hongbo100.com,PROXY
+HOST-SUFFIX,lnlib.net,PROXY
+HOST-SUFFIX,mndqlib.net,PROXY
+HOST-SUFFIX,mti100.com,PROXY
+HOST-SUFFIX,nihaoafrica.org,PROXY
+HOST-SUFFIX,nihaorwanda.cn,PROXY
+HOST-SUFFIX,sslawy.com,PROXY
+HOST-SUFFIX,sslibrary.com,PROXY
+HOST-SUFFIX,ssreader.cn,PROXY
+HOST-SUFFIX,ssreader.com.cn,PROXY
+HOST-SUFFIX,ssvideo.cn,PROXY
+HOST-SUFFIX,ssvideo.com.cn,PROXY
+HOST-SUFFIX,study360.com.cn,PROXY
+HOST-SUFFIX,superlib.com,PROXY
+HOST-SUFFIX,superlib.net,PROXY
+HOST-SUFFIX,uonline-sh.com,PROXY
+HOST-SUFFIX,uonline-sh.net,PROXY
+HOST-SUFFIX,xuexi365.com,PROXY
+HOST-SUFFIX,xuexi365.com.cn,PROXY
+HOST-SUFFIX,xuexi365.net,PROXY
+HOST-SUFFIX,xuexitong.com,PROXY
+HOST-SUFFIX,xxtmail.com,PROXY
+HOST-SUFFIX,ylike.net,PROXY
+HOST-SUFFIX,zaifan.com,PROXY
+HOST-SUFFIX,zaifan.com.cn,PROXY
+HOST-SUFFIX,zhihang100.com,PROXY

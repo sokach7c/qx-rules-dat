@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/acer.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,acer-group.com,PROXY
+HOST-SUFFIX,acer.com,PROXY
+HOST-SUFFIX,acer.com.cn,PROXY

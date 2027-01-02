@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kinopoisk.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,kinopoisk-ru.clstorage.net,PROXY
+HOST-SUFFIX,kinopoisk.ru,PROXY
+HOST-SUFFIX,kp.yandex.net,PROXY
+HOST,kp-config-smart-tv.akamaized.net,PROXY
+HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,PROXY

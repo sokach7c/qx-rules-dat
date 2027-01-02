@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zoho.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,zoho.com,PROXY
+HOST-SUFFIX,zoho.com.au,PROXY
+HOST-SUFFIX,zoho.eu,PROXY
+HOST-SUFFIX,zoho.in,PROXY
+HOST-SUFFIX,zohocdn.com,PROXY
+HOST-SUFFIX,zohomeetups.com,PROXY
+HOST-SUFFIX,zohomerchandise.com,PROXY
+HOST-SUFFIX,zohopublic.com,PROXY
+HOST-SUFFIX,zohoschools.com,PROXY
+HOST-SUFFIX,zohostatic.com,PROXY
+HOST-SUFFIX,zohostatic.in,PROXY
+HOST-SUFFIX,zohouniversity.com,PROXY
+HOST-SUFFIX,zohowebstatic.com,PROXY

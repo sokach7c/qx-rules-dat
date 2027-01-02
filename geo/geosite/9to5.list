@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/9to5.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,9to5google.com,PROXY
+HOST-SUFFIX,9to5mac.com,PROXY
+HOST-SUFFIX,9to5terminal.com,PROXY
+HOST-SUFFIX,9to5toys.com,PROXY
+HOST-SUFFIX,dronedj.com,PROXY
+HOST-SUFFIX,electrek.co,PROXY
+HOST-SUFFIX,spaceexplored.com,PROXY

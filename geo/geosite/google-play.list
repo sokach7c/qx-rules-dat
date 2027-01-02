@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/google-play.list
+# Rules: 7 (input=8, pruned=1)
+HOST-SUFFIX,googleplay.com,PROXY
+HOST-SUFFIX,play-fe.googleapis.com,PROXY
+HOST-SUFFIX,play-games.googleusercontent.com,PROXY
+HOST-SUFFIX,play-lh.googleusercontent.com,PROXY
+HOST-SUFFIX,play.google.com,PROXY
+HOST-SUFFIX,play.googleapis.com,PROXY
+HOST-SUFFIX,xn--ngstr-lra8j.com,PROXY

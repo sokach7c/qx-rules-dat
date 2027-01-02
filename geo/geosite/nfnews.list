@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nfnews.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,infzm.com,PROXY
+HOST-SUFFIX,nfncb.cn,PROXY
+HOST-SUFFIX,nfnews.com,PROXY
+HOST-SUFFIX,nfpeople.com,PROXY
+HOST-SUFFIX,nfzmy.com,PROXY
+HOST-SUFFIX,oeeee.com,PROXY
+HOST-SUFFIX,southcn.com,PROXY

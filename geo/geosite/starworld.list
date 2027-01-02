@@ -1,0 +1,27 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/starworld.list
+# Rules: 25 (input=25, pruned=0)
+HOST-SUFFIX,360-api.cn,PROXY
+HOST-SUFFIX,360-g.cn,PROXY
+HOST-SUFFIX,360-g.net,PROXY
+HOST-SUFFIX,360-game.net,PROXY
+HOST-SUFFIX,360pay.cn,PROXY
+HOST-SUFFIX,360sjyh.cn,PROXY
+HOST-SUFFIX,gamepack.cn,PROXY
+HOST-SUFFIX,qftexpay.cn,PROXY
+HOST-SUFFIX,qikoo.com,PROXY
+HOST-SUFFIX,qiku.com,PROXY
+HOST-SUFFIX,qikucdn.com,PROXY
+HOST-SUFFIX,starworldgames.com,PROXY
+HOST-SUFFIX,theworld.cn,PROXY
+HOST-SUFFIX,warsaga.cn,PROXY
+HOST-SUFFIX,wggames.cn,PROXY
+HOST-SUFFIX,worldofship.cn,PROXY
+HOST-SUFFIX,worldoftank.cn,PROXY
+HOST-SUFFIX,worldoftanks.cn,PROXY
+HOST-SUFFIX,worldoftanks.com.cn,PROXY
+HOST-SUFFIX,wotgame.cn,PROXY
+HOST-SUFFIX,wowsgame.cn,PROXY
+HOST-SUFFIX,woxihuan.com,PROXY
+HOST-SUFFIX,wztsy.cn,PROXY
+HOST-SUFFIX,wztsy.com,PROXY
+HOST-SUFFIX,yiwanzhushou.com,PROXY

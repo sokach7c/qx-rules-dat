@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sokolov.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,sokolov.io,PROXY
+HOST-SUFFIX,sokolov.ru,PROXY

@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mindbox@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST,sentry.mindbox.ru,PROXY
+HOST,sentry.popmechanic.ru,PROXY

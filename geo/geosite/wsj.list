@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wsj.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,careerjournal.com,PROXY
+HOST-SUFFIX,collegejournal.com,PROXY
+HOST-SUFFIX,getwsj.com,PROXY
+HOST-SUFFIX,opinionjournal.com,PROXY
+HOST-SUFFIX,realestatejournal.com,PROXY
+HOST-SUFFIX,startupjournal.com,PROXY
+HOST-SUFFIX,wsj.com,PROXY
+HOST-SUFFIX,wsj.jobs,PROXY
+HOST-SUFFIX,wsj.net,PROXY
+HOST-SUFFIX,wsjmediakit.com,PROXY
+HOST-SUFFIX,wsjplus.com,PROXY
+HOST-SUFFIX,wsjshop.com,PROXY
+HOST-SUFFIX,wsjwine.com,PROXY

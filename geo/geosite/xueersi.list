@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xueersi.list
+# Rules: 15 (input=15, pruned=0)
+HOST-SUFFIX,100tal.com,PROXY
+HOST-SUFFIX,aoshu.com,PROXY
+HOST-SUFFIX,eduu.com,PROXY
+HOST-SUFFIX,eduuu.com,PROXY
+HOST-SUFFIX,gaokao.com,PROXY
+HOST-SUFFIX,kmf.com,PROXY
+HOST-SUFFIX,muchong.com,PROXY
+HOST-SUFFIX,speiyou.com,PROXY
+HOST-SUFFIX,tal.com,PROXY
+HOST-SUFFIX,xesimg.com,PROXY
+HOST-SUFFIX,xmcimg.com,PROXY
+HOST-SUFFIX,xueersi.com,PROXY
+HOST-SUFFIX,youjiao.com,PROXY
+HOST-SUFFIX,zhongkao.com,PROXY
+HOST-SUFFIX,zuowen.com,PROXY

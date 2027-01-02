@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rostelecom.list
+# Rules: 12 (input=13, pruned=1)
+HOST-SUFFIX,azbukainterneta.ru,PROXY
+HOST-SUFFIX,more.tv,PROXY
+HOST-SUFFIX,o7.com,PROXY
+HOST-SUFFIX,onlime.ru,PROXY
+HOST-SUFFIX,restream-media.net,PROXY
+HOST-SUFFIX,restream.ru,PROXY
+HOST-SUFFIX,rostelecom-rb.ru,PROXY
+HOST-SUFFIX,rostelecom.ru,PROXY
+HOST-SUFFIX,rt.ru,PROXY
+HOST-SUFFIX,wink.am,PROXY
+HOST-SUFFIX,wink.ru,PROXY
+HOST-SUFFIX,xn--e1aapchhekkk.xn--p1ai,PROXY

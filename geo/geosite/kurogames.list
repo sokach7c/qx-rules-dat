@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kurogames.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,aki-game.com,PROXY
+HOST-SUFFIX,aki-game.net,PROXY
+HOST-SUFFIX,aki-game2.com,PROXY
+HOST-SUFFIX,aki-game2.net,PROXY
+HOST-SUFFIX,kurobbs.com,PROXY
+HOST-SUFFIX,kurogame-service.com,PROXY
+HOST-SUFFIX,kurogame.com,PROXY
+HOST-SUFFIX,kurogame.net,PROXY
+HOST-SUFFIX,kurogame.xyz,PROXY
+HOST-SUFFIX,kurogames-ads.com,PROXY
+HOST-SUFFIX,kurogames.com,PROXY
+HOST-SUFFIX,kurogames.net,PROXY
+HOST-SUFFIX,wutheringwaves.cn,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/okjike.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,jike.city,PROXY
+HOST-SUFFIX,jikecdn.com,PROXY
+HOST-SUFFIX,okjike.com,PROXY
+HOST-SUFFIX,okjk.co,PROXY
+HOST-SUFFIX,ruguoapp.com,PROXY

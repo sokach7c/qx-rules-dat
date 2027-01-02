@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/auxgroup@!cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,aufit-air.com,PROXY
+HOST-SUFFIX,aux-global.com,PROXY
+HOST-SUFFIX,auxair.com,PROXY
+HOST-SUFFIX,auxcac.cn,PROXY
+HOST-SUFFIX,auxsmart.com,PROXY
+HOST-SUFFIX,sanxingelectric.com,PROXY
+HOST-SUFFIX,shinflow.com,PROXY

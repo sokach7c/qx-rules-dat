@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/firebase@telemetry.list
+# Rules: 5 (input=5, pruned=0)
+HOST,crashlyticsreports-pa.googleapis.com,PROXY
+HOST,firebase-settings.crashlytics.com,PROXY
+HOST,firebaselogging-pa.googleapis.com,PROXY
+HOST,firebaselogging.googleapis.com,PROXY
+HOST,update.crashlytics.com,PROXY

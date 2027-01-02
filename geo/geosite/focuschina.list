@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/focuschina.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,focuschina.com,PROXY
+HOST-SUFFIX,made-in-china.com,PROXY
+HOST-SUFFIX,micstatic.com,PROXY
+HOST-SUFFIX,trademessenger.com,PROXY
+HOST-SUFFIX,vemic.com,PROXY

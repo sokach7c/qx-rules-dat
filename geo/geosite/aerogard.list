@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/aerogard.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,aerogard.com.au,PROXY
+HOST-SUFFIX,aerogard.com.cn,PROXY
+HOST-SUFFIX,aerogardcn.com,PROXY

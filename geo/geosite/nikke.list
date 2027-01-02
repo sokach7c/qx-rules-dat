@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nikke.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,nikke-de.com,PROXY
+HOST-SUFFIX,nikke-en.com,PROXY
+HOST-SUFFIX,nikke-fr.com,PROXY
+HOST-SUFFIX,nikke-jp.com,PROXY
+HOST-SUFFIX,nikke-kr.com,PROXY
+HOST-SUFFIX,nikke-sea.com,PROXY

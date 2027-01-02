@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/carrotquest@ads.list
+# Rules: 11 (input=11, pruned=0)
+HOST,api-eu.carrotquest.app,PROXY
+HOST,api-eu.carrotquest.io,PROXY
+HOST,api-ru.carrotquest.app,PROXY
+HOST,api-ru.carrotquest.io,PROXY
+HOST,api-secure.carrotquest.app,PROXY
+HOST,api-secure.carrottrack.app,PROXY
+HOST,api.carrotquest.app,PROXY
+HOST,api.carrotquest.io,PROXY
+HOST,api.carrottrack.app,PROXY
+HOST,api.dashly.app,PROXY
+HOST,api.dashlytrack.app,PROXY

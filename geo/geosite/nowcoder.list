@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nowcoder.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,newcoder.com,PROXY
+HOST-SUFFIX,nowcoder.com,PROXY
+HOST-SUFFIX,nowcoder.net,PROXY
+HOST-SUFFIX,nowcoder.org,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/unity.list
+# Rules: 3 (input=11, pruned=8)
+HOST-SUFFIX,unity.com,PROXY
+HOST-SUFFIX,unity3d.com,PROXY
+HOST-SUFFIX,vivox.com,PROXY

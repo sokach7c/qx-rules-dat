@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fontshop.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,fontbook.com,PROXY
+HOST-SUFFIX,fontshop.com,PROXY
+HOST-SUFFIX,fstopimages.com,PROXY
+HOST,fontshop-prod-responsive-images.s3.amazonaws.com,PROXY

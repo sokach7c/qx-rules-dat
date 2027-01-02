@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/madshi.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,madshi.net,PROXY
+HOST-SUFFIX,madvr.com,PROXY
+HOST-SUFFIX,madvr.net,PROXY
+HOST-SUFFIX,madvrlabs.llc,PROXY

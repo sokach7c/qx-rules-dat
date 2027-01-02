@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/emojipedia.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,emojipedia.org,PROXY
+HOST-SUFFIX,worldemojiawards.com,PROXY
+HOST-SUFFIX,worldemojiday.com,PROXY
+HOST-SUFFIX,xn--yt8h.la,PROXY

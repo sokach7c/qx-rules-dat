@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sankei.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,business-i.jp,PROXY
+HOST-SUFFIX,ign.jp,PROXY
+HOST-SUFFIX,innovations-i.com,PROXY
+HOST-SUFFIX,ironna.jp,PROXY
+HOST-SUFFIX,iza.ne.jp,PROXY
+HOST-SUFFIX,japan-forward.com,PROXY
+HOST-SUFFIX,keiba.net,PROXY
+HOST-SUFFIX,knowswho.co.jp,PROXY
+HOST-SUFFIX,metropolitana.tokyo,PROXY
+HOST-SUFFIX,mostly.jp,PROXY
+HOST-SUFFIX,sankei-ad-info.com,PROXY
+HOST-SUFFIX,sankei-ad.net,PROXY
+HOST-SUFFIX,sankei-books.co.jp,PROXY
+HOST-SUFFIX,sankei-call.jp,PROXY
+HOST-SUFFIX,sankei-digital.co.jp,PROXY
+HOST-SUFFIX,sankei-eiga.co.jp,PROXY
+HOST-SUFFIX,sankei-kaihatsu.co.jp,PROXY
+HOST-SUFFIX,sankei-kurashi.com,PROXY
+HOST-SUFFIX,sankei-shougakukai.jp,PROXY
+HOST-SUFFIX,sankei-tours.com,PROXY
+HOST-SUFFIX,sankei.co.jp,PROXY
+HOST-SUFFIX,sankei.com,PROXY
+HOST-SUFFIX,sankei.jp,PROXY
+HOST-SUFFIX,sankeibiz.jp,PROXY
+HOST-SUFFIX,sankeishop.jp,PROXY
+HOST-SUFFIX,sanspo.com,PROXY
+HOST-SUFFIX,seasidestory.tokyo,PROXY
+HOST-SUFFIX,seiron-sankei.com,PROXY
+HOST-SUFFIX,tvnaviweb.jp,PROXY
+HOST-SUFFIX,zakzak.co.jp,PROXY

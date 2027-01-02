@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/projectpoi.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,poi.icu,PROXY
+HOST-SUFFIX,poi6.net,PROXY
+HOST-SUFFIX,poihub.com,PROXY
+HOST-SUFFIX,project-poi.com,PROXY

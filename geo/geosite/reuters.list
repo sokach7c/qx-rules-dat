@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/reuters.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,reut.rs,PROXY
+HOST-SUFFIX,reuters.com,PROXY
+HOST-SUFFIX,reuters.tv,PROXY
+HOST-SUFFIX,reutersmedia.net,PROXY

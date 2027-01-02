@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hpe.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,greenlakeaas.com,PROXY
+HOST-SUFFIX,greenlakehybridcloud.com,PROXY
+HOST-SUFFIX,hewlett-packard.asia,PROXY
+HOST-SUFFIX,hewlett-packard.ch,PROXY
+HOST-SUFFIX,hewlett-packard.co,PROXY
+HOST-SUFFIX,hewlett-packard.co.il,PROXY
+HOST-SUFFIX,hewlett-packard.co.uk,PROXY
+HOST-SUFFIX,hewlett-packard.com.cn,PROXY
+HOST-SUFFIX,hewlett-packard.com.mx,PROXY
+HOST-SUFFIX,hewlett-packard.com.sg,PROXY
+HOST-SUFFIX,hewlett-packard.jp,PROXY
+HOST-SUFFIX,hewlett-packard.mobi,PROXY
+HOST-SUFFIX,hewlettpackard.enterprises,PROXY
+HOST-SUFFIX,hpe.com,PROXY
+HOST-SUFFIX,hpecyber.com,PROXY
+HOST,hpefonts.s3.amazonaws.com,PROXY

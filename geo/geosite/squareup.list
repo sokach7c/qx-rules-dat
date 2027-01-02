@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/squareup.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,cash.app,PROXY
+HOST-SUFFIX,cashbycashapp.com,PROXY
+HOST-SUFFIX,gosq.co,PROXY
+HOST-SUFFIX,gosq.com,PROXY
+HOST-SUFFIX,issquaredown.com,PROXY
+HOST-SUFFIX,issquareup.com,PROXY
+HOST-SUFFIX,mkt.com,PROXY
+HOST-SUFFIX,sellercommunity.com,PROXY
+HOST-SUFFIX,squarecapital.com,PROXY
+HOST-SUFFIX,squarecdn.com,PROXY
+HOST-SUFFIX,squarecloudservices.com,PROXY
+HOST-SUFFIX,squareup.com,PROXY

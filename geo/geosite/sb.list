@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sb.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,dns.sb,PROXY
+HOST-SUFFIX,ip.gs,PROXY
+HOST-SUFFIX,ip.sb,PROXY
+HOST-SUFFIX,loli.net,PROXY
+HOST-SUFFIX,sb.sb,PROXY
+HOST-SUFFIX,sm.ms,PROXY
+HOST-SUFFIX,u.nu,PROXY
+HOST-SUFFIX,www.sb,PROXY

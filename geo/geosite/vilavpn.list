@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/vilavpn.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,vilavpn.com,PROXY
+HOST-SUFFIX,vilavpn.xyz,PROXY
+HOST-SUFFIX,vilavpn1.xyz,PROXY
+HOST-SUFFIX,vilavpn2.xyz,PROXY
+HOST-SUFFIX,vilavpn3.xyz,PROXY
+HOST-SUFFIX,vilavpn4.xyz,PROXY
+HOST-SUFFIX,vilavpn5.xyz,PROXY
+HOST-SUFFIX,vilavpn6.xyz,PROXY
+HOST-SUFFIX,vilavpn7.xyz,PROXY

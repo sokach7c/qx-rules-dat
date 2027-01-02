@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/rutube.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,rtbcdn.ru,PROXY
+HOST-SUFFIX,rutube.ru,PROXY
+HOST-SUFFIX,rutube.sport,PROXY
+HOST-SUFFIX,rutubelist.ru,PROXY

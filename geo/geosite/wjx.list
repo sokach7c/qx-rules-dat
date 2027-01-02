@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wjx.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,sojump.com,PROXY
+HOST-SUFFIX,wjx.cn,PROXY
+HOST-SUFFIX,wjx.com,PROXY
+HOST-SUFFIX,wjx.top,PROXY

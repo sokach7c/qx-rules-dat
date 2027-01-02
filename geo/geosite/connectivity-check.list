@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/connectivity-check.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,captive.apple.com,PROXY
+HOST-SUFFIX,cp.cloudflare.com,PROXY
+HOST-SUFFIX,detectportal.firefox.com,PROXY
+HOST-SUFFIX,firefox-portal-detection.com,PROXY
+HOST-SUFFIX,ipv6check-http.steamserver.net,PROXY
+HOST-SUFFIX,ipv6check-udp.steamserver.net,PROXY
+HOST-SUFFIX,kuketz.de,PROXY
+HOST-SUFFIX,msftconnecttest.com,PROXY
+HOST-SUFFIX,msftncsi.com,PROXY
+HOST-SUFFIX,network-test.debian.org,PROXY
+HOST-SUFFIX,test.steampowered.com,PROXY
+HOST,conn1.oppomobile.com,PROXY
+HOST,conn2.oppomobile.com,PROXY
+HOST,connect.rom.miui.com,PROXY
+HOST,connectivity-check.ubuntu.com,PROXY
+HOST,connectivity.samsung.com.cn,PROXY
+HOST,connectivitycheck.gstatic.com,PROXY
+HOST,connectivitycheck.platform.hicloud.com,PROXY
+HOST,connectivitycheck.platform.hihonorcloud.com,PROXY
+HOST,edge-http.microsoft.com,PROXY
+HOST,networkcheck.kde.org,PROXY
+HOST,nmcheck.gnome.org,PROXY
+HOST,ping.archlinux.org,PROXY
+HOST,redirect.archlinux.org,PROXY
+HOST,wifi.vivo.com.cn,PROXY
+HOST,www.gstatic.com,PROXY
+HOST,www.qualcomm.cn,PROXY
+HOST,www.qualcomm.com,PROXY

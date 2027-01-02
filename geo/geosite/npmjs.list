@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/npmjs.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,npm.community,PROXY
+HOST-SUFFIX,npmjs.com,PROXY
+HOST-SUFFIX,npmjs.org,PROXY

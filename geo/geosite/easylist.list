@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/easylist.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,easylist.to,PROXY
+HOST-SUFFIX,lanik.us,PROXY

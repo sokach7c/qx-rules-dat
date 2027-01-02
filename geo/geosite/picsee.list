@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/picsee.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,pics.ee,PROXY
+HOST-SUFFIX,picsee.co,PROXY
+HOST-SUFFIX,picsee.pro,PROXY
+HOST-SUFFIX,pise.pw,PROXY
+HOST-SUFFIX,pros.ee,PROXY
+HOST-SUFFIX,pse.is,PROXY

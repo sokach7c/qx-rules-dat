@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/okko.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,okko.sport,PROXY
+HOST-SUFFIX,okko.tv,PROXY
+HOST-SUFFIX,okkoapi.tv,PROXY
+HOST-SUFFIX,playfamily.ru,PROXY

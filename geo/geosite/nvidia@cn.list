@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nvidia@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,geforce.cn,PROXY
+HOST-SUFFIX,gputechconf.cn,PROXY
+HOST-SUFFIX,nvidia.cn,PROXY
+HOST,cn.download.nvidia.com,PROXY

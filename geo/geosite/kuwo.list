@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kuwo.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,koowo.cn,PROXY
+HOST-SUFFIX,koowo.com,PROXY
+HOST-SUFFIX,kuwo.cn,PROXY

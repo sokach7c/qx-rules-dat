@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gucci.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,chimeforchange.org,PROXY
+HOST-SUFFIX,gucci,PROXY
+HOST-SUFFIX,gucci.cn,PROXY
+HOST-SUFFIX,gucci.com,PROXY
+HOST-SUFFIX,guccimuseo.com,PROXY
+HOST-SUFFIX,guccitimeless.com,PROXY
+HOST-SUFFIX,regiongold.com,PROXY

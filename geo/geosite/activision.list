@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/activision.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,activision.com,PROXY
+HOST-SUFFIX,callofduty.com,PROXY
+HOST-SUFFIX,callofdutyendowment.com,PROXY
+HOST-SUFFIX,callofdutyendowment.org,PROXY
+HOST-SUFFIX,callofdutyleague.com,PROXY
+HOST-SUFFIX,callofdutymobile.com,PROXY
+HOST-SUFFIX,crashbandicoot.com,PROXY
+HOST-SUFFIX,demonware.net,PROXY
+HOST-SUFFIX,highmoonstudios.com,PROXY
+HOST-SUFFIX,infinityward.com,PROXY
+HOST-SUFFIX,ravensoftware.com,PROXY
+HOST-SUFFIX,sekirothegame.com,PROXY
+HOST-SUFFIX,sierragames.com,PROXY
+HOST-SUFFIX,skylanders.com,PROXY
+HOST-SUFFIX,sledgehammergames.com,PROXY
+HOST-SUFFIX,solidstate.com,PROXY
+HOST-SUFFIX,spyrothedragon.com,PROXY
+HOST-SUFFIX,tonyhawk.com,PROXY
+HOST-SUFFIX,tonyhawkthegame.com,PROXY
+HOST-SUFFIX,treyarch.com,PROXY
+HOST-SUFFIX,worldseriesofwarzone.com,PROXY

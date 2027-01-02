@@ -1,0 +1,35 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/anexia.list
+# Rules: 33 (input=33, pruned=0)
+HOST-SUFFIX,anexia-engine.com,PROXY
+HOST-SUFFIX,anexia-it.com,PROXY
+HOST-SUFFIX,anexia.at,PROXY
+HOST-SUFFIX,anexia.com,PROXY
+HOST-SUFFIX,bestsrv.de,PROXY
+HOST-SUFFIX,customercontrolpanel.de,PROXY
+HOST-SUFFIX,dnsserver1.de,PROXY
+HOST-SUFFIX,dnsserver2.de,PROXY
+HOST-SUFFIX,fifthns.com,PROXY
+HOST-SUFFIX,firstns.cc,PROXY
+HOST-SUFFIX,fourthns.systems,PROXY
+HOST-SUFFIX,goodsrv.de,PROXY
+HOST-SUFFIX,happysrv.de,PROXY
+HOST-SUFFIX,hotsrv.de,PROXY
+HOST-SUFFIX,luckysrv.de,PROXY
+HOST-SUFFIX,megasrv.de,PROXY
+HOST-SUFFIX,netcup-news.de,PROXY
+HOST-SUFFIX,netcup-sonderangebote.de,PROXY
+HOST-SUFFIX,netcup-wiki.de,PROXY
+HOST-SUFFIX,netcup.cafe,PROXY
+HOST-SUFFIX,netcup.com,PROXY
+HOST-SUFFIX,netcup.de,PROXY
+HOST-SUFFIX,netcup.eu,PROXY
+HOST-SUFFIX,netcup.net,PROXY
+HOST-SUFFIX,nicesrv.de,PROXY
+HOST-SUFFIX,powersrv.de,PROXY
+HOST-SUFFIX,quicksrv.de,PROXY
+HOST-SUFFIX,secondns.at,PROXY
+HOST-SUFFIX,servercontrolpanel.de,PROXY
+HOST-SUFFIX,supersrv.de,PROXY
+HOST-SUFFIX,thirdns.de,PROXY
+HOST-SUFFIX,ultrasrv.de,PROXY
+HOST-SUFFIX,yourvserver.net,PROXY

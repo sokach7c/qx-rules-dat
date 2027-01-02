@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/forza.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,forza.net,PROXY
+HOST-SUFFIX,forzamotorsport.net,PROXY
+HOST-SUFFIX,forzaracingchampionship.com,PROXY
+HOST-SUFFIX,forzarc.com,PROXY
+HOST,prodforza.blob.core.windows.net,PROXY

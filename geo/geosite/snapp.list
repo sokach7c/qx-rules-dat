@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/snapp.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,cdnsnapptrip.com,PROXY
+HOST-SUFFIX,snapp-box.com,PROXY
+HOST-SUFFIX,snapp.cab,PROXY
+HOST-SUFFIX,snapp.doctor,PROXY
+HOST-SUFFIX,snapp.express,PROXY
+HOST-SUFFIX,snapp.ir,PROXY
+HOST-SUFFIX,snapp.ninja,PROXY
+HOST-SUFFIX,snapp.site,PROXY
+HOST-SUFFIX,snapp.supply,PROXY
+HOST-SUFFIX,snapp.taxi,PROXY
+HOST-SUFFIX,snapp.tech,PROXY
+HOST-SUFFIX,snappcloud.io,PROXY
+HOST-SUFFIX,snappfood.dev,PROXY
+HOST-SUFFIX,snappfood.ir,PROXY
+HOST-SUFFIX,snappmaps.ir,PROXY
+HOST-SUFFIX,snapproom.com,PROXY
+HOST-SUFFIX,snappshop.ir,PROXY
+HOST-SUFFIX,snapptrip.com,PROXY

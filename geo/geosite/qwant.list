@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/qwant.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,qwant.com,PROXY
+HOST-SUFFIX,qwant.de,PROXY
+HOST-SUFFIX,qwant.fr,PROXY
+HOST-SUFFIX,qwant.it,PROXY

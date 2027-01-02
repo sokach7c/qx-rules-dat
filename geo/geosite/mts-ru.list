@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mts-ru.list
+# Rules: 13 (input=15, pruned=2)
+HOST-SUFFIX,dbo-dengi.online,PROXY
+HOST-SUFFIX,kion.ru,PROXY
+HOST-SUFFIX,mgts.ru,PROXY
+HOST-SUFFIX,mts-link.ru,PROXY
+HOST-SUFFIX,mts-ws.net,PROXY
+HOST-SUFFIX,mts.ru,PROXY
+HOST-SUFFIX,mtsbank.ru,PROXY
+HOST-SUFFIX,mtsdengi.ru,PROXY
+HOST-SUFFIX,mtsmedia.ru,PROXY
+HOST-SUFFIX,mymts.ru,PROXY
+HOST-SUFFIX,on-media.ru,PROXY
+HOST-SUFFIX,spd-mgts.ru,PROXY
+HOST-SUFFIX,tvoyodbo.online,PROXY

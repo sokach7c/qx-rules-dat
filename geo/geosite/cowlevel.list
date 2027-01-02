@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/cowlevel.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,cdncl.net,PROXY
+HOST-SUFFIX,cowlevel.net,PROXY

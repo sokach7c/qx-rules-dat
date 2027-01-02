@@ -1,0 +1,13 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/pixiv.list
+# Rules: 11 (input=11, pruned=0)
+HOST-SUFFIX,ads-pixiv.net,PROXY
+HOST-SUFFIX,booth.pm,PROXY
+HOST-SUFFIX,fanbox.cc,PROXY
+HOST-SUFFIX,pixiv-recommend.net,PROXY
+HOST-SUFFIX,pixiv.co.jp,PROXY
+HOST-SUFFIX,pixiv.help,PROXY
+HOST-SUFFIX,pixiv.me,PROXY
+HOST-SUFFIX,pixiv.net,PROXY
+HOST-SUFFIX,pixiv.org,PROXY
+HOST-SUFFIX,pixivision.net,PROXY
+HOST-SUFFIX,pximg.net,PROXY

@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ku6.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ku6.com,PROXY
+HOST-SUFFIX,ku6cdn.com,PROXY
+HOST-SUFFIX,ku6img.com,PROXY

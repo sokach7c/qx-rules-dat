@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/razer.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,razer.com,PROXY
+HOST-SUFFIX,razerapi.com,PROXY
+HOST-SUFFIX,razerofficial.com,PROXY
+HOST-SUFFIX,razersupport.com,PROXY
+HOST-SUFFIX,razersynapse.com,PROXY
+HOST-SUFFIX,razerzone.com,PROXY
+HOST-SUFFIX,razerzone.jp,PROXY
+HOST-SUFFIX,respawnbyrazer.com,PROXY
+HOST-SUFFIX,rzr.to,PROXY

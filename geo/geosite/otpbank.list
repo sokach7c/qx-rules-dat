@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/otpbank.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,ckb.me,PROXY
+HOST-SUFFIX,dskbank.bg,PROXY
+HOST-SUFFIX,ipotekabank.uz,PROXY
+HOST-SUFFIX,mobiasbanca.md,PROXY
+HOST-SUFFIX,otpbank.al,PROXY
+HOST-SUFFIX,otpbank.com.ua,PROXY
+HOST-SUFFIX,otpbank.hu,PROXY
+HOST-SUFFIX,otpbank.ru,PROXY
+HOST-SUFFIX,otpbanka.hr,PROXY
+HOST-SUFFIX,otpbanka.rs,PROXY
+HOST-SUFFIX,otpbanka.si,PROXY
+HOST-SUFFIX,otpgroup.info,PROXY

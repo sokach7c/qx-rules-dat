@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/perplexity.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,perplexity.ai,PROXY
+HOST-SUFFIX,perplexity.com,PROXY
+HOST-SUFFIX,pplx.ai,PROXY
+HOST,ppl-ai-file-upload.s3.amazonaws.com,PROXY
+HOST,pplx-res.cloudinary.com,PROXY

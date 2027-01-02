@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zendesk.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,outbound.io,PROXY
+HOST-SUFFIX,zdassets.com,PROXY
+HOST-SUFFIX,zdusercontent.com,PROXY
+HOST-SUFFIX,zendesk.com,PROXY
+HOST-SUFFIX,zndsk.com,PROXY
+HOST-SUFFIX,zopim.com,PROXY

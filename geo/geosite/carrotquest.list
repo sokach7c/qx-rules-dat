@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/carrotquest.list
+# Rules: 12 (input=23, pruned=11)
+HOST-SUFFIX,carrot-mail.io,PROXY
+HOST-SUFFIX,carrotquest-mail.io,PROXY
+HOST-SUFFIX,carrotquest.app,PROXY
+HOST-SUFFIX,carrotquest.io,PROXY
+HOST-SUFFIX,carrottrack.app,PROXY
+HOST-SUFFIX,dashly.app,PROXY
+HOST-SUFFIX,dashly.help,PROXY
+HOST-SUFFIX,dashly.io,PROXY
+HOST-SUFFIX,dashly.me,PROXY
+HOST-SUFFIX,dashlytrack.app,PROXY
+HOST-SUFFIX,mail-carrotquest.io,PROXY
+HOST-SUFFIX,pushgrow.io,PROXY

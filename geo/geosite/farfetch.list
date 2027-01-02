@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/farfetch.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,farfetch-apps.com,PROXY
+HOST-SUFFIX,farfetch-contents.com,PROXY
+HOST-SUFFIX,farfetch.cn,PROXY
+HOST-SUFFIX,farfetch.com,PROXY
+HOST-SUFFIX,farfetch.com.cn,PROXY
+HOST-SUFFIX,farfetch.net,PROXY
+HOST-SUFFIX,farfetch.net.cn,PROXY
+HOST-SUFFIX,fflnk.net,PROXY

@@ -1,0 +1,34 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tencent-tme.list
+# Rules: 32 (input=45, pruned=13)
+HOST-SUFFIX,97ting.com,PROXY
+HOST-SUFFIX,fanxingliveshow.com,PROXY
+HOST-SUFFIX,kg.qq.com,PROXY
+HOST-SUFFIX,kgimg.com,PROXY
+HOST-SUFFIX,kglink.cn,PROXY
+HOST-SUFFIX,koowo.cn,PROXY
+HOST-SUFFIX,koowo.com,PROXY
+HOST-SUFFIX,ktv.com,PROXY
+HOST-SUFFIX,kugoo.com,PROXY
+HOST-SUFFIX,kugou.com,PROXY
+HOST-SUFFIX,kugou.net,PROXY
+HOST-SUFFIX,kugouaudio.com,PROXY
+HOST-SUFFIX,kugouipv6.com,PROXY
+HOST-SUFFIX,kugoukid.com,PROXY
+HOST-SUFFIX,kugouliveshow.com,PROXY
+HOST-SUFFIX,kugouringtone.com,PROXY
+HOST-SUFFIX,kugousenior.com,PROXY
+HOST-SUFFIX,kugoustore.com,PROXY
+HOST-SUFFIX,kugouvoice.com,PROXY
+HOST-SUFFIX,kugouyouth.com,PROXY
+HOST-SUFFIX,kuwo.cn,PROXY
+HOST-SUFFIX,lrts.me,PROXY
+HOST-SUFFIX,mting.info,PROXY
+HOST-SUFFIX,music.qq.com,PROXY
+HOST-SUFFIX,qqmusic.com,PROXY
+HOST-SUFFIX,tencentmusic.com,PROXY
+HOST-SUFFIX,tingmall.com,PROXY
+HOST-SUFFIX,ultimatemusic.cn,PROXY
+HOST-SUFFIX,wting.info,PROXY
+HOST-SUFFIX,ximalaya.com,PROXY
+HOST-SUFFIX,xmcdn.com,PROXY
+HOST-SUFFIX,y.qq.com,PROXY

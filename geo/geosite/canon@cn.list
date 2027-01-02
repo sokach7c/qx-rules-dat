@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/canon@cn.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,canon.cn,PROXY
+HOST-SUFFIX,canon.com.cn,PROXY

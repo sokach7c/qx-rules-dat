@@ -1,0 +1,33 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ubisoft.list
+# Rules: 31 (input=31, pruned=0)
+HOST-SUFFIX,ubi.com,PROXY
+HOST-SUFFIX,ubisoft.com,PROXY
+HOST-SUFFIX,ubisoftconnect.com,PROXY
+HOST-SUFFIX,uplay.com,PROXY
+HOST,ubisoft-orbit-savegames.s3.amazonaws.com,PROXY
+HOST,ubisoft-uplay-savegames.s3.amazonaws.com,PROXY
+HOST,ubisoft.siteintercept.qualtrics.com,PROXY
+HOST,ubistatic1-a.akamaihd.net,PROXY
+HOST,ubistatic10-a.akamaihd.net,PROXY
+HOST,ubistatic11-a.akamaihd.net,PROXY
+HOST,ubistatic12-a.akamaihd.net,PROXY
+HOST,ubistatic13-a.akamaihd.net,PROXY
+HOST,ubistatic14-a.akamaihd.net,PROXY
+HOST,ubistatic15-a.akamaihd.net,PROXY
+HOST,ubistatic16-a.akamaihd.net,PROXY
+HOST,ubistatic17-a.akamaihd.net,PROXY
+HOST,ubistatic18-a.akamaihd.net,PROXY
+HOST,ubistatic19-a.akamaihd.net,PROXY
+HOST,ubistatic2-a.akamaihd.net,PROXY
+HOST,ubistatic20-a.akamaihd.net,PROXY
+HOST,ubistatic21-a.akamaihd.net,PROXY
+HOST,ubistatic22-a.akamaihd.net,PROXY
+HOST,ubistatic23-a.akamaihd.net,PROXY
+HOST,ubistatic24-a.akamaihd.net,PROXY
+HOST,ubistatic3-a.akamaihd.net,PROXY
+HOST,ubistatic4-a.akamaihd.net,PROXY
+HOST,ubistatic5-a.akamaihd.net,PROXY
+HOST,ubistatic6-a.akamaihd.net,PROXY
+HOST,ubistatic7-a.akamaihd.net,PROXY
+HOST,ubistatic8-a.akamaihd.net,PROXY
+HOST,ubistatic9-a.akamaihd.net,PROXY

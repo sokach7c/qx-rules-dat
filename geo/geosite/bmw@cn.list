@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bmw@cn.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,alphabet.com.cn,PROXY
+HOST-SUFFIX,alphabet.net.cn,PROXY
+HOST-SUFFIX,bmw.com.cn,PROXY

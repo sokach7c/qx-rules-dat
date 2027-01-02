@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ganji.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,58ganji-corp.com,PROXY
+HOST-SUFFIX,58ganji.com,PROXY
+HOST-SUFFIX,ganji.com,PROXY
+HOST-SUFFIX,ganjistatic1.com,PROXY

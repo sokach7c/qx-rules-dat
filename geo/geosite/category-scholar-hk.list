@@ -1,0 +1,24 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-scholar-hk.list
+# Rules: 22 (input=22, pruned=0)
+HOST-SUFFIX,cityu.hk,PROXY
+HOST-SUFFIX,cuhk.hk,PROXY
+HOST-SUFFIX,edu.hk,PROXY
+HOST-SUFFIX,eduhk.hk,PROXY
+HOST-SUFFIX,hkbu.hk,PROXY
+HOST-SUFFIX,hku.hk,PROXY
+HOST-SUFFIX,hkust.hk,PROXY
+HOST-SUFFIX,polyu.hk,PROXY
+HOST-SUFFIX,xn--fiq80y.hk,PROXY
+HOST-SUFFIX,xn--fiq80y.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwr.hk,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwr.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.hk,PROXY
+HOST-SUFFIX,xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk,PROXY
+HOST-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--pssu7ci3q5oge0ai91q.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--pssu7cv61af44b.hk,PROXY
+HOST-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--uis44a.xn--j6w193g,PROXY
+HOST-SUFFIX,xn--wcvs22d.xn--j6w193g,PROXY

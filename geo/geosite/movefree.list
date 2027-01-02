@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/movefree.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,keepmovingwithmovefree.com,PROXY
+HOST-SUFFIX,move-free.net,PROXY
+HOST-SUFFIX,movefree.cn,PROXY
+HOST-SUFFIX,movefreeoffers.com,PROXY
+HOST-SUFFIX,movefreerewards.com,PROXY
+HOST-SUFFIX,movefrees.com,PROXY
+HOST-SUFFIX,schiffvitamins.com,PROXY

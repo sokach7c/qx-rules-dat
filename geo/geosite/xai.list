@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xai.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,grok.com,PROXY
+HOST-SUFFIX,grok.x.com,PROXY
+HOST-SUFFIX,grokbot.com,PROXY
+HOST-SUFFIX,grokipedia.com,PROXY
+HOST-SUFFIX,x.ai,PROXY

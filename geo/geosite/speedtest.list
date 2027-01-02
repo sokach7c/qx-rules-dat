@@ -1,0 +1,22 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/speedtest.list
+# Rules: 20 (input=20, pruned=0)
+HOST-SUFFIX,cdnst.net,PROXY
+HOST-SUFFIX,cellmaps.com,PROXY
+HOST-SUFFIX,ekahau.cloud,PROXY
+HOST-SUFFIX,ekahau.com,PROXY
+HOST-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk,PROXY
+HOST-SUFFIX,ookla.com,PROXY
+HOST-SUFFIX,ooklaserver.net,PROXY
+HOST-SUFFIX,pingtest.net,PROXY
+HOST-SUFFIX,speedtest.app,PROXY
+HOST-SUFFIX,speedtest.cc,PROXY
+HOST-SUFFIX,speedtest.co,PROXY
+HOST-SUFFIX,speedtest.ee,PROXY
+HOST-SUFFIX,speedtest.in,PROXY
+HOST-SUFFIX,speedtest.me,PROXY
+HOST-SUFFIX,speedtest.net,PROXY
+HOST-SUFFIX,speedtest.ng,PROXY
+HOST-SUFFIX,speedtest.tv,PROXY
+HOST-SUFFIX,speedtestcustom.com,PROXY
+HOST-SUFFIX,webtest.net,PROXY
+HOST,www.speedtest.net.cdn.cloudflare.net,PROXY

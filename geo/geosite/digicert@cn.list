@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/digicert@cn.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,dcocsp.cn,PROXY
+HOST-SUFFIX,digicert.cn,PROXY

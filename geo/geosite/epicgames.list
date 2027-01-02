@@ -1,0 +1,32 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/epicgames.list
+# Rules: 30 (input=30, pruned=0)
+HOST-SUFFIX,3lateral.com,PROXY
+HOST-SUFFIX,artstation.com,PROXY
+HOST-SUFFIX,artstationmedia.com,PROXY
+HOST-SUFFIX,battlebreakers.com,PROXY
+HOST-SUFFIX,capturingreality.com,PROXY
+HOST-SUFFIX,cubicmotion.com,PROXY
+HOST-SUFFIX,eac-cdn.com,PROXY
+HOST-SUFFIX,easy.ac,PROXY
+HOST-SUFFIX,easyanticheat.net,PROXY
+HOST-SUFFIX,egdownload.fastly-edge.com,PROXY
+HOST-SUFFIX,epicgames.com,PROXY
+HOST-SUFFIX,epicgames.dev,PROXY
+HOST-SUFFIX,epicgamescdn.com,PROXY
+HOST-SUFFIX,fab.com,PROXY
+HOST-SUFFIX,fortnite-vod.akamaized.net,PROXY
+HOST-SUFFIX,fortnite.com,PROXY
+HOST-SUFFIX,hyprsense.com,PROXY
+HOST-SUFFIX,paragon.com,PROXY
+HOST-SUFFIX,playparagon.com,PROXY
+HOST-SUFFIX,quixel.com,PROXY
+HOST-SUFFIX,quixel.se,PROXY
+HOST-SUFFIX,radgametools.com,PROXY
+HOST-SUFFIX,realityscan.com,PROXY
+HOST-SUFFIX,roborecall.com,PROXY
+HOST-SUFFIX,shadowcomplex.com,PROXY
+HOST-SUFFIX,sketchfab.com,PROXY
+HOST-SUFFIX,spyjinx.com,PROXY
+HOST-SUFFIX,twinmotion.com,PROXY
+HOST-SUFFIX,unrealengine.com,PROXY
+HOST-SUFFIX,unrealtournament.com,PROXY

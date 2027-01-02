@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mit.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,mit,PROXY
+HOST-SUFFIX,mit.edu,PROXY
+HOST-SUFFIX,mit.net,PROXY
+HOST-SUFFIX,mitpressjournals.org,PROXY

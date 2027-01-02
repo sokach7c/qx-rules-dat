@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/disqus.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,disq.us,PROXY
+HOST-SUFFIX,disqus.com,PROXY
+HOST-SUFFIX,disquscdn.com,PROXY
+HOST-SUFFIX,disqusservice.com,PROXY

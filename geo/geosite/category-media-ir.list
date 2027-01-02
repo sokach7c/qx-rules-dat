@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-media-ir.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,aparat.com,PROXY
+HOST-SUFFIX,aparatkids.com,PROXY
+HOST-SUFFIX,aparatsport.com,PROXY
+HOST-SUFFIX,cinematicket.org,PROXY
+HOST-SUFFIX,filimo.com,PROXY
+HOST-SUFFIX,filimo.school,PROXY
+HOST-SUFFIX,filmnet.ir,PROXY
+HOST-SUFFIX,irib.ir,PROXY
+HOST-SUFFIX,iribtv.ir,PROXY
+HOST-SUFFIX,irinn.ir,PROXY
+HOST-SUFFIX,jjtvn.ir,PROXY
+HOST-SUFFIX,melodify.app,PROXY
+HOST-SUFFIX,melodify.pw,PROXY
+HOST-SUFFIX,namava.ir,PROXY
+HOST-SUFFIX,qurantv.ir,PROXY
+HOST-SUFFIX,radio.ir,PROXY
+HOST-SUFFIX,radioiran.ir,PROXY
+HOST-SUFFIX,radiojavan.ir,PROXY
+HOST-SUFFIX,radiomaaref.ir,PROXY
+HOST-SUFFIX,radiopayam.ir,PROXY
+HOST-SUFFIX,radioquran.ir,PROXY
+HOST-SUFFIX,radiotehran.ir,PROXY
+HOST-SUFFIX,radiovarzesh.ir,PROXY
+HOST-SUFFIX,telewebion.net,PROXY
+HOST-SUFFIX,tmk.ir,PROXY
+HOST-SUFFIX,tv3.ir,PROXY
+HOST-SUFFIX,tv5.ir,PROXY
+HOST-SUFFIX,tv7.ir,PROXY

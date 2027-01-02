@@ -1,0 +1,35 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/verisign.list
+# Rules: 33 (input=33, pruned=0)
+HOST-SUFFIX,verisign.asia,PROXY
+HOST-SUFFIX,verisign.biz,PROXY
+HOST-SUFFIX,verisign.ch,PROXY
+HOST-SUFFIX,verisign.co.in,PROXY
+HOST-SUFFIX,verisign.co.uk,PROXY
+HOST-SUFFIX,verisign.com,PROXY
+HOST-SUFFIX,verisign.com.au,PROXY
+HOST-SUFFIX,verisign.com.br,PROXY
+HOST-SUFFIX,verisign.com.cn,PROXY
+HOST-SUFFIX,verisign.com.es,PROXY
+HOST-SUFFIX,verisign.com.hk,PROXY
+HOST-SUFFIX,verisign.com.sg,PROXY
+HOST-SUFFIX,verisign.com.tw,PROXY
+HOST-SUFFIX,verisign.com.vn,PROXY
+HOST-SUFFIX,verisign.de,PROXY
+HOST-SUFFIX,verisign.dk,PROXY
+HOST-SUFFIX,verisign.es,PROXY
+HOST-SUFFIX,verisign.fr,PROXY
+HOST-SUFFIX,verisign.hk,PROXY
+HOST-SUFFIX,verisign.in,PROXY
+HOST-SUFFIX,verisign.info,PROXY
+HOST-SUFFIX,verisign.jobs,PROXY
+HOST-SUFFIX,verisign.mobi,PROXY
+HOST-SUFFIX,verisign.name,PROXY
+HOST-SUFFIX,verisign.net,PROXY
+HOST-SUFFIX,verisign.org,PROXY
+HOST-SUFFIX,verisign.pro,PROXY
+HOST-SUFFIX,verisign.se,PROXY
+HOST-SUFFIX,verisign.sg,PROXY
+HOST-SUFFIX,verisign.tw,PROXY
+HOST-SUFFIX,verisign.us,PROXY
+HOST-SUFFIX,verisign.vn,PROXY
+HOST-SUFFIX,verisigninc.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/autoru.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,apiauto.ru,PROXY
+HOST-SUFFIX,auto.ru,PROXY
+HOST-SUFFIX,autoru.me,PROXY
+HOST-SUFFIX,avto.ru,PROXY
+HOST-SUFFIX,cm.expert,PROXY

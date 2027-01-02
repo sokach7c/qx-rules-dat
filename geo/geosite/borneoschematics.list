@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/borneoschematics.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,borneo.world,PROXY
+HOST-SUFFIX,borneoasia.com,PROXY
+HOST-SUFFIX,borneoschematic.com,PROXY
+HOST-SUFFIX,bosharso.net,PROXY
+HOST-SUFFIX,hostborneo.org,PROXY

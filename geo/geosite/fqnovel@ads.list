@@ -1,0 +1,17 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fqnovel@ads.list
+# Rules: 15 (input=15, pruned=0)
+HOST,ads3-normal-hl.zijieapi.com,PROXY
+HOST,ads3-normal.zijieapi.com,PROXY
+HOST,ads5-normal-hl.zijieapi.com,PROXY
+HOST,ads5-normal.zijieapi.com,PROXY
+HOST,log3-applog-hl.fqnovel.com,PROXY
+HOST,log3-applog.fqnovel.com,PROXY
+HOST,log5-applog-hl.fqnovel.com,PROXY
+HOST,log5-applog.fqnovel.com,PROXY
+HOST,p3-ad-sign.byteimg.com,PROXY
+HOST,p6-ad-sign.byteimg.com,PROXY
+HOST,p9-ad-sign.byteimg.com,PROXY
+HOST,rtlog3-applog-hl.fqnovel.com,PROXY
+HOST,rtlog3-applog.fqnovel.com,PROXY
+HOST,rtlog5-applog-hl.fqnovel.com,PROXY
+HOST,rtlog5-applog.fqnovel.com,PROXY

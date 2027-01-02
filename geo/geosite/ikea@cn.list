@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ikea@cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ikea.cn,PROXY
+HOST-SUFFIX,ingka-dt.cn,PROXY
+HOST-SUFFIX,ingka-internal.cn,PROXY
+HOST-SUFFIX,ingka-system.cn,PROXY

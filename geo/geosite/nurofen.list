@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nurofen.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,nurofen.at,PROXY
+HOST-SUFFIX,nurofen.bg,PROXY
+HOST-SUFFIX,nurofen.cn,PROXY
+HOST-SUFFIX,nurofen.co.il,PROXY
+HOST-SUFFIX,nurofen.co.nz,PROXY
+HOST-SUFFIX,nurofen.co.uk,PROXY
+HOST-SUFFIX,nurofen.co.za,PROXY
+HOST-SUFFIX,nurofen.com,PROXY
+HOST-SUFFIX,nurofen.com.au,PROXY
+HOST-SUFFIX,nurofen.com.cn,PROXY
+HOST-SUFFIX,nurofen.com.sg,PROXY
+HOST-SUFFIX,nurofen.cz,PROXY
+HOST-SUFFIX,nurofen.de,PROXY
+HOST-SUFFIX,nurofen.es,PROXY
+HOST-SUFFIX,nurofen.fr,PROXY
+HOST-SUFFIX,nurofen.hr,PROXY
+HOST-SUFFIX,nurofen.hu,PROXY
+HOST-SUFFIX,nurofen.ie,PROXY
+HOST-SUFFIX,nurofen.it,PROXY
+HOST-SUFFIX,nurofen.net,PROXY
+HOST-SUFFIX,nurofen.no,PROXY
+HOST-SUFFIX,nurofen.pl,PROXY
+HOST-SUFFIX,nurofen.pt,PROXY
+HOST-SUFFIX,nurofen.ro,PROXY
+HOST-SUFFIX,nurofen.ru,PROXY
+HOST-SUFFIX,nurofen.sk,PROXY
+HOST-SUFFIX,nurofengel.com,PROXY
+HOST,nurofensk-prod-env.eu-west-1.elasticbeanstalk.com,PROXY

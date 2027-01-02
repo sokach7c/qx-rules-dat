@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bongacams.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,bcicdn.com,PROXY
+HOST-SUFFIX,bcrncdn.com,PROXY
+HOST-SUFFIX,bcvcdn.com,PROXY
+HOST-SUFFIX,bgicdn.com,PROXY
+HOST-SUFFIX,bongacams.com,PROXY

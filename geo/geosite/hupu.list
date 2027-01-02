@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hupu.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,hoopchina.com.cn,PROXY
+HOST-SUFFIX,hupu.com,PROXY
+HOST-SUFFIX,hupucdn.com,PROXY
+HOST-SUFFIX,shihuo.cn,PROXY
+HOST-SUFFIX,shihuocdn.cn,PROXY

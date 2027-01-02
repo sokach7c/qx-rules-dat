@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dailymail.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,anm.co.uk,PROXY
+HOST-SUFFIX,dailym.ai,PROXY
+HOST-SUFFIX,dailymail.co.uk,PROXY
+HOST-SUFFIX,dailymail.com,PROXY
+HOST-SUFFIX,dailymail.com.au,PROXY
+HOST-SUFFIX,dailymail.dk,PROXY
+HOST-SUFFIX,dailymailonline.com,PROXY
+HOST-SUFFIX,dmgmediaprivacy.co.uk,PROXY
+HOST-SUFFIX,mailhealth.com,PROXY
+HOST-SUFFIX,mailonline.co.uk,PROXY
+HOST-SUFFIX,mailonline.com,PROXY
+HOST-SUFFIX,mailonsunday.co.uk,PROXY
+HOST-SUFFIX,mailonsunday.ie,PROXY
+HOST-SUFFIX,metro.co.uk,PROXY
+HOST-SUFFIX,mol.im,PROXY
+HOST-SUFFIX,thisismoney.co.uk,PROXY
+HOST-SUFFIX,thismon.ee,PROXY

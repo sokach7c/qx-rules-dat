@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/elsevier.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,cell.com,PROXY
+HOST-SUFFIX,clinicalkey.com,PROXY
+HOST-SUFFIX,els-cdn.com,PROXY
+HOST-SUFFIX,elsevier-ae.com,PROXY
+HOST-SUFFIX,elsevier.com,PROXY
+HOST-SUFFIX,elsevier.io,PROXY
+HOST-SUFFIX,engineeringvillage.com,PROXY
+HOST-SUFFIX,evise.com,PROXY
+HOST-SUFFIX,fundinginstitutional.com,PROXY
+HOST-SUFFIX,knovel.com,PROXY
+HOST-SUFFIX,mendeley.com,PROXY
+HOST-SUFFIX,reaxys.com,PROXY
+HOST-SUFFIX,scival.com,PROXY
+HOST-SUFFIX,scopus.com,PROXY

@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mindbox@ads.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,e.mindbox.ru,PROXY
+HOST-SUFFIX,g.mindbox.ru,PROXY
+HOST-SUFFIX,s.mindbox.ru,PROXY
+HOST,api-js.mindbox.ru,PROXY
+HOST,api-ru.mindbox.cloud,PROXY
+HOST,api-staging.mindbox.ru,PROXY
+HOST,api.mindbox.cloud,PROXY
+HOST,api.mindbox.ru,PROXY
+HOST,sentry.mindbox.ru,PROXY
+HOST,sentry.popmechanic.ru,PROXY

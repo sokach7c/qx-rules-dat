@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bitauto.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,bitauto.com,PROXY
+HOST-SUFFIX,bitautoimg.com,PROXY
+HOST-SUFFIX,cheyisou.com,PROXY
+HOST-SUFFIX,yccdn.com,PROXY
+HOST-SUFFIX,yiche.com,PROXY

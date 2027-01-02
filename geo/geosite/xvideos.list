@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/xvideos.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,xv-ru.com,PROXY
+HOST-SUFFIX,xvideos-ar.com,PROXY
+HOST-SUFFIX,xvideos-cdn.com,PROXY
+HOST-SUFFIX,xvideos-india.com,PROXY
+HOST-SUFFIX,xvideos.com,PROXY

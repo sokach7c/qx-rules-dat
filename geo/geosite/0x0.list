@@ -1,0 +1,3 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/0x0.list
+# Rules: 1 (input=1, pruned=0)
+HOST-SUFFIX,0x0.st,PROXY

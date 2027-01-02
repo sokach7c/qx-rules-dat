@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/faceit.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,faceit-cdn.net,PROXY
+HOST-SUFFIX,faceit.com,PROXY
+HOST-SUFFIX,fce.gg,PROXY

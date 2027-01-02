@@ -1,0 +1,30 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bbc.list
+# Rules: 28 (input=28, pruned=0)
+HOST-SUFFIX,bbc,PROXY
+HOST-SUFFIX,bbc-reporting-api.app,PROXY
+HOST-SUFFIX,bbc.co.uk,PROXY
+HOST-SUFFIX,bbc.com,PROXY
+HOST-SUFFIX,bbc.in,PROXY
+HOST-SUFFIX,bbc.mp-pxcdn.com,PROXY
+HOST-SUFFIX,bbc.net.uk,PROXY
+HOST-SUFFIX,bbcfmt.s.llnwi.net,PROXY
+HOST-SUFFIX,bbci.co.uk,PROXY
+HOST-SUFFIX,bbcmedia.co.uk,PROXY
+HOST-SUFFIX,bbcpersian.com,PROXY
+HOST-SUFFIX,bbcverticals.com,PROXY
+HOST-SUFFIX,bidi.net.uk,PROXY
+HOST,aod-pod-uk-live.akamaized.net,PROXY
+HOST,as-dash-uk-live.akamaized.net,PROXY
+HOST,as-hls-uk-live.akamaized.net,PROXY
+HOST,ve-dash-uk-live.akamaized.net,PROXY
+HOST,ve-uhd-push-uk-live.akamaized.net,PROXY
+HOST,vod-dash-uk-live.akamaized.net,PROXY
+HOST,vod-dash-ww-live.akamaized.net,PROXY
+HOST,vod-hls-uk-live.akamaized.net,PROXY
+HOST,vod-sub-uk-live.akamaized.net,PROXY
+HOST,vod-thumb-uk-live.akamaized.net,PROXY
+HOST,vod-thumb-ww-live.akamaized.net,PROXY
+HOST,vs-cmaf-push-uk-live.akamaized.net,PROXY
+HOST,vs-cmaf-pushb-ww-live.akamaized.net,PROXY
+HOST,vs-hls-push-uk-live.akamaized.net,PROXY
+HOST,vs-hls-pushb-uk-live.akamaized.net,PROXY

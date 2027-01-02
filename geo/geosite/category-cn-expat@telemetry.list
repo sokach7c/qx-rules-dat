@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cn-expat@telemetry.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,analytics-sg.tiktok.com,PROXY
+HOST-SUFFIX,analytics.tiktok.com,PROXY
+HOST-SUFFIX,htrace.wetvinfo.com,PROXY

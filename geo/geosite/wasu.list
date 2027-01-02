@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wasu.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,aichongzoo.cn,PROXY
+HOST-SUFFIX,hzdtv.tv,PROXY
+HOST-SUFFIX,hzman.net,PROXY
+HOST-SUFFIX,wasu.cn,PROXY
+HOST-SUFFIX,wasu.tv,PROXY
+HOST-SUFFIX,wasumedia.cn,PROXY

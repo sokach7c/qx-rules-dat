@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/nutaku.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,nutaku.com,PROXY
+HOST-SUFFIX,nutaku.net,PROXY

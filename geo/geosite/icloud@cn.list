@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/icloud@cn.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,apple-icloud.cn,PROXY
+HOST-SUFFIX,appleicloud.cn,PROXY
+HOST-SUFFIX,icloud-apple.cn,PROXY
+HOST-SUFFIX,icloud-content.com.cn,PROXY
+HOST-SUFFIX,icloud.com.cn,PROXY
+HOST-SUFFIX,icloud.net.cn,PROXY
+HOST-SUFFIX,icloudapple.cn,PROXY

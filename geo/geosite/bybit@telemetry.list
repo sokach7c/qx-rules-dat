@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bybit@telemetry.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,PROXY
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,PROXY

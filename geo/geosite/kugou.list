@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kugou.list
+# Rules: 16 (input=19, pruned=3)
+HOST-SUFFIX,fanxingliveshow.com,PROXY
+HOST-SUFFIX,kgimg.com,PROXY
+HOST-SUFFIX,kglink.cn,PROXY
+HOST-SUFFIX,ktv.com,PROXY
+HOST-SUFFIX,kugoo.com,PROXY
+HOST-SUFFIX,kugou.com,PROXY
+HOST-SUFFIX,kugou.net,PROXY
+HOST-SUFFIX,kugouaudio.com,PROXY
+HOST-SUFFIX,kugouipv6.com,PROXY
+HOST-SUFFIX,kugoukid.com,PROXY
+HOST-SUFFIX,kugouliveshow.com,PROXY
+HOST-SUFFIX,kugouringtone.com,PROXY
+HOST-SUFFIX,kugousenior.com,PROXY
+HOST-SUFFIX,kugoustore.com,PROXY
+HOST-SUFFIX,kugouvoice.com,PROXY
+HOST-SUFFIX,kugouyouth.com,PROXY

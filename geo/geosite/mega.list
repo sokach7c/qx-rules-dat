@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mega.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,mega.co.nz,PROXY
+HOST-SUFFIX,mega.io,PROXY
+HOST-SUFFIX,mega.nz,PROXY
+HOST-SUFFIX,megaad.nz,PROXY
+HOST-SUFFIX,megapay.nz,PROXY
+HOST-SUFFIX,megas4.com,PROXY
+HOST-SUFFIX,transfer.it,PROXY

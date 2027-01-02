@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/eset.list
+# Rules: 8 (input=9, pruned=1)
+HOST-SUFFIX,e5.sk,PROXY
+HOST-SUFFIX,eset.com,PROXY
+HOST-SUFFIX,eset.eu,PROXY
+HOST-SUFFIX,eset.sk,PROXY
+HOST-SUFFIX,eset.systems,PROXY
+HOST-SUFFIX,esetsoftware.com,PROXY
+HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,PROXY
+HOST,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com,PROXY

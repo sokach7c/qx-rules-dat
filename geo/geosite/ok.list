@@ -1,0 +1,21 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ok.list
+# Rules: 19 (input=19, pruned=0)
+HOST-SUFFIX,apiok.ru,PROXY
+HOST-SUFFIX,insideok.ru,PROXY
+HOST-SUFFIX,odkl.ru,PROXY
+HOST-SUFFIX,odnoklasniki.by,PROXY
+HOST-SUFFIX,odnoklasniki.ua,PROXY
+HOST-SUFFIX,odnoklassniki.am,PROXY
+HOST-SUFFIX,odnoklassniki.by,PROXY
+HOST-SUFFIX,odnoklassniki.co.ee,PROXY
+HOST-SUFFIX,odnoklassniki.eu,PROXY
+HOST-SUFFIX,odnoklassniki.lv,PROXY
+HOST-SUFFIX,odnoklassniki.ru,PROXY
+HOST-SUFFIX,odnoklassniki.tj,PROXY
+HOST-SUFFIX,ok.me,PROXY
+HOST-SUFFIX,ok.ru,PROXY
+HOST-SUFFIX,okcdn.ru,PROXY
+HOST-SUFFIX,okl.lt,PROXY
+HOST-SUFFIX,oktech.ru,PROXY
+HOST,st-ok-pts.cdn-vk.ru,PROXY
+HOST,st-ok.cdn-vk.ru,PROXY

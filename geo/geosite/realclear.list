@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/realclear.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,realclear.com,PROXY
+HOST-SUFFIX,realclearbooks.com,PROXY
+HOST-SUFFIX,realcleardefense.com,PROXY
+HOST-SUFFIX,realcleareducation.com,PROXY
+HOST-SUFFIX,realclearenergy.org,PROXY
+HOST-SUFFIX,realclearfoundation.org,PROXY
+HOST-SUFFIX,realclearhealth.com,PROXY
+HOST-SUFFIX,realclearhistory.com,PROXY
+HOST-SUFFIX,realclearinvestigations.com,PROXY
+HOST-SUFFIX,realclearlife.com,PROXY
+HOST-SUFFIX,realclearmarkets.com,PROXY
+HOST-SUFFIX,realclearpolicy.com,PROXY
+HOST-SUFFIX,realclearpolitics.com,PROXY
+HOST-SUFFIX,realclearpublicaffairs.com,PROXY
+HOST-SUFFIX,realclearreligion.org,PROXY
+HOST-SUFFIX,realclearscience.com,PROXY
+HOST-SUFFIX,realclearworld.com,PROXY

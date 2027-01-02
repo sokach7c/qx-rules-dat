@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/certum.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,certum.pl,PROXY
+HOST-SUFFIX,ocsp-certum.com,PROXY
+HOST-SUFFIX,ocsp-responder.com,PROXY

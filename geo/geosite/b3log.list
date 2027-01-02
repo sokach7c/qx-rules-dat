@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/b3log.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,b3log.org,PROXY
+HOST-SUFFIX,b3logfile.com,PROXY
+HOST-SUFFIX,hacpai.com,PROXY
+HOST-SUFFIX,ld246.com,PROXY

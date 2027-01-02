@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-podcasts.list
+# Rules: 2 (input=4, pruned=2)
+HOST-SUFFIX,applepodcasts.com,PROXY
+HOST-SUFFIX,podcasts.apple.com,PROXY

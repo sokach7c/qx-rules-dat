@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/arphic.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,arphic.com,PROXY
+HOST-SUFFIX,arphic.com.cn,PROXY
+HOST-SUFFIX,arphic.com.tw,PROXY
+HOST-SUFFIX,ifontcloud.com,PROXY

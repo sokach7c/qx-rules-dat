@@ -1,0 +1,20 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jiguang.list
+# Rules: 18 (input=18, pruned=0)
+HOST-SUFFIX,42r.cn,PROXY
+HOST-SUFFIX,5566ua.com,PROXY
+HOST-SUFFIX,aurorapush.cn,PROXY
+HOST-SUFFIX,e0n.cn,PROXY
+HOST-SUFFIX,easytomessage.com,PROXY
+HOST-SUFFIX,japps.cn,PROXY
+HOST-SUFFIX,jchat.io,PROXY
+HOST-SUFFIX,jiguang.cn,PROXY
+HOST-SUFFIX,jmlk.co,PROXY
+HOST-SUFFIX,jpush.cn,PROXY
+HOST-SUFFIX,jpush.io,PROXY
+HOST-SUFFIX,jpushoa.com,PROXY
+HOST-SUFFIX,jsurvey.cn,PROXY
+HOST-SUFFIX,jvoice.cn,PROXY
+HOST-SUFFIX,kc9.cn,PROXY
+HOST-SUFFIX,n0q.cn,PROXY
+HOST-SUFFIX,pushcfg.com,PROXY
+HOST-SUFFIX,s0n.cn,PROXY

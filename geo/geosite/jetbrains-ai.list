@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/jetbrains-ai.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,grazie.ai,PROXY
+HOST-SUFFIX,grazie.aws.intellij.net,PROXY
+HOST-SUFFIX,jetbrains.ai,PROXY

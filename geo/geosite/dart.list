@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dart.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,dart.dev,PROXY
+HOST-SUFFIX,dartlang.org,PROXY
+HOST-SUFFIX,dartpad.dev,PROXY

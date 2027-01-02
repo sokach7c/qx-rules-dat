@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ubuntu.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ubuntu-touch.io,PROXY
+HOST-SUFFIX,ubuntu.com,PROXY
+HOST-SUFFIX,ubuntu.net,PROXY
+HOST-SUFFIX,ubuntuforums.org,PROXY

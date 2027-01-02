@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/phoenix.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,fengcx.com,PROXY
+HOST-SUFFIX,fengedu.com,PROXY
+HOST-SUFFIX,ifeng.com,PROXY
+HOST-SUFFIX,ifengimg.com,PROXY
+HOST-SUFFIX,ifengweekly.com,PROXY
+HOST-SUFFIX,phoenixcenter.cn,PROXY

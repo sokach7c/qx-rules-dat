@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/thetype.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,thetype.cloud,PROXY
+HOST-SUFFIX,thetype.com,PROXY
+HOST-SUFFIX,typeisbeautiful.com,PROXY

@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/gimy.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,gimy.cc,PROXY
+HOST-SUFFIX,gimy.co,PROXY
+HOST-SUFFIX,gimy.to,PROXY
+HOST-SUFFIX,gimy.tv,PROXY

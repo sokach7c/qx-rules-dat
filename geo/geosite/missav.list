@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/missav.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,missav.ai,PROXY
+HOST-SUFFIX,missav.com,PROXY
+HOST-SUFFIX,missav.live,PROXY
+HOST-SUFFIX,missav.uno,PROXY
+HOST-SUFFIX,missav.vip,PROXY
+HOST-SUFFIX,missav.ws,PROXY
+HOST-SUFFIX,missav123.com,PROXY

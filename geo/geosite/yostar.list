@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yostar.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,stargazer-games.com,PROXY
+HOST-SUFFIX,stellasora.global,PROXY
+HOST-SUFFIX,stellasora.jp,PROXY
+HOST-SUFFIX,yo-star.com,PROXY
+HOST-SUFFIX,yostar-pictures.co.jp,PROXY
+HOST-SUFFIX,yostar.cn,PROXY
+HOST-SUFFIX,yostar.co.jp,PROXY
+HOST-SUFFIX,yostar.net,PROXY
+HOST-SUFFIX,yostarplat.com,PROXY

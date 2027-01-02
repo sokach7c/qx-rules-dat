@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/trae.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,doudou.com,PROXY
+HOST-SUFFIX,marscode.cn,PROXY
+HOST-SUFFIX,marscode.com.cn,PROXY
+HOST-SUFFIX,mcbaas.work,PROXY
+HOST-SUFFIX,mcdemo.show,PROXY
+HOST-SUFFIX,mchost.guru,PROXY
+HOST-SUFFIX,mcprev.cn,PROXY
+HOST-SUFFIX,tcwqqdy.guru,PROXY
+HOST-SUFFIX,trae.cn,PROXY
+HOST-SUFFIX,trae.com.cn,PROXY
+HOST-SUFFIX,trae.guru,PROXY
+HOST-SUFFIX,yoma.cn,PROXY

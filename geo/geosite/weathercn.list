@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/weathercn.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,hf-aw.cn,PROXY
+HOST-SUFFIX,hf-aw.com,PROXY
+HOST-SUFFIX,huafeng-accuweather.cn,PROXY
+HOST-SUFFIX,huafengaw.com,PROXY
+HOST-SUFFIX,weathercn.com,PROXY

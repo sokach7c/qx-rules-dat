@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/alibabacloud.list
+# Rules: 9 (input=13, pruned=4)
+HOST-SUFFIX,alibabacloud.co.in,PROXY
+HOST-SUFFIX,alibabacloud.com,PROXY
+HOST-SUFFIX,alibabacloud.com.au,PROXY
+HOST-SUFFIX,alibabacloud.com.hk,PROXY
+HOST-SUFFIX,alibabacloud.com.my,PROXY
+HOST-SUFFIX,alibabacloud.com.sg,PROXY
+HOST-SUFFIX,alibabacloud.com.tw,PROXY
+HOST-SUFFIX,alibabacloudsso.com,PROXY
+HOST-SUFFIX,alicloud.com,PROXY

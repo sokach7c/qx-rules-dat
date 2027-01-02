@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hotstar.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,hotstar-cdn.net,PROXY
+HOST-SUFFIX,hotstar-labs.com,PROXY
+HOST-SUFFIX,hotstar.com,PROXY
+HOST-SUFFIX,hotstarext.com,PROXY
+HOST-SUFFIX,hsprepack.akamaized.net,PROXY

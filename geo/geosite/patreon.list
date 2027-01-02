@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/patreon.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,patreon.com,PROXY
+HOST-SUFFIX,patreoncommunity.com,PROXY
+HOST-SUFFIX,patreonusercontent.com,PROXY
+HOST,live-patreon-marketing.pantheonsite.io,PROXY

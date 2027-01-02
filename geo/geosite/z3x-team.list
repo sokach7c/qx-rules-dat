@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/z3x-team.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,easy-jtag.com,PROXY
+HOST-SUFFIX,z3x-team.com,PROXY

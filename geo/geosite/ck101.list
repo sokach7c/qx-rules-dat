@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ck101.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ck101.com,PROXY
+HOST-SUFFIX,ckcdn.com,PROXY
+HOST-SUFFIX,ckck.fun,PROXY

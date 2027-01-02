@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/kanzhongguo.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,es-visiontimes.com,PROXY
+HOST-SUFFIX,kannewyork.com,PROXY
+HOST-SUFFIX,kanzhongguo.com,PROXY
+HOST-SUFFIX,kanzhongguo.eu,PROXY
+HOST-SUFFIX,secretchina.com,PROXY
+HOST-SUFFIX,trithucvn.net,PROXY
+HOST-SUFFIX,trithucvn.org,PROXY
+HOST-SUFFIX,vct.news,PROXY
+HOST-SUFFIX,visiontimes.com,PROXY
+HOST-SUFFIX,visiontimes.de,PROXY
+HOST-SUFFIX,visiontimes.fr,PROXY
+HOST-SUFFIX,visiontimes.it,PROXY
+HOST-SUFFIX,visiontimes.net,PROXY
+HOST-SUFFIX,visiontimesjp.com,PROXY
+HOST-SUFFIX,vtvan.com,PROXY
+HOST-SUFFIX,watchinese.com,PROXY

@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/hdrezka.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,hdrezka-home.tv,PROXY
+HOST-SUFFIX,hdrezka.ac,PROXY
+HOST-SUFFIX,hdrezka.ag,PROXY
+HOST-SUFFIX,hdrezka.cm,PROXY
+HOST-SUFFIX,hdrezka.co,PROXY
+HOST-SUFFIX,hdrezka.me,PROXY
+HOST-SUFFIX,hdrezka.org,PROXY
+HOST-SUFFIX,hdrezka.site,PROXY
+HOST-SUFFIX,hdrzk.org,PROXY
+HOST-SUFFIX,rezka.ag,PROXY
+HOST-SUFFIX,rezka.fi,PROXY
+HOST-SUFFIX,static.voidboost.com,PROXY
+HOST-SUFFIX,statichdrezka.ac,PROXY
+HOST-SUFFIX,stream.voidboost.cc,PROXY
+HOST-SUFFIX,stream.voidboost.one,PROXY
+HOST-SUFFIX,voidslam.org,PROXY

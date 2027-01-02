@@ -1,0 +1,26 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/selectel.list
+# Rules: 24 (input=24, pruned=0)
+HOST-SUFFIX,chipcore.com,PROXY
+HOST-SUFFIX,chipcore.ru,PROXY
+HOST-SUFFIX,haicomdc.com,PROXY
+HOST-SUFFIX,haicomdc.ru,PROXY
+HOST-SUFFIX,haicomgroup.ru,PROXY
+HOST-SUFFIX,itirex.ru,PROXY
+HOST-SUFFIX,selcdn.net,PROXY
+HOST-SUFFIX,selectel.academy,PROXY
+HOST-SUFFIX,selectel.blog,PROXY
+HOST-SUFFIX,selectel.com,PROXY
+HOST-SUFFIX,selectel.dev,PROXY
+HOST-SUFFIX,selectel.info,PROXY
+HOST-SUFFIX,selectel.io,PROXY
+HOST-SUFFIX,selectel.live,PROXY
+HOST-SUFFIX,selectel.ru,PROXY
+HOST-SUFFIX,selectelix.ru,PROXY
+HOST-SUFFIX,selectelpro.ru,PROXY
+HOST-SUFFIX,servercore.com,PROXY
+HOST-SUFFIX,servercore.live,PROXY
+HOST-SUFFIX,slc.tl,PROXY
+HOST-SUFFIX,tehnodom.com,PROXY
+HOST-SUFFIX,vscale.blog,PROXY
+HOST-SUFFIX,vscale.io,PROXY
+HOST-SUFFIX,vscale.ru,PROXY

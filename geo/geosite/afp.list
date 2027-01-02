@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/afp.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,afp.com,PROXY
+HOST-SUFFIX,afpforum.com,PROXY

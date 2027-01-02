@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oreilly.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,oreil.ly,PROXY
+HOST-SUFFIX,oreilly.com,PROXY
+HOST-SUFFIX,oreilly.com.cn,PROXY
+HOST-SUFFIX,oreilly.review,PROXY
+HOST-SUFFIX,oreillystatic.com,PROXY
+HOST-SUFFIX,orl.ly,PROXY

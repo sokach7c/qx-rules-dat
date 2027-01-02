@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mindbox.list
+# Rules: 12 (input=22, pruned=10)
+HOST-SUFFIX,botmechanic.io,PROXY
+HOST-SUFFIX,ceosummit.ru,PROXY
+HOST-SUFFIX,mind-box.ru,PROXY
+HOST-SUFFIX,mindbox-notifications.ru,PROXY
+HOST-SUFFIX,mindbox.cloud,PROXY
+HOST-SUFFIX,mindbox.group,PROXY
+HOST-SUFFIX,mindbox.ru,PROXY
+HOST-SUFFIX,mindbox.site,PROXY
+HOST-SUFFIX,mindbox.so,PROXY
+HOST-SUFFIX,popmechanic.io,PROXY
+HOST-SUFFIX,popmechanic.ru,PROXY
+HOST-SUFFIX,summitceo.ru,PROXY

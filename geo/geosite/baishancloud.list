@@ -1,0 +1,11 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/baishancloud.list
+# Rules: 9 (input=9, pruned=0)
+HOST-SUFFIX,baishan.com,PROXY
+HOST-SUFFIX,baishancdnx.cn,PROXY
+HOST-SUFFIX,baishancloud.com,PROXY
+HOST-SUFFIX,bsclink.cn,PROXY
+HOST-SUFFIX,qingcdn.com,PROXY
+HOST-SUFFIX,saxyit.com,PROXY
+HOST-SUFFIX,trpcdn.com,PROXY
+HOST-SUFFIX,trpcdn.net,PROXY
+HOST-SUFFIX,yundun.com,PROXY

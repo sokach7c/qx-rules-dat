@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/dmm.list
+# Rules: 17 (input=18, pruned=1)
+HOST-SUFFIX,bluekai.com,PROXY
+HOST-SUFFIX,dmm-extension.com,PROXY
+HOST-SUFFIX,dmm.co.jp,PROXY
+HOST-SUFFIX,dmm.com,PROXY
+HOST-SUFFIX,dmmapis.com,PROXY
+HOST-SUFFIX,dmmrex.com,PROXY
+HOST-SUFFIX,fanza.jp,PROXY
+HOST-SUFFIX,fout.jp,PROXY
+HOST-SUFFIX,gmossp-sp.jp,PROXY
+HOST-SUFFIX,i-mobile.co.jp,PROXY
+HOST-SUFFIX,im-apps.net,PROXY
+HOST-SUFFIX,impact-ad.jp,PROXY
+HOST-SUFFIX,ladsp.com,PROXY
+HOST-SUFFIX,microad.co.jp,PROXY
+HOST-SUFFIX,microad.jp,PROXY
+HOST-SUFFIX,socdm.com,PROXY
+HOST,api-p.videomarket.jp,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chinatower.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,china-tower.com,PROXY
+HOST-SUFFIX,chinatowercom.cn,PROXY
+HOST-SUFFIX,tower.com.cn,PROXY
+HOST-SUFFIX,tower0788.cn,PROXY
+HOST-SUFFIX,tower0788.com,PROXY

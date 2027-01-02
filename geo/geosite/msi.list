@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/msi.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,msi.cn,PROXY
+HOST-SUFFIX,msi.com,PROXY

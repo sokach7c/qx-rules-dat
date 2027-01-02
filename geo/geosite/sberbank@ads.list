@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sberbank@ads.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ads.sber.ru,PROXY
+HOST-SUFFIX,clickstream.sberbank.ru,PROXY
+HOST,visor.sberbank.ru,PROXY

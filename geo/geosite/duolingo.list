@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/duolingo.list
+# Rules: 2 (input=5, pruned=3)
+HOST-SUFFIX,duolingo.cn,PROXY
+HOST-SUFFIX,duolingo.com,PROXY

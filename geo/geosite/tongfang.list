@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/tongfang.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,mechrevo.com,PROXY
+HOST-SUFFIX,thtf.com.cn,PROXY
+HOST-SUFFIX,tongfangpc.com,PROXY

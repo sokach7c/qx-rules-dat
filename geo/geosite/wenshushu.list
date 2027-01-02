@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/wenshushu.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,wenshushu.cn,PROXY
+HOST-SUFFIX,wenshushu.com,PROXY
+HOST-SUFFIX,wenxiaozhan.cn,PROXY
+HOST-SUFFIX,wenxiaozhan.com,PROXY
+HOST-SUFFIX,wenxiaozhan.net,PROXY
+HOST-SUFFIX,wss.cc,PROXY
+HOST-SUFFIX,wss.email,PROXY
+HOST-SUFFIX,wss.ink,PROXY
+HOST-SUFFIX,wss.pet,PROXY
+HOST-SUFFIX,wss.show,PROXY
+HOST-SUFFIX,wss.zone,PROXY
+HOST-SUFFIX,wss1.cn,PROXY

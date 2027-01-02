@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/youmind.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,youmind.ai,PROXY
+HOST-SUFFIX,youmind.com,PROXY
+HOST-SUFFIX,youmind.site,PROXY

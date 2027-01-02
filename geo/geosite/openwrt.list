@@ -1,0 +1,4 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/openwrt.list
+# Rules: 2 (input=2, pruned=0)
+HOST-SUFFIX,lede-project.org,PROXY
+HOST-SUFFIX,openwrt.org,PROXY

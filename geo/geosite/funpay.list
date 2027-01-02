@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/funpay.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,funpay.com,PROXY
+HOST-SUFFIX,funpay.ru,PROXY
+HOST-SUFFIX,sfunpay.com,PROXY

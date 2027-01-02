@@ -1,0 +1,10 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/yunfanjiasu.list
+# Rules: 8 (input=8, pruned=0)
+HOST-SUFFIX,yfcache.com,PROXY
+HOST-SUFFIX,yfcalc.com,PROXY
+HOST-SUFFIX,yfcdn.net,PROXY
+HOST-SUFFIX,yfcloud.com,PROXY
+HOST-SUFFIX,yfdts.net,PROXY
+HOST-SUFFIX,yfp2p.net,PROXY
+HOST-SUFFIX,yfscdn.net,PROXY
+HOST-SUFFIX,yunfancdn.com,PROXY

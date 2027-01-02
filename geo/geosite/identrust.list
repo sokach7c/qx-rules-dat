@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/identrust.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,identrust.co.uk,PROXY
+HOST-SUFFIX,identrust.com,PROXY
+HOST-SUFFIX,identrust.net,PROXY

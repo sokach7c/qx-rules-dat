@@ -1,0 +1,12 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-education-ir.list
+# Rules: 10 (input=10, pruned=0)
+HOST-SUFFIX,done.ir,PROXY
+HOST-SUFFIX,faradars.org,PROXY
+HOST-SUFFIX,git.ir,PROXY
+HOST-SUFFIX,iranlms.org,PROXY
+HOST-SUFFIX,learnby.ir,PROXY
+HOST-SUFFIX,maktabkhooneh.org,PROXY
+HOST-SUFFIX,melotar.com,PROXY
+HOST-SUFFIX,newdars.com,PROXY
+HOST-SUFFIX,toplearn.com,PROXY
+HOST-SUFFIX,webinarplus.online,PROXY

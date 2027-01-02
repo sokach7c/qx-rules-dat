@@ -1,0 +1,31 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oup.list
+# Rules: 29 (input=29, pruned=0)
+HOST-SUFFIX,amamanualofstyle.com,PROXY
+HOST-SUFFIX,anb.org,PROXY
+HOST-SUFFIX,blackstonespoliceservice.com,PROXY
+HOST-SUFFIX,epigeum.com,PROXY
+HOST-SUFFIX,oed.com,PROXY
+HOST-SUFFIX,omscr.com,PROXY
+HOST-SUFFIX,oup.com,PROXY
+HOST-SUFFIX,ouplaw.com,PROXY
+HOST-SUFFIX,ox.ac.uk,PROXY
+HOST-SUFFIX,oxfordaasc.com,PROXY
+HOST-SUFFIX,oxfordartonline.com,PROXY
+HOST-SUFFIX,oxfordbibliographies.com,PROXY
+HOST-SUFFIX,oxfordclinicalpsych.com,PROXY
+HOST-SUFFIX,oxforddnb.com,PROXY
+HOST-SUFFIX,oxfordfirstsource.com,PROXY
+HOST-SUFFIX,oxfordhandbooks.com,PROXY
+HOST-SUFFIX,oxfordlawtrove.com,PROXY
+HOST-SUFFIX,oxfordmedicine.com,PROXY
+HOST-SUFFIX,oxfordmusiconline.com,PROXY
+HOST-SUFFIX,oxfordpoliticstrove.com,PROXY
+HOST-SUFFIX,oxfordre.com,PROXY
+HOST-SUFFIX,oxfordreference.com,PROXY
+HOST-SUFFIX,oxfordscholarlyeditions.com,PROXY
+HOST-SUFFIX,oxfordscholarship.com,PROXY
+HOST-SUFFIX,oxfordwesternmusic.com,PROXY
+HOST-SUFFIX,sipriyearbook.org,PROXY
+HOST-SUFFIX,ukwhoswho.com,PROXY
+HOST-SUFFIX,universitypressscholarship.com,PROXY
+HOST-SUFFIX,veryshortintroductions.com,PROXY

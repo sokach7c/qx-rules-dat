@@ -1,0 +1,18 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/raiffeisenbank.list
+# Rules: 16 (input=16, pruned=0)
+HOST-SUFFIX,aval.ua,PROXY
+HOST-SUFFIX,priorbank.by,PROXY
+HOST-SUFFIX,raiffeisen-kosovo.com,PROXY
+HOST-SUFFIX,raiffeisen-media.ru,PROXY
+HOST-SUFFIX,raiffeisen.al,PROXY
+HOST-SUFFIX,raiffeisen.hu,PROXY
+HOST-SUFFIX,raiffeisen.ro,PROXY
+HOST-SUFFIX,raiffeisen.ru,PROXY
+HOST-SUFFIX,raiffeisen.ua,PROXY
+HOST-SUFFIX,raiffeisenbank.ba,PROXY
+HOST-SUFFIX,raiffeisenbank.rs,PROXY
+HOST-SUFFIX,rb.cz,PROXY
+HOST-SUFFIX,rba.hr,PROXY
+HOST-SUFFIX,rbinternational.com,PROXY
+HOST-SUFFIX,rzb.at,PROXY
+HOST-SUFFIX,tatrabanka.sk,PROXY

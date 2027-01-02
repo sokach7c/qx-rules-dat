@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/zdns.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,zcmbc.com.cn,PROXY
+HOST-SUFFIX,zdns.cn,PROXY
+HOST-SUFFIX,zdns.net.cn,PROXY
+HOST-SUFFIX,zdns.org.cn,PROXY
+HOST-SUFFIX,zdnscloud.biz,PROXY
+HOST-SUFFIX,zdnscloud.cn,PROXY
+HOST-SUFFIX,zdnscloud.com,PROXY
+HOST-SUFFIX,zdnscloud.com.cn,PROXY
+HOST-SUFFIX,zdnscloud.info,PROXY
+HOST-SUFFIX,zdnscloud.net,PROXY
+HOST-SUFFIX,zdnscloud.net.cn,PROXY
+HOST-SUFFIX,zdnscloud.org.cn,PROXY

@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/fandom.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,cortexrpg.com,PROXY
+HOST-SUFFIX,cursecdn.com,PROXY
+HOST-SUFFIX,dndbeyond.com,PROXY
+HOST-SUFFIX,fanatical.com,PROXY
+HOST-SUFFIX,fandom.com,PROXY
+HOST-SUFFIX,futhead.com,PROXY
+HOST-SUFFIX,gamepedia.com,PROXY
+HOST-SUFFIX,muthead.com,PROXY
+HOST-SUFFIX,wikia.com,PROXY
+HOST-SUFFIX,wikia.nocookie.net,PROXY
+HOST-SUFFIX,wikia.org,PROXY
+HOST,fandom.zendesk.com,PROXY

@@ -1,0 +1,7 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/chatwhores.list
+# Rules: 5 (input=5, pruned=0)
+HOST-SUFFIX,chatwhores.com,PROXY
+HOST-SUFFIX,chatwhores.net,PROXY
+HOST-SUFFIX,chatwhores.org,PROXY
+HOST-SUFFIX,chatwhores.sex,PROXY
+HOST-SUFFIX,chatwhores.tv,PROXY

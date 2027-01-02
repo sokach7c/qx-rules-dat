@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/supersonic@ads.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,ssacdn.com,PROXY
+HOST-SUFFIX,supersonic.com,PROXY
+HOST-SUFFIX,supersonicads-a.akamaihd.net,PROXY
+HOST-SUFFIX,supersonicads.com,PROXY

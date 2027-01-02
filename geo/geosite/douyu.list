@@ -1,0 +1,9 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/douyu.list
+# Rules: 7 (input=7, pruned=0)
+HOST-SUFFIX,douyu.com,PROXY
+HOST-SUFFIX,douyu.tv,PROXY
+HOST-SUFFIX,douyucdn.cn,PROXY
+HOST-SUFFIX,douyucdn2.cn,PROXY
+HOST-SUFFIX,douyuscdn.com,PROXY
+HOST-SUFFIX,douyutv.com,PROXY
+HOST-SUFFIX,edgesrv.com,PROXY

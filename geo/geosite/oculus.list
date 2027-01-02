@@ -1,0 +1,19 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/oculus.list
+# Rules: 17 (input=17, pruned=0)
+HOST-SUFFIX,binoculus.com,PROXY
+HOST-SUFFIX,buyoculus.com,PROXY
+HOST-SUFFIX,ocul.us,PROXY
+HOST-SUFFIX,oculus-china.com,PROXY
+HOST-SUFFIX,oculus.com,PROXY
+HOST-SUFFIX,oculus2014.com,PROXY
+HOST-SUFFIX,oculus3d.com,PROXY
+HOST-SUFFIX,oculusblog.com,PROXY
+HOST-SUFFIX,oculusbrand.com,PROXY
+HOST-SUFFIX,oculuscasino.net,PROXY
+HOST-SUFFIX,oculuscdn.com,PROXY
+HOST-SUFFIX,oculusconnect.com,PROXY
+HOST-SUFFIX,oculusdiving.com,PROXY
+HOST-SUFFIX,oculusforbusiness.com,PROXY
+HOST-SUFFIX,oculusrift.com,PROXY
+HOST-SUFFIX,oculusvr.com,PROXY
+HOST-SUFFIX,powersunitedvr.com,PROXY

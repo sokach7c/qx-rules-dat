@@ -1,0 +1,14 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/drweb.list
+# Rules: 12 (input=12, pruned=0)
+HOST-SUFFIX,drweb-av.de,PROXY
+HOST-SUFFIX,drweb-av.es,PROXY
+HOST-SUFFIX,drweb-av.it,PROXY
+HOST-SUFFIX,drweb-av.pl,PROXY
+HOST-SUFFIX,drweb.by,PROXY
+HOST-SUFFIX,drweb.cn,PROXY
+HOST-SUFFIX,drweb.co.jp,PROXY
+HOST-SUFFIX,drweb.com,PROXY
+HOST-SUFFIX,drweb.fr,PROXY
+HOST-SUFFIX,drweb.kz,PROXY
+HOST-SUFFIX,drweb.ru,PROXY
+HOST-SUFFIX,drweb.uz,PROXY

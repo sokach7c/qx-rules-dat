@@ -1,0 +1,16 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/mailru-group@telemetry.list
+# Rules: 14 (input=14, pruned=0)
+HOST-SUFFIX,apptracer.ru,PROXY
+HOST-SUFFIX,log.dzen.ru,PROXY
+HOST-SUFFIX,metrics.viqeo.tv,PROXY
+HOST,sentry-ng.g.smailru.net,PROXY
+HOST,sentry.dev-my.com,PROXY
+HOST,sentry.dev-my.games,PROXY
+HOST,sentry.rustore.ru,PROXY
+HOST,sentry.viqeo.tv,PROXY
+HOST,srch-telemeter10.g.smailru.net,PROXY
+HOST,stats.dahlmessenger.com,PROXY
+HOST,stats.dev.telega.info,PROXY
+HOST,stats.rustore.ru,PROXY
+HOST,stats.telega.info,PROXY
+HOST,stats.vk-portal.net,PROXY

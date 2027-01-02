@@ -1,0 +1,23 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/apple-update.list
+# Rules: 21 (input=21, pruned=0)
+HOST-SUFFIX,appldnld.apple.com,PROXY
+HOST-SUFFIX,configuration.apple.com,PROXY
+HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,PROXY
+HOST-SUFFIX,gdmf-ados.apple.com,PROXY
+HOST-SUFFIX,gdmf.apple.com,PROXY
+HOST-SUFFIX,gg.apple.com,PROXY
+HOST-SUFFIX,gs.apple.com,PROXY
+HOST-SUFFIX,gsra.apple.com,PROXY
+HOST-SUFFIX,ig.apple.com,PROXY
+HOST-SUFFIX,mesu.apple.com,PROXY
+HOST-SUFFIX,oscdn.apple.com,PROXY
+HOST-SUFFIX,osrecovery.apple.com,PROXY
+HOST-SUFFIX,skl.apple.com,PROXY
+HOST-SUFFIX,swcdn.apple.com,PROXY
+HOST-SUFFIX,swdist.apple.com,PROXY
+HOST-SUFFIX,swdownload.apple.com,PROXY
+HOST-SUFFIX,swscan.apple.com,PROXY
+HOST-SUFFIX,updates-http.cdn-apple.com,PROXY
+HOST-SUFFIX,updates.cdn-apple.com,PROXY
+HOST-SUFFIX,wkms-public.apple.com,PROXY
+HOST-SUFFIX,xp.apple.com,PROXY

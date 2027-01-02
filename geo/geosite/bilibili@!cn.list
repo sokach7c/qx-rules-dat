@@ -1,0 +1,6 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/bilibili@!cn.list
+# Rules: 4 (input=4, pruned=0)
+HOST-SUFFIX,bilibili.tv,PROXY
+HOST-SUFFIX,biliintl.com,PROXY
+HOST-SUFFIX,dreamcast.hk,PROXY
+HOST,upos-hz-mirrorakam.akamaized.net,PROXY

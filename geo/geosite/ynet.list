@@ -1,0 +1,5 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/ynet.list
+# Rules: 3 (input=3, pruned=0)
+HOST-SUFFIX,ynet.cn,PROXY
+HOST-SUFFIX,ynet.com,PROXY
+HOST-SUFFIX,ynet.com.cn,PROXY

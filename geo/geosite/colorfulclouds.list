@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/colorfulclouds.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,caiyunai.com,PROXY
+HOST-SUFFIX,caiyunapp.com,PROXY
+HOST-SUFFIX,caiyuncdn.com,PROXY
+HOST-SUFFIX,colorfulclouds.com,PROXY
+HOST-SUFFIX,colorfulclouds.net,PROXY
+HOST-SUFFIX,xiaomengai.com,PROXY

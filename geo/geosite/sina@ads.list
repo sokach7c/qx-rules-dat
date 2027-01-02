@@ -1,0 +1,26 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/sina@ads.list
+# Rules: 24 (input=24, pruned=0)
+HOST-SUFFIX,ad.sina.com.cn,PROXY
+HOST-SUFFIX,ad.us.sinaimg.cn,PROXY
+HOST-SUFFIX,adbox.sina.com.cn,PROXY
+HOST-SUFFIX,adimg.mobile.sina.cn,PROXY
+HOST-SUFFIX,adimg.uve.weibo.com,PROXY
+HOST-SUFFIX,ads.sina.com,PROXY
+HOST-SUFFIX,alitui.weibo.com,PROXY
+HOST-SUFFIX,beacon.sina.com.cn,PROXY
+HOST-SUFFIX,biz.weibo.com,PROXY
+HOST-SUFFIX,click.uve.mobile.sina.cn,PROXY
+HOST-SUFFIX,click.uve.weibo.com,PROXY
+HOST-SUFFIX,log.mix.sina.com.cn,PROXY
+HOST-SUFFIX,log.sina.cn,PROXY
+HOST-SUFFIX,log2.sina.cn,PROXY
+HOST-SUFFIX,mixer.sina.cn,PROXY
+HOST-SUFFIX,p4p.sina.com.cn,PROXY
+HOST-SUFFIX,rs.sinajs.cn,PROXY
+HOST-SUFFIX,sa.sina.cn,PROXY
+HOST-SUFFIX,sbeacon.sina.com.cn,PROXY
+HOST-SUFFIX,sdkclick.mobile.sina.cn,PROXY
+HOST-SUFFIX,slog.sina.cn,PROXY
+HOST-SUFFIX,slog.sina.com.cn,PROXY
+HOST-SUFFIX,wapwbclick.mobile.sina.cn,PROXY
+HOST-SUFFIX,wbclick.mobile.sina.cn,PROXY

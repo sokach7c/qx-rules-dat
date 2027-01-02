@@ -1,0 +1,15 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/google-registry.list
+# Rules: 13 (input=13, pruned=0)
+HOST-SUFFIX,charlestonroadregistry.com,PROXY
+HOST-SUFFIX,crr.com,PROXY
+HOST-SUFFIX,get.app,PROXY
+HOST-SUFFIX,get.dev,PROXY
+HOST-SUFFIX,get.how,PROXY
+HOST-SUFFIX,get.new,PROXY
+HOST-SUFFIX,get.page,PROXY
+HOST-SUFFIX,get.rsvp,PROXY
+HOST-SUFFIX,hey.boo,PROXY
+HOST-SUFFIX,iam.soy,PROXY
+HOST-SUFFIX,new.day,PROXY
+HOST-SUFFIX,registry.google,PROXY
+HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,PROXY

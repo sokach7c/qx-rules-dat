@@ -1,0 +1,28 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/category-tech-media.list
+# Rules: 26 (input=26, pruned=0)
+HOST-SUFFIX,9to5google.com,PROXY
+HOST-SUFFIX,9to5mac.com,PROXY
+HOST-SUFFIX,9to5terminal.com,PROXY
+HOST-SUFFIX,9to5toys.com,PROXY
+HOST-SUFFIX,androidauthority.com,PROXY
+HOST-SUFFIX,androidpolice.com,PROXY
+HOST-SUFFIX,appleinsider.com,PROXY
+HOST-SUFFIX,digitaltrends.com,PROXY
+HOST-SUFFIX,dronedj.com,PROXY
+HOST-SUFFIX,electrek.co,PROXY
+HOST-SUFFIX,engadget.com,PROXY
+HOST-SUFFIX,macrumors.com,PROXY
+HOST-SUFFIX,slashdot.org,PROXY
+HOST-SUFFIX,spaceexplored.com,PROXY
+HOST-SUFFIX,startupschool.org,PROXY
+HOST-SUFFIX,technews.tw,PROXY
+HOST-SUFFIX,techradar.com,PROXY
+HOST-SUFFIX,techspot.com,PROXY
+HOST-SUFFIX,thetype.cloud,PROXY
+HOST-SUFFIX,thetype.com,PROXY
+HOST-SUFFIX,theverge.com,PROXY
+HOST-SUFFIX,tomsguide.com,PROXY
+HOST-SUFFIX,typeisbeautiful.com,PROXY
+HOST-SUFFIX,ycombinator.com,PROXY
+HOST-SUFFIX,zdnet.com,PROXY
+HOST-SUFFIX,zdnet.redvideo.io,PROXY

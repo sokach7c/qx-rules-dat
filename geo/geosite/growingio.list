@@ -1,0 +1,8 @@
+# Source: MetaCubeX/meta-rules-dat@meta/geo/geosite/growingio.list
+# Rules: 6 (input=6, pruned=0)
+HOST-SUFFIX,datayi.cn,PROXY
+HOST-SUFFIX,gio.ren,PROXY
+HOST-SUFFIX,giocdn.com,PROXY
+HOST-SUFFIX,growin.cn,PROXY
+HOST-SUFFIX,growingio.cn,PROXY
+HOST-SUFFIX,growingio.com,PROXY
